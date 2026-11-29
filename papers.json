@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 03:48 UTC",
+  "updated": "2026-11-29 02:56 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -30,6 +30,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044383/",
       "abstract": "Ejection fraction (EF) provides a global assessment of right ventricular (RV) function but is challenging to calculate because of complex geometry. The ellipsoid model enables estimation of EF from two-dimensional echocardiography using area-based or linear-based formulas (AEM-EF and LEM-EF). The objective of the present study was to compare AEM-EF, LEM-EF and other indices of RV function against real-time three-dimensional echocardiographic EF (RT3D-EF). Seventy-three dogs (23 healthy, 50 with ",
       "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43104588",
+      "title": "Stifle arthroscopy findings in dogs with medial patellar luxation.",
+      "authors": "Shubert MP, Hudson CC, Beale BS, Jones SC",
+      "journal": "Vet Surg",
+      "date": "2026 Nov 27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104588/",
+      "abstract": "To review stifle arthroscopy images and videos obtained prior to surgical correction of medial patellar luxation (MPL) in dogs without palpable craniocaudal stifle instability. To describe pathology identified in the stifle joint, and to compare severity of stifle pathology between dogs with different MPL grades. Retrospective observational study. A total of 65 stifles in 46 dogs. Electronic medical records (2018-2024) from three private practice specialty hospitals were reviewed. Data collected",
+      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -96,6 +107,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098316/",
       "abstract": "Canine visceral leishmaniasis (CVL) is a systemic zoonosis caused by Leishmania infantum, for which dogs are the main urban reservoir. Infected dogs may present non-specific clinical signs and, in advanced cases, die of chronic kidney disease. This study evaluated urinary microRNAs (miRNAs) as candidate biomarkers of renal injury in naturally infected dogs. Fifteen dogs were included: five healthy controls and ten untreated dogs at the moderate stage of disease according to the LeishVet guidelin",
       "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43104514",
+      "title": "Antibiotic use in canine breeding: What German-speaking breeders do, think and expect.",
+      "authors": "Barkhoff M, Packeiser EM, Rojahn A, Goericke-Pesch S",
+      "journal": "BMC Vet Res",
+      "date": "2026 Nov 25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104514/",
+      "abstract": "The canine vagina harbours a diverse and dynamic microbiome and the detection of bacteria in clinically healthy bitches does not in itself indicate infection. Nevertheless, bacteriological examination prior to mating and subsequent antibiotic treatment are widely applied in dog breeding. While veterinarians' practices in this field have recently been described, comparatively little is known about breeders' perspectives in Germany. The aim of this study was to provide an up-to-date overview of th",
+      "category": "other",
       "summary_ko": ""
     },
     {
@@ -638,28 +660,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43044231",
-      "title": "Distribution and clinical features of raccoon roundworm (Baylisascaris procyonis) infection in dogs and cats as detected by fecal quantitative polymerase chain reaction.",
-      "authors": "Teng E, Kimmerlein AK, Jimenez Castro PD, Kerl ME, Evason M",
-      "journal": "Am J Vet Res",
-      "date": "2026 Nov 17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044231/",
-      "abstract": "To describe the geographic distribution and clinical features of dogs and cats with Baylisascaris procyonis detected by fecal quantitative PCR (qPCR). Dogs and cats in the US and Canada that were diagnosed with B procyonis via fecal qPCR performed by a veterinary diagnostic laboratory from March 3, 2022, through November 1, 2023, were identified. Details about patient demographics, clinical signs, treatment, and outcome were retrospectively captured via questionnaires sent to each pet's primary ",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43041144",
-      "title": "EXPRESS: Dysbiosis correlates with more severe changes in intestinal function in cats with chronic enteropathy.",
-      "authors": "Chen CC, Moraiti KT, Giordano MV, Blake AB, Pilla R",
-      "journal": "J Feline Med Surg",
-      "date": "2026 Nov 17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43041144/",
-      "abstract": "BackgroundMultiple pathophysiological mechanisms have been reported in animals with chronic enteropathy, as reflected by altered serum and fecal metabolites indicative of mucosal damage (e.g., fecal cholesterol, nervonic acid, arachidonic acid), malabsorption (e.g., serum cobalamin, fecal glucose), and loss of microbial function (e.g., fecal bile acid conversion). Furthermore, in dogs, marked intestinal dysbiosis has been linked to more severe underlying intestinal dysfunction, but this relation",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
       "id": "43087601",
       "title": "Effects of Embryonic Deoxynivalenol Exposure on Intestinal Health and Growth Performance in Broiler Chickens.",
       "authors": "Adugna C, Du J, Li S, Tang Q, Zhang S",
@@ -668,28 +668,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43087601/",
       "abstract": "Deoxynivalenol (DON), a Fusarium-derived mycotoxin, commonly contaminates cereal-based poultry feeds. Although its post-hatch toxicity is well documented, the consequences of embryonic exposure remain poorly understood. This study investigated the effects of embryonic DON exposure on growth performance and intestinal health in broiler chickens. On embryonic day 14, 336 viable embryos were randomly assigned to three groups: saline control (C), low-dose DON (LD; 0.5 DON ng/egg), and high-dose DON ",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43044230",
-      "title": "Artificial intelligence-based dental screening using a cellular phone in dogs: a practical tool for detecting visible calculus and gingivitis.",
-      "authors": "Kim P, Kim SE, Lee E, Huh EA, Kim H",
-      "journal": "Am J Vet Res",
-      "date": "2026 Nov 16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044230/",
-      "abstract": "To train, validate, and evaluate a cellular phone-based AI system for image-level classification of visible dental calculus and gingivitis in conscious dogs. This multicenter retrospective study used dental photographs collected from 12 veterinary hospitals (2022 through 2024). Dental photographs were obtained from conscious dogs using cellular phone cameras. A single veterinarian assigned reference labels using standardized criteria. Separate binary datasets for dental calculus and gingivitis w",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43044229",
-      "title": "Characteristics of veterinary surgical patient safety events: a multicenter retrospective analysis.",
-      "authors": "Tobias JS, Frederick SW, Shaw SP, Kerl ME, Smith KC",
-      "journal": "Am J Vet Res",
-      "date": "2026 Nov 16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044229/",
-      "abstract": "To characterize voluntarily reported surgical patient safety events (SPSEs) occurring in primary care, specialty, and emergency veterinary facilities in North America and Europe. This retrospective study evaluated SPSE reports submitted to a single proprietary veterinary patient safety event recording platform in North America and Europe between March 1, 2023, and June 8, 2026. Facility type, patient species, event subtype, injury, severity, and reporter-perceived risk of recurrence were collect",
-      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -877,6 +855,61 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43046498/",
       "abstract": "The pulmonary vasculature comprises large-, medium-, and small-caliber arteries and veins. Small pulmonary vessels (&lt;20-25&#xa0;&#xb5;m), expected to enhance following iodinated contrast administration, may contribute to lung parenchymal enhancement during postcontrast computed tomography (CT) acquisition. The primary objective was to evaluate lung parenchymal enhancement and pulmonary vessel enhancement and size in anesthetized healthy cats during postcontrast CT acquisition. Phase 1 compare",
       "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43105759",
+      "title": "Magnetic resonance imaging findings in dogs presenting with paroxysmal dyskinesia and a normal neurological examination.",
+      "authors": "Townsend F, Fentem R, Cooper C, Alisauskaite N, Motta L",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105759/",
+      "abstract": "Paroxysmal dyskinesia (PD) is a subtype of movement disorder commonly reported in dogs. Paroxysmal dyskinesia is diagnosed based on the nature of the episodes, including preserved consciousness and an absence of autonomic signs. In this retrospective study, the medical records of dogs presenting with at least two PD episodes occurring more than 24 h apart were reviewed. Inclusion criteria were a normal inter-ictal neurological examination, brain MRI, and exclusion of metabolic or toxic causes. O",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43105424",
+      "title": "A randomized, prospective, placebo-controlled feasibility study of systemic administration of equine peripheral blood-derived mesenchymal stem cells in feline chronic kidney disease.",
+      "authors": "de Bouvre N, Beerts C, Broeckx SY, Depuydt E, Tack L",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105424/",
+      "abstract": "Feline chronic kidney disease (CKD) is one of the most frequently diagnosed diseases in cats and affects particular older cats. Regenerative therapies are being explored as a potential solution since current treatments largely address symptoms and disease management without targeting underlying tissue repair. The current study preliminary investigates potential adverse events and the feasibility of a systemic application of primed (n&#x202f;=&#x202f;7) or unprimed (n&#x202f;=&#x202f;7) equine pe",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43105355",
+      "title": "Effects of combined Bacillus subtilis and Bacillus amyloliquefaciens supplementation on fecal characteristics, fecal microbiota, and immune function of healthy adult dogs.",
+      "authors": "Wilson SM, Kang Y, Guevara MA, Alzoubi Z, Loman BR",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105355/",
+      "abstract": "Bacillus species are spore-forming bacteria with characteristics that support their use as probiotics; however, the effects of combined Bacillus subtilis and Bacillus amyloliquefaciens supplementation on intestinal and immune outcomes have been minimally studied in dogs. This study evaluated fecal characteristics, microbiota, fecal immunoglobulin A and calprotectin concentrations, serum chemistry, hematology, and immune function in healthy adult dogs supplemented with B. subtilis and B. amyloliq",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43104920",
+      "title": "Restoration of sinus rhythm after mitral valve plasty with concomitant left atrial appendage excision in four small-breed dogs with myxomatous mitral valve disease and atrial fibrillation: a case series.",
+      "authors": "Wada T, Mori T, Takemura R, Yotsuida H",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104920/",
+      "abstract": "Four dogs with mitral regurgitation (MR) secondary to myxomatous mitral valve disease (MMVD) were referred for mitral valve plasty (MVP). Electrocardiography revealed the absence of P waves and irregular RR intervals in all dogs, confirming atrial fibrillation (AF). Echocardiography showed mitral valve prolapse with regurgitation and enlargement of the left atrium (LA) and left ventricle. All dogs underwent MVP under cardiopulmonary bypass (CPB) with chordal reconstruction and annuloplasty, comb",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43104872",
+      "title": "Establishment of an ultrasound protocol for monitoring the morphometric and analgesic effects of photobiomodulation on the iliopsoas muscle of dogs undergoing rehabilitation.",
+      "authors": "Dos Santos JD, Pinto L, Oliveira C, Alves-Pimenta S",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104872/",
+      "abstract": "Musculoskeletal ultrasound is a non-invasive emerging clinical tool for diagnosis and longitudinal monitoring of musculoskeletal disorders. In humans, morphological alterations of iliopsoas muscle have been associated with chronic low back pain. In dogs, we found no reports regarding morphometric evaluation, nor the therapeutic effect of photobiomodulation on this muscle. This study aimed to describe a repeatable ultrasonographic protocol for morphometric assessment of the canine iliopsoas muscl",
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -1075,39 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43047359/",
       "abstract": "Sarcomas are rare and aggressive malignancies in humans. Management of sarcoma primarily involves surgical intervention with neoadjuvant radiotherapy. Many sarcomas are refractory to existing immunotherapies. Recent studies in murine sarcoma have shown that activation of the stimulator of interferon genes pathway (STING) can induce tumor eradication. Although sarcomas are rare in humans, they occur frequently in dogs. Studying STING therapy in canine sarcoma patients provides a unique opportunit",
       "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43041395",
-      "title": "Approaching canine inflammatory myopathy by cluster analysis: an immunohistopathological observational study.",
-      "authors": "Alf V, Kolb N, Zablotski Y, Mandigers PJJ, Matiasek K",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43041395/",
-      "abstract": "Immune-mediated inflammatory myopathies (IMs) in dogs represent a heterogeneous group of disorders with incompletely characterized histopathological and immunophenotypic characteristics. This study aimed to identify multiparametric histological and immunophenotypic patterns in canine IMs to support accurate diagnosis from formalin-fixed paraffin-embedded (FFPE) muscle biopsies. A cohort of 162 dogs was retrospectively analyzed using a standardized 91-variable histopathological grading scheme, im",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43041379",
-      "title": "Short-term clinical outcomes of feline maxillofacial trauma management.",
-      "authors": "Palmquist J, Rawlinson JE, Hoyer NK",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43041379/",
-      "abstract": "Maxillary and mandibular fractures frequently occur in cats presenting with maxillofacial trauma, and prompt evaluation and management are essential for soft and hard tissue healing. The aim of this retrospective descriptive study was to evaluate the immediate outcomes and complications associated with emergent maxillofacial trauma management in cats. The study included 42 cats that presented to a tertiary animal hospital for maxillofacial trauma. All medical records and imaging were reviewed fo",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43041306",
-      "title": "Exclusive feeding of a highly hydrolyzed herring-protein diet is associated with reduced CIBDAI scores and body-weight gain in dogs with severe chronic enteropathy: a prospective open-label pilot study.",
-      "authors": "Malewska K, Jank M, Otto S, Kurosad A",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43041306/",
-      "abstract": "Chronic enteropathy (CE) is common in dogs, and hydrolyzed protein diets are a mainstay of management, particularly in food-responsive enteropathy. Evidence for exclusive feeding of highly hydrolyzed fish-protein diets in client-owned dogs with high clinical activity scores remains limited. This pilot study does not claim that enrolled dogs had failed a previous hydrolyzed-protein trial. Ten client-owned dogs with severe CE (Canine Inflammatory Bowel Disease Activity Index [CIBDAI]&#x202f;&#x226",
-      "category": "internal",
       "summary_ko": ""
     }
   ]
