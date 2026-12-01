@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 03:16 UTC",
+  "updated": "2026-12-01 10:36 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -22,14 +22,102 @@
       "summary_ko": ""
     },
     {
-      "id": "43044383",
-      "title": "Comparing traditional, strain and ellipsoid model indices of right ventricular function with real-time three-dimensional echocardiographic ejection fraction in dogs.",
-      "authors": "Tagg BE, Ciardullo R, Mintz SB, Pariaut R, Hsue W",
+      "id": "43110904",
+      "title": "Diagnosis of parachute mitral valve dysplasia in two cats.",
+      "authors": "Moreno-Carbonero MR, Papa M, Boz E, Signorelli S, Forti V",
       "journal": "J Vet Cardiol",
-      "date": "2026 Oct 28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044383/",
-      "abstract": "Ejection fraction (EF) provides a global assessment of right ventricular (RV) function but is challenging to calculate because of complex geometry. The ellipsoid model enables estimation of EF from two-dimensional echocardiography using area-based or linear-based formulas (AEM-EF and LEM-EF). The objective of the present study was to compare AEM-EF, LEM-EF and other indices of RV function against real-time three-dimensional echocardiographic EF (RT3D-EF). Seventy-three dogs (23 healthy, 50 with ",
+      "date": "2026 Nov 5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110904/",
+      "abstract": "Parachute mitral valve (PMV) is a rare congenital cardiac anomaly described in human medicine, characterized by a funnel- or pear-shaped mitral valve. Echocardiographic studies in humans report a prevalence of approximately 0.17%, and in 98% of cases, PMV is associated with additional congenital cardiac defects. Two forms have been described in humans: true PMV and parachute-like asymmetric mitral valve. In veterinary medicine, echocardiographic descriptions have been reported in two cats and on",
       "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43114427",
+      "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with lymphoma.",
+      "authors": "Dolan C, Miller T, Jill J, Terrell J, Kelly TK",
+      "journal": "BMC Vet Res",
+      "date": "2026 Nov 30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114427/",
+      "abstract": "",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43114354",
+      "title": "Retraction Note: Evaluation of plasma nucleosome concentrations in dogs with a variety of common cancers and in healthy dogs.",
+      "authors": "Wilson-Robles HM, Bygott T, Kelly TK, Miller TM, Miller P",
+      "journal": "BMC Vet Res",
+      "date": "2026 Nov 30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114354/",
+      "abstract": "",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43114343",
+      "title": "Retraction Note: Evaluation of plasma nucleosome concentrations in dogs with a variety of common cancers and in healthy dogs.",
+      "authors": "Wilson-Robles HM, Bygott T, Kelly TK, Miller TM, Miller P",
+      "journal": "BMC Vet Res",
+      "date": "2026 Nov 30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114343/",
+      "abstract": "",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43113611",
+      "title": "EXPRESS: Cytauxzoonosis on the run in Central Europe: four likely autochthonous cases in Germany.",
+      "authors": "Geisen V, Pantchev N, Urban C, Lambach Y, Nather S",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Nov 30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113611/",
+      "abstract": "ObjectivesFeline Cytauxzoon (C.) spp. infections have only recently been recognized in Europe, and to date only a single case has been reported in Germany. This case series describes four likely autochthonous cases of Cytauxzoon spp. infection in domestic cats in Germany.MethodsCytauxzoon spp. infection was confirmed by species-specific PCR in three cats and by Piroplasmida PCR followed by sequencing of C. europaeus in one.ResultsClinical signs were predominantly non-specific and included lethar",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43113607",
+      "title": "EXPRESS: Holter Monitoring Findings in Feline Cardiomyopathy: A Prospective Cohort Study.",
+      "authors": "Cofaru A, Murariu R, Scurtu IC",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Nov 30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113607/",
+      "abstract": "ObjectivesThe aim of this study was to quantify and compare ventricular and supraventricular arrhythmias in cats with cardiomyopathies (CM) and healthy cats using 24-hour Holter monitoring, and to evaluate associations with ventricular tachycardia (VT) and survival.MethodsThis prospective study included 23 cats with CM (either asymptomatic or with a history of decompensation); data from 35 healthy cats previously published by our group were used as control. All cats underwent clinical examinatio",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43113167",
+      "title": "Dorsal Interlaminar Biportal Endoscopic Spine Surgery for Lateralized Cervical Intervertebral Disc Extrusion in Two Dogs.",
+      "authors": "Kim Y, Choi K, Ryu Y, Lim JH",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Nov 30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113167/",
+      "abstract": "To describe the surgical technique of dorsal interlaminar biportal endoscopic spine surgery (BESS) and evaluate its clinical feasibility for treating lateralized cervical intervertebral disc herniation in dogs. Two dogs presented with cervical pain and ataxia secondary to laterally extruded cervical disc material at C2-C3 and C3-C4. Both dogs underwent spinal decompression through a dorsal interlaminar BESS approach, in which two portals were established to allow endoscopic visualization and ins",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43108407",
+      "title": "EXPRESS: Assessment of Colonic Preparation Efficacy in Cats Undergoing Colonoscopy using the Boston Bowel Preparation Scale.",
+      "authors": "Ross HEM, Kook PH",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Nov 29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108407/",
+      "abstract": "ObjectivesTo evaluate the efficacy of colonic cleansing in cats undergoing colonoscopy using a modified Boston Bowel Preparation Scale (BBPS).MethodsRetrospective descriptive study. Thirty-one cats presenting with gastrointestinal tract signs were included. All cats had complete video documentation of all three colonic segments as an inclusion criterion. After 24-hour fasting, a single enema was administered under anesthesia immediately before colonoscopy, bowel cleansing quality was assessed us",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43107667",
+      "title": "Usefulness of Ultrasound for Persistent or Recurrent Lameness Exploration Following Tibial Plateau Levelling Osteotomy Surgery.",
+      "authors": "Coquet A, Blond L, Griffeuille E, Gibert S, Baudin-Tréhiou C",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Nov 29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107667/",
+      "abstract": "The aim of this study was to describe ultrasonographic findings in dogs with persistent or recurrent lameness after tibial plateau levelling osteotomy and evaluate their utility in guiding therapeutic management. Retrospective case series with 30 dogs with unexplained post-tibial plateau levelling osteotomy lameness and an ultrasonographic evaluation. Thirty-four stifles were included. The most frequent complications were long digital extensor tenosynovitis (14/34) and meniscal lesions (13/34). ",
+      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -583,83 +671,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43051407",
-      "title": "An ultra-low indocyanine green dose maximizes biliary-to-hepatic contrast in dogs: A prospective pilot study.",
-      "authors": "Lacitignola L, Guadalupi M, Cavalluzzo F, Belvito R, Magli PFP",
-      "journal": "Vet J",
-      "date": "2026 Nov 18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051407/",
-      "abstract": "Indocyanine green fluorescence cholangiography (ICG-FC) may improve intraoperative visualization of the extrahepatic biliary tract in dogs, but the dose and timing that optimize biliary-to-hepatic contrast during the early intraoperative window remain undefined. This prospective randomized pilot study evaluated dose- and time-dependent fluorescence behavior in 18 healthy client-owned female dogs undergoing elective laparoscopic ovariectomy. Dogs received ultra-low-dose (0.0119&#x202f;mg/kg), low",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43050781",
-      "title": "Severe cytopenia in dogs treated with fenbendazole for Heterobilharzia americana.",
-      "authors": "Poellmann LJ, Fajt VR, Verocai GG, Aicher KM",
-      "journal": "J Am Vet Med Assoc",
-      "date": "2026 Nov 18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43050781/",
-      "abstract": "To report the features and outcomes of dogs experiencing severe febrile cytopenia following treatment with fenbendazole for Heterobilharzia americana. 6 client-owned dogs that received fenbendazole for treatment of H americana and subsequently developed severe transient cytopenia with accompanying clinical illness were evaluated. In this observational retrospective multicenter case series, medical records of affected dogs reported by veterinarians through consultation with the Gastrointestinal L",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43049541",
-      "title": "A virtual reality-based test for assessing laparoscopic canine ovariectomy competency: A validity study.",
-      "authors": "Redander J, Brunius Enlund K, Ström L, Höglund O, Bjerrum F",
-      "journal": "Vet Surg",
-      "date": "2026 Nov 18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43049541/",
-      "abstract": "Simulation-based training can be used to develop basic laparoscopic skills. Proficiency-based training is the gold standard but requires competency assessment. This study investigated validity evidence for a virtual reality simulator-based test assessing laparoscopic canine ovariectomy skills. Validity investigation study. Eleven surgeons with experience of at least 30 laparoscopic canine ovariectomies, and 16 novices with no laparoscopic experience. Participants completed three attempts on both",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43046768",
-      "title": "Diagnostic and Translational Challenges in Canine Endocrine and Neuroendocrine Neoplasms: A Comparative Pathology Perspective.",
-      "authors": "Mitze S, Williams J, Davison LJ, Xia D, Buishand FO",
-      "journal": "Vet Comp Oncol",
-      "date": "2026 Nov 18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43046768/",
-      "abstract": "The recognition and detection of endocrine and neuroendocrine neoplasms (NENs) in dogs and humans is challenging. This is, in part, because some are non-functional, and where hormone hypersecretion occurs, it can lead to a great variety of clinical syndromes. Additionally, metastatic patterns vary according to the primary anatomical site, and the typically slow growth of many endocrine tumours/NENs may lead to underestimation of biological aggressiveness and misclassification as benign disease. ",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43045463",
-      "title": "Suspected Cullen's sign in a domestic shorthair cat with severe hepatopancreatobiliary disease.",
-      "authors": "Benages-Saura B, Girol-Piner AM",
-      "journal": "J Small Anim Pract",
-      "date": "2026 Nov 17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43045463/",
-      "abstract": "",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43044243",
-      "title": "Azotemia does not clinically affect the interpretation of increased serum pancreatic lipase activity or pancreatic lipase immunoreactivity in dogs.",
-      "authors": "Niemann L, Vigani A, Torgerson PR, Kook PH",
-      "journal": "Am J Vet Res",
-      "date": "2026 Nov 17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044243/",
-      "abstract": "The objective was to compare paired pancreatic lipase immunoreactivity (PLI) concentrations and pancreatic lipase activity in serum samples in a population of azotemic dogs. This observational study included client-owned dogs with azotemia and serum lipase activity above the reference interval (17 to 156 U/L). Lipase activity (Roche LIPC lipase colorimetric assay, substrate 1,2-o-dilauryl-rac-glycero-3-glutaric acid-[60-methylresorufin] ester) and serum creatinine concentration were measured as ",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43044240",
-      "title": "Cavitary effusion patterns are associated with different survival times in dogs with pulmonary hypertension and right-sided congestive heart failure.",
-      "authors": "Cho J, Kim M, Choi M, Lee J, Park C",
-      "journal": "Am J Vet Res",
-      "date": "2026 Nov 17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044240/",
-      "abstract": "To describe and compare clinical characteristics and survival among dogs with pulmonary hypertension-associated right-sided congestive heart failure (RCHF) according to cavitary effusion pattern. This retrospective multicenter observational study included client-owned dogs with pulmonary hypertension-associated RCHF presented to 3 referral hospitals from February 2021 through April 2025. Pulmonary hypertension was assessed echocardiographically, and RCHF was defined by ascites with caudal vena c",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
       "id": "43087601",
       "title": "Effects of Embryonic Deoxynivalenol Exposure on Intestinal Health and Growth Performance in Broiler Chickens.",
       "authors": "Adugna C, Du J, Li S, Tang Q, Zhang S",
@@ -825,36 +836,36 @@
       "summary_ko": ""
     },
     {
-      "id": "43053573",
-      "title": "Computed Tomography and Magnetic Resonance Imaging Findings in Cats With Occipitoatlantoaxial Malformation: A Retrospective Study of 25 Cases.",
-      "authors": "Aoki K, Murakami M",
-      "journal": "Vet Radiol Ultrasound",
-      "date": "2026 Nov",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43053573/",
-      "abstract": "Occipitoatlantoaxial malformation (OAAM) is a congenital malformation of the craniocervical junction that is incompletely characterized in cats. This retrospective single-center study characterized CT and MRI findings in 25 cats with OAAM, operationally defined as an osseous malformation involving one or more structures of the occipital bone, atlas, or axis identified on CT. CT was performed in all 25 cats and MRI in 24. Neurologic signs were present in 24/25 cats. Abnormal gait was present in 2",
-      "category": "neurosurgery",
+      "id": "43115495",
+      "title": "Regenerating protein 3E is predominantly expressed in the exocrine pancreas and the small intestine in dogs.",
+      "authors": "Jenny AM, Gurtner C, de Brot S, Soto S, Howard J",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115495/",
+      "abstract": "Regenerating proteins (REG) are positive acute-phase proteins, which are upregulated in humans and dogs during sepsis, pancreatitis, and gastrointestinal diseases. In dogs, the precise cellular and organ sources of REG3E, the sole identified member of the REG3 subfamily in this species, have yet to be established. Canine cadavers submitted for necropsy &lt;24&#x202f;h after death were included. Protein expression was measured in tissues from the pancreas, stomach, intestine, liver, kidney and he",
+      "category": "internal",
       "summary_ko": ""
     },
     {
-      "id": "43053572",
-      "title": "Intraoperative Extracorporeal Irradiation of Craniotomy Bone Flap for Skull Reconstruction Following Brain Meningioma Resection in a Cat.",
-      "authors": "Pasierbińska M, Morris J, Chalmers AJ, Kaczmarska A, Gutierrez-Quintana R",
-      "journal": "Vet Radiol Ultrasound",
-      "date": "2026 Nov",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43053572/",
-      "abstract": "A 6-year-old male neutered domestic shorthair cat underwent rostro-tentorial biparietal craniotomy for meningioma resection. The bone flap was removed under sterile conditions and subjected to extracorporeal irradiation with 100&#xa0;Gy before reimplantation using nonabsorbable sutures. Postoperative MRI confirmed gross total resection of the mass. Seven-month follow-up with CT showed no evidence of tumor recurrence and successful integration of the bone flap. To our knowledge, this is the first",
-      "category": "neurosurgery",
+      "id": "43115135",
+      "title": "Differential responses of primary canine mammary cultures to a bilberry pomace hexane extract: cell-cycle redistribution and apoptosis-associated changes in a sensitive tumor-derived culture.",
+      "authors": "Nosalova N, Huniadi M, Keselakova A, Kubatka P, Kello M",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115135/",
+      "abstract": "Primary cultures derived from spontaneous tumors provide an opportunity to examine differences in treatment response between individual cases. We investigated the effects of a hexane extract prepared from peel-enriched bilberry (Vaccinium myrtillus L.) pomace (BIL), in primary cultures established from four canine mammary tumors and one histologically normal mammary gland. Primary cultures were successfully isolated from mammary gland tumor tissues and healthy mammary gland tissues and subsequen",
+      "category": "oncology",
       "summary_ko": ""
     },
     {
-      "id": "43046498",
-      "title": "Enhancement of Lung Parenchyma and Pulmonary Lobar Vessels Following Iodinated Contrast Injection in Healthy Cats Undergoing Thoracic Computed Tomography.",
-      "authors": "Giron C, Benedetti IC, Juette T, Masseau I",
-      "journal": "Vet Radiol Ultrasound",
-      "date": "2026 Nov",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43046498/",
-      "abstract": "The pulmonary vasculature comprises large-, medium-, and small-caliber arteries and veins. Small pulmonary vessels (&lt;20-25&#xa0;&#xb5;m), expected to enhance following iodinated contrast administration, may contribute to lung parenchymal enhancement during postcontrast computed tomography (CT) acquisition. The primary objective was to evaluate lung parenchymal enhancement and pulmonary vessel enhancement and size in anesthetized healthy cats during postcontrast CT acquisition. Phase 1 compare",
-      "category": "imaging",
+      "id": "43115103",
+      "title": "Targeted diagnosis and treatment of respiratory disease in cats: clinical findings, pathogen detection, and outcomes in a retrospective study.",
+      "authors": "Naceradska M, Kollarova N, Hruška M, Pekova S, Jelen S",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115103/",
+      "abstract": "Feline respiratory disease is frequently multifactorial, while the clinical relevance of several bacterial organisms detected by molecular methods remains incompletely understood. This retrospective study investigated respiratory pathogen detection, clinical presentation, co-detection patterns, and treatment outcomes in 285 client-owned cats presented with conjunctivitis and/or respiratory signs between 2018 and 2025. Mycoplasma spp. were the most frequently detected organisms (46.9%), followed ",
+      "category": "other",
       "summary_ko": ""
     },
     {
@@ -1097,17 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43054081/",
       "abstract": "Feline heartworm infection, caused by the mosquito-borne nematode Dirofilaria immitis, is a serious and potentially fatal disease in cats. The true prevalence of this infection is likely underestimated due to the nonspecific nature of clinical signs, such as coughing, vomiting, or respiratory distress, and the diagnostic limitations of current feline heartworm antigen (Ag) and antibody (Ab) assays. This study aimed to enhance understanding of its recognition and detection by linking diverse clin",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43047359",
-      "title": "Intratumoral STING agonist therapy as a potential bridge to surgery in canine sarcoma.",
-      "authors": "Hildebrand KM, Qiu RY, Salazar Arcila C, Park YJ, Hildebrand KN",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43047359/",
-      "abstract": "Sarcomas are rare and aggressive malignancies in humans. Management of sarcoma primarily involves surgical intervention with neoadjuvant radiotherapy. Many sarcomas are refractory to existing immunotherapies. Recent studies in murine sarcoma have shown that activation of the stimulator of interferon genes pathway (STING) can induce tumor eradication. Although sarcomas are rare in humans, they occur frequently in dogs. Studying STING therapy in canine sarcoma patients provides a unique opportunit",
-      "category": "orthopedics",
       "summary_ko": ""
     }
   ]
