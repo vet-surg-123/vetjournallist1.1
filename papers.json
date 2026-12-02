@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 10:36 UTC",
+  "updated": "2026-12-02 17:20 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -19,6 +19,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085194/",
       "abstract": "A nine-year-old male Cane corso was referred for a tachyarrhythmia in the absence of symptoms. The electrocardiogram showed a narrow-QRS tachycardia with regular rhythm at 360 beats per minute. A positive atrial deflection in the ST segment was evident in leads I, II, III, augmented Vector Foot (aVF), and V2-V6. Based on these findings, typical reverse or atypical atrial flutter with 1:1 conduction was suspected. After oral administration of sotalol, the ventricular rate decreased, and flutter w",
       "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43120305",
+      "title": "Feasibility of contrast-enhanced ultrasound for evaluating radiation-associated hepatic perfusion changes in Beagle dogs: an exploratory study.",
+      "authors": "Kim JY, Hwang G, Choi MY, Lee HC, Hwang TS",
+      "journal": "BMC Vet Res",
+      "date": "2026 Oct 3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120305/",
+      "abstract": "Radiation-induced liver disease (RILD) can result from radiation therapy (RT) for hepatic tumors, but early detection remains challenging. This study evaluated contrast-enhanced ultrasound (CEUS) for assessing early radiation-associated hepatic perfusion alterations in dogs. Four healthy Beagle dogs underwent stereotactic body radiation therapy (SBRT). A total of 30&#xa0;Gy was administered to one hepatic region, while 15&#xa0;Gy was delivered to another. Blood tests, B-mode ultrasound, and CEUS",
+      "category": "imaging",
       "summary_ko": ""
     },
     {
@@ -473,6 +484,116 @@
       "summary_ko": ""
     },
     {
+      "id": "43118302",
+      "title": "Retrospective evaluation of polyethylene glycol 3350 administered by enteral feeding tubes in cats with constipation.",
+      "authors": "Babione C, Hung WC, Odunayo A, O'Brien J",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118302/",
+      "abstract": "Constipation is common in cats but data evaluating the use of polyethylene glycol 3350 (PEG 3350) electrolyte solution for its clinical outcomes and safety in hospitalized cats with constipation are limited. Describe the clinical use, safety, and outcomes of PEG 3350 electrolyte solution, administered by enteral feeding tubes, for the treatment of constipation in cats. Forty-seven client-owned cats with 49 hospital visits for constipation, treated with PEG 3350 electrolyte solution at a tertiary",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118300",
+      "title": "Heart rate change as an adjunctive indicator of nociception in paraplegic dogs.",
+      "authors": "Narum M, Garcia G, Montalbano C",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118300/",
+      "abstract": "Nociception is the most reliable indicator for prognosis of functional recovery after disc extrusions. Currently, objective indicators for evaluation of nociception are lacking. Evaluate utility of percent change in heart rate from baseline, measured via smart watch, as an indicator for presence of nociception in paraplegic dogs with T3-L3 intervertebral disc herniation. Explore the diagnostic performance of percent change in heart rate as an indicator of nociception in paraplegic dogs using tra",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118299",
+      "title": "A Bayesian survival analysis of variables causally associated with the outcome of medical or interventional management of pulmonic stenosis in UK French Bulldogs.",
+      "authors": "Vastano M, German AJ, Dukes-McEwan J, Brown A, Sudunagunta S",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118299/",
+      "abstract": "French bulldogs (FBDs) are disproportionately affected by congenital pulmonic stenosis (PS), yet breed-related prognostic factors remain poorly defined. To identify variables causally associated with survival in FBDs with PS. One hundred thirteen client-owned FBDs diagnosed with PS. Electronic records were retrospectively reviewed. Clinical, echocardiographic, and treatment variables were analyzed using Bayesian multilevel time-to-event models, with variable selection guided by directed acyclic ",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118298",
+      "title": "Safety and efficacy of coadministration of omecamtiv mecarbil and pimobendan to healthy dogs.",
+      "authors": "Lawson PB, Rivas VN, Kurogochi K, Hardgrove CN, Losa SM",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118298/",
+      "abstract": "Inotropic support is a mainstay of congestive heart failure therapy and an area of novel drug discovery. Pimobendan and omecamtiv mecarbil (OM) support systolic function through 2 unique mechanisms, yet their possible additive action is unknown. We hypothesize that combination therapy of OM and pimobendan will be safe and effective in increasing systolic function in dogs. Six healthy research colony adult beagle dogs. A single-blinded, placebo-controlled, fixed-sequence, pharmacodynamic study wa",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118296",
+      "title": "Evaluation of venous blood electrolytes in cats before and after transsphenoidal hypophysectomy to treat hypersomatotropism and diabetes mellitus.",
+      "authors": "Drapeau M, Scudder CJ, Church D, Fenn J",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118296/",
+      "abstract": "Hypersomatotropism (HST) in cats can be treated with transsphenoidal hypophysectomy which causes transient or long-term diabetes insipidus (DI), increasing the risk of postoperative electrolyte derangements. To describe plasma electrolyte concentrations in cats after hypophysectomy and investigate associations with clinical variables, mass size, or outcome. Ninety cats with HST and diabetes mellitus (DM) treated by transsphenoidal hypophysectomy (2012-2023). Retrospective cohort study. Preoperat",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118148",
+      "title": "Lapatinib-based treatment in dogs with metastatic mammary carcinoma: a retrospective multicenter case series.",
+      "authors": "Kim D, Kim D, Kim KW, Lee H, Ryu J",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118148/",
+      "abstract": "Treatment options for dogs with metastatic mammary carcinoma are limited, and clinical data on human epidermal growth factor receptor 2 (HER2)-targeted therapies remain scarce. To describe clinical outcomes and safety of lapatinib-based treatment in dogs with metastatic mammary carcinoma and explore associations between HER2 expression and outcomes. Fifteen client-owned dogs with stage IV or V mammary carcinoma: 5 with inflammatory mammary carcinoma (IMC) and 10 with non-IMC. Retrospective multi",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118147",
+      "title": "Serum albumin concentration is associated with hyperthyroidism severity in cats but not with radio-iodine treatment success.",
+      "authors": "Ganey CN, Frederick SW, Whitlow JB, Cochran LA",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118147/",
+      "abstract": "In humans, hyperthyroidism leads to a catabolic state and increased albumin turnover resulting in up to 73% of human hyperthyroid patients being hypoalbuminemic. Hypoalbuminemia will be prevalent in hyperthyroid cats and associated with more severe hyperthyroidism. A total of 682 client-owned hyperthyroid cats. The electronic medical records of cats presented to the internal medicine service at a single hospital for 131I therapy between January 2019 and December 2024 were assessed. Cats were enr",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118146",
+      "title": "A survey of the management of chronic kidney disease in cats by European veterinarians.",
+      "authors": "Magalhães TR, Lourenço AL, Corbee RJ, Blanchard T, Pitropaki MN",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118146/",
+      "abstract": "Chronic kidney disease (CKD) is a prevalent condition in cats, requiring long-term care. To describe how CKD in cats was being clinically managed in Europe. None. A cross-sectional questionnaire-based study involved veterinarians from 15 European countries who had diagnosed and treated &#x2265;1 cat with CKD in the preceding year. Previously published Portuguese data were included, and countries were grouped into 4 regions-Northern, Southern, Western, and Eastern Europe. Overall, 3275 entries we",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118145",
+      "title": "Dapagliflozin monotherapy for diabetes mellitus in a dog with mitotane-treated hypercortisolism.",
+      "authors": "De Marco V, Gilor C",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118145/",
+      "abstract": "Hypercortisolism (HC) and diabetes mellitus (DM) often coexist in dogs and present a therapeutic challenge. Traditionally, DM secondary to HC has required lifelong insulin therapy. We describe a 7-year-old female spayed Yorkshire Terrier that developed DM after HC diagnosis. Initial treatment with trilostane and insulin failed to achieve control. Adjunctive therapy with the sodium-glucose cotransporter-2 inhibitor (SGLT2i) dapagliflozin markedly improved glycemia but HC signs persisted. Trilosta",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118144",
+      "title": "Metatranscriptomic analysis of struvite uroliths in dogs and cats: beyond urease to diverse ammonia-producing pathways.",
+      "authors": "Westropp JL, Profeta R, Domulevicz A, Soltero-Rivera M, Weimer BC",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118144/",
+      "abstract": "Struvite urolithiasis in dogs, but not cats, is commonly associated with urease-producing Staphylococcus spp. Whether bacteria other than Staphylococcus contribute to ammonia production through other metabolic routes remains unexplored. Determine and characterize the taxonomic composition and ammonia-producing metabolic activity of the microbial community within struvite uroliths from dogs and cats using deep-sequencing metatranscriptomics. Extraction of RNA and shotgun metatranscriptomic sequen",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
       "id": "43085193",
       "title": "Frequency of arrhythmias detected in 53,708 canine electrocardiograms by breed, life stage, and sex.",
       "authors": "Gentile-Solomon J, Castaneda EL, Grimaldi DA, Spake AK, Estrada AH",
@@ -517,28 +638,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43055506",
-      "title": "Evaluation of urine clusterin and cystatin B concentrations in relation to histopathologic findings of renal disease in dogs.",
-      "authors": "Rivera C, Hines ES, Schultz D, Cianciolo RE, Jeffery N",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43055506/",
-      "abstract": "Conventional markers of kidney disease detect altered kidney function but do not consistently identify active kidney injury. Urine clusterin (uClust) and cystatin B (uCysB) are renal injury biomarkers, but their evaluation is limited in dogs with biopsy-confirmed diagnoses. Determine the association of uClust and uCysB with conventional biomarkers, category of renal disease, severity of renal injury, and survival in dogs with biopsy-confirmed kidney disease. Urine from client-owned dogs (n&#xa0;",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43055505",
-      "title": "Reassessing outcome and adverse events associated with ventral slot decompression for cervical intervertebral disc disease in dogs: 241 cases (2021-2024).",
-      "authors": "Marocco P, Taylor AR",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43055505/",
-      "abstract": "Cervical intervertebral disc herniations (IVDH) are a common cause of cervical myelopathy in dogs, with ventral slot decompression (VSD) often being the surgical treatment of choice. The contemporary United States breed population has changed since the large retrospective review on VSD outcomes in 2013, with French bulldogs increasing in popularity.4,8 A 2025 retrospective study evaluated outcomes in patients receiving VSD but it was a single institution United Kingdom based cohort that focused ",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
       "id": "43087645",
       "title": "The Causes of Homelessness Among Dogs and the Role of Shelters in Its Prevention.",
       "authors": "Pilarczyk B, Bąkowska M, Pilarczyk R, Tomza-Marciniak A, Matusevičius P",
@@ -569,83 +668,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43074425/",
       "abstract": "There was an error in the original publication [...].",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43059157",
-      "title": "Beating-heart pulmonary arteriotomy under cardiopulmonary bypass for heartworm extraction in three dogs without caval syndrome.",
-      "authors": "Vurucu M, Cokogullu A",
-      "journal": "Vet Surg",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43059157/",
-      "abstract": "To describe the clinical outcomes of beating-heart open-heart surgery under cardiopulmonary bypass (CPB) for surgical extraction of adult heartworms from the pulmonary arteries in dogs without caval syndrome. Animals Three client-owned dogs. Three client-owned dogs with heartworm disease, &#x2265;5 adult heartworms visualized within a single pulmonary arterial branch, and no evidence of caval syndrome were included. After establishment of CPB, the pulmonary artery was opened without cardioplegic",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43058768",
-      "title": "Occurrence of Toxocara spp. in companion animals and serological evidence of human exposure at the human-companion animal interface in Giza, Egypt.",
-      "authors": "Gouda MA, Shalaan FH, Seleem AA, Anwer AZ, Bakry NM",
-      "journal": "BMC Vet Res",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43058768/",
-      "abstract": "Toxocariasis, caused by Toxocara spp., is one of the most neglected zoonotic parasitic diseases worldwide. In Egypt, integrated One Health studies investigating human, animal, and occupational risk factors remain limited. This study aimed to determine the prevalence of zoonotic Toxocara spp. in companion animals and to identify associated risk factors within a One Health framework. A cross-sectional study was conducted in Giza, Egypt, including dogs (n&#x2009;=&#x2009;70) and cats (n&#x2009;=&#x",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43057461",
-      "title": "Computed tomography extracellular volume fraction in canine hepatic fibrosis: A retrospective preliminary study.",
-      "authors": "Goda Y, Seki A, Hanazono K, Tamura M, Yamamoto S",
-      "journal": "Vet J",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43057461/",
-      "abstract": "Liver biopsy remains the gold standard for diagnosing hepatic fibrosis in dogs; however, its invasive nature limits suitability for repeated assessment. Computed tomography-extracellular volume fraction (CT-ECV) has been investigated as a quantitative imaging measure associated with hepatic fibrosis in humans; however, its characteristics in dogs with spontaneous hepatic fibrosis remain incompletely understood. This retrospective study aimed to compare hepatic CT-ECV between dogs with only histo",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43057293",
-      "title": "Symptom-Based Clinical Deterioration as a Patient-Centred Endpoint in Canine Urothelial Carcinoma.",
-      "authors": "Lim J, Kim JK, Hong YJ, Park JH, Kim SH",
-      "journal": "Vet Comp Oncol",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43057293/",
-      "abstract": "This multicentre retrospective cohort study operationalized structured clinical deterioration endpoints in canine urothelial carcinoma (UC) and compared them with conventional outcomes. A total of 182 dogs with imaging-supported, cytologically and/or histopathologically confirmed UC from three referral institutions were included. Clinical signs were retrospectively mapped using prespecified grading rules anchored to VCOG-CTCAE v2 and symptom-based endpoints were defined from treatment initiation",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43057291",
-      "title": "Finite Element Comparison of Unilateral and Bilateral Polymethylmethacrylate Vertebral Fixation in the Canine Thoracolumbar Spine.",
-      "authors": "Kikuchi Y, Takahashi F, Yamaguchi S, Hara Y",
-      "journal": "Vet Comp Orthop Traumatol",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43057291/",
-      "abstract": "This study aimed to perform a theoretical finite element analysis comparing the biomechanical effects of unilateral (uni-VF) and bilateral vertebral fixation (bi-VF) using polymethylmethacrylate following individualized mini-hemilaminectomy-corpectomy (iMHC) of the canine thoracolumbar spine, focusing on range of motion and stress distribution. Using computed tomography data from a healthy Beagle dog, the following three-dimensional finite element models of the T12-L4 vertebrae were generated: (",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43056865",
-      "title": "Intracameral lidocaine-epinephrine has minimal effect on heart rate and blood pressure and is an effective sole mydriatic during phacoemulsification in dogs.",
-      "authors": "Pumphrey SA, Gibson LK, Maggio F, Lindsey J, Wetmore LA",
-      "journal": "Am J Vet Res",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43056865/",
-      "abstract": "To investigate heart rate (HR) and rhythm, blood pressure (BP), and pupil diameter in dogs that received intracameral (IC) preservative-free lidocaine-epinephrine (ILE) as a sole mydriatic agent during phacoemulsification. Records were retrospectively reviewed for HR and BP data and anesthesia concerns following administration of ILE during cataract surgery (IC group, 130 eyes from 83 dogs). Similar data were obtained for a control group undergoing phacoemulsification that received topical mydri",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43056857",
-      "title": "Evaluation of the efficacy of extended-release buprenorphine (Ethiqa XR) using objective gait analysis in dogs.",
-      "authors": "Tiffinger K, Benito de la Vibora J, Hall A, Hall N, Taylor R",
-      "journal": "Am J Vet Res",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43056857/",
-      "abstract": "To evaluate the efficacy of an extended-release formulation of buprenorphine HCl (XR-Bup) using objective gait analysis in a canine stifle arthrotomy model. We hypothesized that a single SC injection of XR-Bup would reduce postoperative pain and improve limb function. In a randomized, blinded, placebo-controlled crossover study design, 8 purpose-bred Beagles underwent 2 unilateral stifle arthrotomies, randomized to XR-Bup for 1 procedure and placebo for the other, separated by a washout period. ",
-      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -832,6 +854,61 @@
       "date": "2026 Nov 10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43087516/",
       "abstract": "Raccoon dog and fox amdoparvovirus (RFAV), classified as Amdoparvovirus carnivoran3, was recently identified in domestic dogs, though its clinical significance remains unclear. This study describes RFAV detection in a 4-year-old female Doberman Pinscher with multisystemic disease, including progressive weight loss, poor coat condition, ocular lesions, hyperkeratosis of the nasal planum and footpads, and marked icterus. Clinical progression and laboratory parameters were monitored during hospital",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43120369",
+      "title": "EXPRESS: Comparison of a modified once-every-3-week CHOP protocol (CHOP-3w) to CHOP-25 for feline large cell lymphoma: a retrospective study.",
+      "authors": "Andrews B, Martin O, Legendre A, Zhu X, Cowan C",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120369/",
+      "abstract": "ObjectivesThis study compared response, tolerability and outcome in cats with large cell lymphoma treated with an every-3-week CHOP (CHOP-3w) and CHOP-25 chemotherapy. Secondarily, prognostic factors for cats undergoing CHOP-3w were evaluated.MethodsRecords of cats treated with either CHOP-3w or CHOP-25 at the University of Tennessee between 2000-2022 were retrospectively reviewed.ResultsSixty-two client-owned cats fit the inclusion criteria. Fifty and 12 cats were treated with CHOP-3w and CHOP-",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43119035",
+      "title": "Short- and Long-Term Outcomes of Dogs with Hip Dysplasia Treated with a 3D-Printed Acetabular Rim Extension Implant.",
+      "authors": "Kwananocha I, Magré J, Verseijden F, Sakkers RJB, Tryfonidou MA",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119035/",
+      "abstract": "To evaluate short-term (1-year, 3DHIP) and long-term (&gt;&#x2009;1 to &#x2264;&#x2009;5 years, ACE-X) outcomes of first-generation (ACE-X) and second-generation (3DHIP) patient-specific acetabular rim extension implants for treatment of canine hip dysplasia. Client-owned dogs with hip dysplasia were enrolled (ACE-X: 34 dogs, 61 hips; 3DHIP: 25 dogs, 50 hips). Outcomes were assessed using force plate analysis, imaging, and owner questionnaires over 12 months postoperatively. Long-term ACE-X data",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43121957",
+      "title": "Identification of animal suffering in images and videos intended to be entertaining-a comparison between laypeople and veterinary medical students.",
+      "authors": "Brünker LC, Herbrandt S, Kemper N, Fels M",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121957/",
+      "abstract": "Pet depictions on social media may be associated with impaired animal welfare, often masked by humorous portrayals. The aim of this study was to ascertain to what extent participants without professional expertise (group 1, n&#x202f;=&#x202f;100) and veterinary medical students (group 2, n&#x202f;=&#x202f;156) are able to identify animal suffering in videos and images of dogs, cats and rabbits. Each participant was shown three illustrations, to be evaluated using a questionnaire. Each person was",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43121923",
+      "title": "Editorial: Sports medicine and physical rehabilitation, volume IV.",
+      "authors": "Reesink HL, Levine D, Marcellin-Little DJ, Pechette Markley A, Manfredi JM",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121923/",
+      "abstract": "",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43121631",
+      "title": "Effect of dilution ratio on 0 °C refrigerated storage of simmental bull semen.",
+      "authors": "Huang F, He XX, Hu K, Chen H, Deng XW",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121631/",
+      "abstract": "This study was conducted to investigate the effects of different dilution ratios on the cryopreservation (0 &#xb0;C) of Simmental bull semen. The collected semen was diluted at ratios of 1:1, 1:3, 1:5, 1:7, and 1:9 and designated Groups I to V, respectively. The diluted semen samples were then subjected to low-temperature preservation at 0 &#xb0;C. The sperm viability, acrosome integrity, and plasma membrane integrity, as indicators of semen quality, were evaluated at 0 h, 24 h, 72 h, 120 h, 168",
       "category": "other",
       "summary_ko": ""
     },
@@ -1031,83 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43080372/",
       "abstract": "Renal dysfunction in dogs is accompanied by metabolic and biochemical disturbances, including dyslipidemia. However, information on the relationship between lipid abnormalities and azotemia severity remains limited. This study evaluated lipid profile alterations and their association with biochemical and hematological parameters in azotemic dogs. Clinical and laboratory records of 100 dogs presented to the Teaching Veterinary Clinical Complex, Bihar Veterinary College, Patna, India, between Apri",
       "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43061543",
-      "title": "Ventral approach for ultrasound-guided perineural injection of the canine L7 spinal nerve: a cadaveric feasibility study.",
-      "authors": "Dittmann R, Haenssgen K, Kaessmeyer S, Schweizer D, Barge-Carmona P",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43061543/",
-      "abstract": "Neuropathy of the L7 spinal nerve is common in dogs with degenerative lumbosacral disease, yet description of targeted perineural injection therapy in this region is scarce. This study introduces a novel ventral ultrasound-guided approach to the canine L7 spinal nerve and evaluates its feasibility for guiding perineural injections. Using cadavers of medium- to large-breed dogs, ultrasound-guided injections of a methylene blue and contrast agent solution were performed bilaterally. The technique ",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43054632",
-      "title": "Anesthesia for electrochemotherapy in dogs and cats: a mini-review of current practices and future considerations.",
-      "authors": "Seliškar A, Klasić M, Tomsič K",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43054632/",
-      "abstract": "Electrochemotherapy (ECT) is a short, minimally invasive procedure that causes mild to moderate pain. In humans, ECT can often be performed under sedation and local anesthesia, whereas general anesthesia is generally preferred in veterinary medicine. Anesthesia of dogs and cats undergoing ECT can be challenging because of altered clinical status, paraneoplastic syndromes, and concurrent chronic comorbidities. Recent evidence suggests that anesthetic and analgesic agents, particularly opioids, ma",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43054321",
-      "title": "Dynamics of salivary cortisol and oxytocin during standardized field training in search-and-rescue (SAR) dogs.",
-      "authors": "Bolechová P, Chmelíková E, Polónyiová A, Vostrá-Vydrová H, Dokoupilová A",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43054321/",
-      "abstract": "Search and rescue (SAR) dogs perform physically and cognitively demanding tasks under complex field conditions. The aim of this study was to characterize temporal changes in salivary cortisol and oxytocin concentrations during standardized simulated SAR field training and to explore their associations with selected dog- and training-related factors. Twenty-one working dogs participated in three standardized simulated field-training exercises. Saliva samples were collected at six sampling points ",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43054223",
-      "title": "Adapting human multidisciplinary tumor boards to veterinary oncology: a closed-loop framework for integrated decision-making and organizational learning.",
-      "authors": "Sebastián-López C",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43054223/",
-      "abstract": "Multidisciplinary tumor boards are established in human oncology to integrate information and reasoning from several specialties around patient-level management decisions. Veterinary oncology already relies on multimodal care and specialist collaboration, but there is still limited standardization of how relevant clinical and contextual information should be prospectively integrated, how the reasoning supporting decisions should be documented, how decisions should be revisited as new information",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43054190",
-      "title": "Octreotide treatment improves multiple domains of cognitive performance in aged beagle dogs.",
-      "authors": "LaCroix-Fralish ML, Juarez-Salinas D, Marietti E, Silva E, Tovar A",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43054190/",
-      "abstract": "Aging in dogs is accompanied by progressive cognitive decline and neuropathological changes that parallel key features of human brain aging and dementia, making canines a highly valuable naturally occurring model for studying aging and neurodegenerative disease. Across species, reduced growth hormone/insulin-like growth factor-1 (GH/IGF-1) signaling is associated with extended lifespan and preserved late-life cognition, whereas chronically elevated somatotropic activity is linked to deficits in ",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43054163",
-      "title": "Daily supplementation with canine-isolated Limosilactobacillus reuteri ATCC PTA 6127 is well tolerated, improves stool consistency, and modulates gut microbiome in dogs.",
-      "authors": "Rendina DN, Commichaux S, Roos S, Axelsson J, Lundqvist C",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43054163/",
-      "abstract": "Probiotics are increasingly incorporated into companion animal diets to support gastrointestinal function, yet strain-specific evidence in dogs remains limited. This study evaluated the safety, tolerability, and gastrointestinal effects of daily supplementation with Limosilactobacillus reuteri PureStrong&#x2122; (ATCC PTA 6127) in healthy adult dogs. Sixteen purpose-bred Beagle dogs (8/group; balanced by sex) were enrolled in a randomized, blinded, placebo-controlled trial and received either 1&",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43054081",
-      "title": "Retrospective analysis of feline heartworm disease (Dirofilaria immitis): diagnostic patterns in cats presenting with respiratory or vomiting signs (2013-2023, USA).",
-      "authors": "Whittle A, Ferguson B, Taylor-Rakocevic M, Poulsen Nautrup B, Topdijan K",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43054081/",
-      "abstract": "Feline heartworm infection, caused by the mosquito-borne nematode Dirofilaria immitis, is a serious and potentially fatal disease in cats. The true prevalence of this infection is likely underestimated due to the nonspecific nature of clinical signs, such as coughing, vomiting, or respiratory distress, and the diagnostic limitations of current feline heartworm antigen (Ag) and antibody (Ab) assays. This study aimed to enhance understanding of its recognition and detection by linking diverse clin",
-      "category": "other",
       "summary_ko": ""
     }
   ]
