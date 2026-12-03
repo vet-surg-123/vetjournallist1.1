@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 17:20 UTC",
+  "updated": "2026-12-03 21:26 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -19,17 +19,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085194/",
       "abstract": "A nine-year-old male Cane corso was referred for a tachyarrhythmia in the absence of symptoms. The electrocardiogram showed a narrow-QRS tachycardia with regular rhythm at 360 beats per minute. A positive atrial deflection in the ST segment was evident in leads I, II, III, augmented Vector Foot (aVF), and V2-V6. Based on these findings, typical reverse or atypical atrial flutter with 1:1 conduction was suspected. After oral administration of sotalol, the ventricular rate decreased, and flutter w",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43120305",
-      "title": "Feasibility of contrast-enhanced ultrasound for evaluating radiation-associated hepatic perfusion changes in Beagle dogs: an exploratory study.",
-      "authors": "Kim JY, Hwang G, Choi MY, Lee HC, Hwang TS",
-      "journal": "BMC Vet Res",
-      "date": "2026 Oct 3",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43120305/",
-      "abstract": "Radiation-induced liver disease (RILD) can result from radiation therapy (RT) for hepatic tumors, but early detection remains challenging. This study evaluated contrast-enhanced ultrasound (CEUS) for assessing early radiation-associated hepatic perfusion alterations in dogs. Four healthy Beagle dogs underwent stereotactic body radiation therapy (SBRT). A total of 30&#xa0;Gy was administered to one hepatic region, while 15&#xa0;Gy was delivered to another. Blood tests, B-mode ultrasound, and CEUS",
-      "category": "imaging",
       "summary_ko": ""
     },
     {
@@ -199,7 +188,7 @@
     },
     {
       "id": "43098316",
-      "title": "Urinary extracellular vesicle microRNA profile in dogs with visceral leishmaniasis: differential expression and exploratory associations with renal Doppler indices and proteinuria.",
+      "title": "Urinary extracellular vesicle microRNA profile in dogs with visceral leishmaniasis: Differential expression and exploratory associations with renal Doppler indices and proteinuria.",
       "authors": "Guimarães MA, Rebech GT, Ito LTS, Umino GM, Boas JSV",
       "journal": "Vet J",
       "date": "2026 Nov 26",
@@ -319,39 +308,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43069691",
-      "title": "Effects of laparoscopic vertical sleeve gastrectomy on weight and glucose regulation in a feline obesity model.",
-      "authors": "Buote NJ, Loftus JP, Reuter MA, Dakin G, Cummings BP",
-      "journal": "Vet Surg",
-      "date": "2026 Nov 22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43069691/",
-      "abstract": "To determine the safety and impact of laparoscopic vertical sleeve gastrectomy (LVSG) on bodyweight and glucose regulation in an obese feline model. Prospective experimental study. Seven adult cats. After obesity induction, an oral glucose tolerance test (OGTT) was performed, with blood glucose, insulin, and glucagon-like peptide-1 (GLP-1) measured before surgery, at 1&#x2009;and 6&#x2009;months postoperatively. A LVSG was performed, and surgical data were recorded. After LVSG, bodyweight was mo",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43069688",
-      "title": "Evaluation of post-occlusion hepatofugal blood flow on surgeon decision making during ligation of portosystemic shunts in 53 dogs.",
-      "authors": "Ray SE, Folk CA, Bechtold MA, Center SA, Flanders JA",
-      "journal": "Vet Surg",
-      "date": "2026 Nov 22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43069688/",
-      "abstract": "To determine whether hepatofugal contrast flow or caudal vena cava (CdVC) contrast filling during post-occlusion intraoperative mesenteric portovenography (PO-IOMP) were associated with the degree of extrahepatic portosystemic shunt (EHPSS) ligation performed. Retrospective observational cohort study. A total of 53 dogs. Data were collected retrospectively for dogs that underwent suture ligation of a single EHPSS with concurrent intraoperative mesenteric portovenography (IOMP). Review of IOMP st",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43068792",
-      "title": "Clinical efficacy of cordycepin in feline upper respiratory infection: A randomized trial.",
-      "authors": "Li J, Xu G, Zhang K, Zhang J, Guo Z",
-      "journal": "Vet J",
-      "date": "2026 Nov 22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43068792/",
-      "abstract": "Presenting predominantly with upper airway, oral, and ocular anomalies, feline upper respiratory infection (FURI) is highly pervasive among cat populations. Given its substantial morbidity and tendency to trigger severe secondary conditions like pneumonia, it persists as a formidable hurdle in feline medicine. We investigated the therapeutic impact of cordycepin, a major active component of Cordyceps militaris, on the clinical progression and physiological recovery of cats with FURI. Our data re",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
       "id": "43087657",
       "title": "Genetic Characterization of a Divergent FIV Strain Using Sanger, Nanopore and Illumina Sequencing.",
       "authors": "Facile V, Gallina L, Magliocca M, Balboni A, Battilani M",
@@ -418,69 +374,14 @@
       "summary_ko": ""
     },
     {
-      "id": "43067100",
-      "title": "Prophylactic paracostal gastropexy in a canine.",
-      "authors": "Garland M, Grimes JA",
-      "journal": "J Am Vet Med Assoc",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43067100/",
-      "abstract": "To demonstrate a paracostal approach for prophylactic gastropexy in a dog. A healthy client-owned canine was used for demonstration, with informed client consent. The surgical site is clipped and aseptically prepared from cranial to the last rib to mid-abdomen on the right ventrolateral side. The skin is incised caudal and parallel to the 13th rib. The abdominal musculature is identified and transected to open the abdominal cavity. The pyloric antrum is identified, and stay sutures are placed at",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43067099",
-      "title": "Intra-arterial vinblastine is well tolerated for the treatment of urothelial cell carcinomas and prostatic carcinomas in dogs.",
-      "authors": "Vigouroux O, Horton A, O'Keeffe J, Letwin L, McLauchlan G",
-      "journal": "Am J Vet Res",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43067099/",
-      "abstract": "To describe the treatment and outcome for dogs with lower urinary tract carcinoma or prostatic carcinoma treated with intra-arterial vinblastine. 14 client-owned dogs from a single private referral center identified through a search of the medical records as having either urothelial cell carcinoma (n = 8) or prostatic carcinoma (6) treated with intra-arterial vinblastine from September 1, 2016, through September 30, 2023. The most commonly reported clinical signs were pollakiuria, stranguria, an",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43067098",
-      "title": "Infections following dental extractions in dogs are rare both with and without antimicrobial therapy based on a 10-year retrospective study.",
-      "authors": "Volk A, Goldschmidt S, Park L, Soltero-Rivera M, Blandino A",
-      "journal": "J Am Vet Med Assoc",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43067098/",
-      "abstract": "To report postoperative local infection rates in dogs undergoing dental extractions with versus without antimicrobial treatment. Medical records were reviewed for dogs undergoing dental extractions at a single institution between 2014 and 2024. Use of prophylactic antimicrobials and presence of postoperative infection were recorded. The impact of different risk factors on the presence of infection was assessed with logistic regression. The number needed to treat to prevent infection in 1 dog was",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43067097",
-      "title": "Diamond burr debridement with bandage contact lens placement may be a minimally invasive treatment option for selected cats with superficial corneal sequestra.",
-      "authors": "Ahn J, Kim G, Seo K, Kang S",
-      "journal": "J Am Vet Med Assoc",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43067097/",
-      "abstract": "To evaluate the clinical outcomes of diamond burr debridement (DBD) combined with bandage contact lens (BCL) placement for treatment of feline corneal sequestra (FCS). Medical records of client-owned cats diagnosed with superficial FCS and treated with DBD and BCL between October 1, 2022, and April 1, 2026, were retrospectively reviewed. Diamond burr debridement was performed under topical anesthesia using a handheld diamond burr, followed by BCL placement. Clinical assessments included lesion w",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43064105",
-      "title": "Serum aldosterone concentrations in Cavalier King Charles Spaniels across ACVIM stages of myxomatous mitral valve disease and their associations with echocardiographic indices.",
-      "authors": "Lewicki M, Kumiega E, Wojtczak Z, Noszczyk-Nowak A",
-      "journal": "Vet J",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43064105/",
-      "abstract": "Myxomatous mitral valve disease (MMVD) is common in Cavalier King Charles Spaniels (CKCS) and may involve activation of the renin-angiotensin-aldosterone system (RAAS). This study evaluated serum aldosterone concentrations across ACVIM MMVD stages in CKCS and its association with selected echocardiographic indices. Eighty-four client-owned CKCS were staged according to ACVIM guidelines (A, n&#x202f;=&#x202f;11; B1, n&#x202f;=&#x202f;58; B2, n&#x202f;=&#x202f;7; C, n&#x202f;=&#x202f;8), and serum",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43063984",
-      "title": "Proximal Femoral Diaphyseal Bone Changes after Femoral Head and Neck Ostectomy in Dogs with Legg-Calvé-Perthes Disease.",
-      "authors": "Nam E, Murakami H, Kondo S, Hamamoto Y, Udagawa H",
-      "journal": "Vet Comp Orthop Traumatol",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43063984/",
-      "abstract": "The objective of this study is to compare time-dependent radiographic changes in the femoral bone and soft tissue thickness after femoral head and neck ostectomy (FHNO) in dogs with Legg-Calv&#xe9;-Perthes disease (LCPD; n&#x2009;=&#x2009;7) and dogs undergoing FHNO for non-LCPD hip joint luxation/subluxation (non-LCPD HJL/S; n&#x2009;=&#x2009;9). Radiographic proximal and mid-diaphyseal femoral bone thickness and mid-diaphyseal soft tissue thickness were measured on hip-extended ventrodorsal pe",
-      "category": "orthopedics",
+      "id": "43130369",
+      "title": "Association of baseline neutrophil-to-lymphocyte ratio with survival in dogs with azotemic chronic kidney disease.",
+      "authors": "Lee JY, Kim JK, Park JH, Hong YJ, Kim SH",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130369/",
+      "abstract": "Neutrophil-to-lymphocyte ratio (NLR), a CBC-derived inflammatory index, is associated with survival in humans with chronic kidney disease (CKD), but its prognostic value in dogs is unknown. To determine whether baseline NLR is independently associated with shorter survival and stratifies prognosis within International Renal Interest Society (IRIS) stages in dogs with CKD. Two hundred one client-owned dogs with CKD (IRIS stage 2, n&#xa0;=&#xa0;91; stage 3, n&#xa0;=&#xa0;74; stage 4, n&#xa0;=&#xa0",
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -601,39 +502,6 @@
       "date": "2026 Nov 2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085193/",
       "abstract": "The purpose of this study was to describe the frequency of arrhythmias detected in unsedated canine patients from general practice settings. A total of 57,950 canine electrocardiograms (ECGs) were retrospectively collected, of which 53,708 met the inclusion criteria. Recordings were evaluated by a board-certified cardiologist. If an arrhythmia was present in the ECG tracing, the cardiologist categorized the arrhythmia using pre-established keywords. The number of dogs with at least one arrhythmi",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43062967",
-      "title": "Feasibility and clinical safety of cytokine-activated anti-tumor lymphocytes infusion in dogs with diffuse large B-cell lymphoma: a pilot study.",
-      "authors": "Capellero S, Maga I, Donini C, Galiazzo E, Sapino A",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43062967/",
-      "abstract": "Diffuse large B-cell lymphoma (DLBCL) is the most common histologic subtype of lymphoma in dogs. Although using cyclophosphamide, doxorubicin, vincristine and prednisone (CHOP) chemotherapy is the standard treatment, outcomes remain suboptimal, emphasizing the need for novel therapeutic strategies. Evaluate the feasibility and potential therapeutic benefit of adoptive immunotherapy using ex vivo-expanded cytokine-activated anti-tumor lymphocytes (CATLs) in dogs with DLBCL treated using CHOP chem",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43062029",
-      "title": "Correction to: Analytical and clinical agreement between the Siemens Immulite 2000 veterinary cortisol and standard cortisol assays in canine serum.",
-      "authors": "",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43062029/",
-      "abstract": "",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43062028",
-      "title": "Correction to: ACVIM consensus statement on the treatment of immune thrombocytopenia in dogs and cats.",
-      "authors": "",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43062028/",
-      "abstract": "",
       "category": "other",
       "summary_ko": ""
     },
@@ -781,6 +649,17 @@
       "summary_ko": ""
     },
     {
+      "id": "43125891",
+      "title": "Long-term curative treatment of recurrent right-sided congestive heart failure after pericardiectomy secondary to epicarditis in a dog and cat with colchicine and prednisolone.",
+      "authors": "Schreiber N, Nolff MC, Meira C, Grest P, Glaus T",
+      "journal": "J Vet Cardiol",
+      "date": "2026 Nov 12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125891/",
+      "abstract": "A nine-year-old intact male German shepherd and a five-year-old neutered male domestic shorthaired cat were presented with right-sided heart failure secondary to constrictive pericarditis and underwent pericardiectomy. Both had histological findings and intracardiac pressure measurements compatible with constrictive pericarditis. Intraoperatively, the dog and cat epicardia exhibited a greyish, matte discoloration. Postpericardiectomy, right-sided congestive heart failure persisted, secondary to ",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
       "id": "43087530",
       "title": "A Preliminary Study of Multidimensional Welfare Assessment and Management Practices in Companion Dogs: Differences According to Owner and Dog Characteristics.",
       "authors": "Choi Y, Lee J, Kang H",
@@ -858,6 +737,50 @@
       "summary_ko": ""
     },
     {
+      "id": "43127487",
+      "title": "Comparison of three immunoassays for measurement of feline insulin concentrations and investigation of the stability of feline insulin in EDTA plasma.",
+      "authors": "Stahl AE, Rieder J, Packeiser EM, Volk HA, Schnelten T",
+      "journal": "BMC Vet Res",
+      "date": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127487/",
+      "abstract": "For the safe use of SGLT-2 inhibitors as monotherapy in diabetic cats, an assessment of endogenous insulin production would be beneficial, however, no assay is currently established. Since the insulin molecule differs only slightly between species, some assays can be used across species. This study aimed to identify the most suitable assay among three ELISAs developed for different species (human, equine, feline) and to assess the stability of feline insulin in EDTA plasma. Leftover EDTA-plasma ",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43126441",
+      "title": "Patterns of Medically Important Antimicrobial Use Among Companion Dogs in the Golden Retriever Lifetime Study, 2012-2024.",
+      "authors": "Idris I, Awosile B",
+      "journal": "Vet J",
+      "date": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126441/",
+      "abstract": "Antimicrobial use (AMU) in companion dogs is usually measured from practice records, which cannot show how exposure accumulates in individual dogs. This descriptive secondary analysis used antibiotic records collected prospectively in the Golden Retriever Lifetime Study, a cohort of 3,044 dogs enrolled in the USA in 2012-2015 and followed annually. The analysis included 2,878 dogs with at least one annual study record (12,067 dog-study-years; September 2012 to September 2024). Antibiotic records",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43126440",
+      "title": "Morphological and morphometric evaluation of the spinal cord-meningeal complex from atlas to sacrum in European Shorthair cats using computed tomography.",
+      "authors": "Richter J, Loderstedt S, Mülling CKW, Röhrmann N",
+      "journal": "Vet J",
+      "date": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126440/",
+      "abstract": "Despite their worldwide popularity, fundamental anatomical research on cats remains limited. Using computed tomography (CT), this cadaveric study presents the first morphological and morphometric characterization of the feline spinal cord-meningeal complex from atlas (C1) to sacrum (Sc). Of 20 European Shorthair cats initially included, 16 constituted the main study population, while four cats with lumbosacral transitional vertebrae (LTV) were evaluated separately. In the main study population, ",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43125660",
+      "title": "Early experience with articulated laparoscopic instruments for laparoscopic adrenalectomy in dogs: Operative outcomes and learning curve analysis of 44 consecutive cases.",
+      "authors": "Sihn DD, Kim W",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125660/",
+      "abstract": "To describe the early clinical experience and learning curve associated with articulated laparoscopic instruments (ALI) for laparoscopic adrenalectomy (LA) in dogs. Single-center retrospective case series. A total of 44 client-owned dogs that underwent LA using ALI (ArtiSential) at a single referral center. Medical records of dogs that underwent LA using ALI were reviewed. Perioperative variables including signalment, tumor characteristics, operative times, complications, and conversion rates we",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
       "id": "43120369",
       "title": "EXPRESS: Comparison of a modified once-every-3-week CHOP protocol (CHOP-3w) to CHOP-25 for feline large cell lymphoma: a retrospective study.",
       "authors": "Andrews B, Martin O, Legendre A, Zhu X, Cowan C",
@@ -876,6 +799,83 @@
       "date": "2026 Dec 1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43119035/",
       "abstract": "To evaluate short-term (1-year, 3DHIP) and long-term (&gt;&#x2009;1 to &#x2264;&#x2009;5 years, ACE-X) outcomes of first-generation (ACE-X) and second-generation (3DHIP) patient-specific acetabular rim extension implants for treatment of canine hip dysplasia. Client-owned dogs with hip dysplasia were enrolled (ACE-X: 34 dogs, 61 hips; 3DHIP: 25 dogs, 50 hips). Outcomes were assessed using force plate analysis, imaging, and owner questionnaires over 12 months postoperatively. Long-term ACE-X data",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43129722",
+      "title": "Canine cognitive dysfunction: an updated review of mechanisms, biomarkers, and clinical management.",
+      "authors": "Yuxiang Y, Zhou S, Suxiong L, Pengpeng W, Fuxiao X",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129722/",
+      "abstract": "Canine cognitive dysfunction (CCD) is a common age-associated neurodegenerative disorder characterized by progressive changes in memory, learning, spatial orientation, social interaction, and awareness, with adverse consequences for canine welfare and caregiver quality of life. In addition to its clinical importance in veterinary medicine, CCD shares several behavioral and neuropathological features with Alzheimer's disease (AD), making affected dogs a valuable comparative model of human brain a",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43129702",
+      "title": "Effect of a core conditioning program on lumbar paraspinal muscle area, density, pain and functional scores in Military Working Dogs with lumbosacral pain.",
+      "authors": "Henderson A, Hecht S, Millis D, Best E, Majoy S",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129702/",
+      "abstract": "Lumbosacral pain and stenosis are common causes of retirement from duty for Military Working Dogs (MWDs). Humans with chronic low back pain demonstrate paraspinal muscle asymmetry, pain and dysfunction that often improve in response to an exercise program. This exploratory pilot study investigated whether MWDs with mild lumbosacral pain have decreased lumbar paraspinal muscle area, symmetry, and density, as well as increased pain and dysfunction compared to control dogs. Additionally, response o",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43129643",
+      "title": "Time to onset differs according to the cause of neurological deterioration after thoracolumbar hemilaminectomy for intervertebral disc extrusion in dogs (65 dogs).",
+      "authors": "Patel AR, Crawford AH, Cardy TJA",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129643/",
+      "abstract": "The aim of this study was to characterise the clinical presentation and outcomes of surgically treated dogs experiencing post-operative neurological deterioration within 90 days of hemilaminectomy for thoracolumbar intervertebral disc extrusion. Medical records from two small animal referral hospitals between 2007 and 2024 were retrospectively reviewed. Dogs that experienced post-operative neurological deterioration within 90 days of the initial hemilaminectomy, and underwent repeat MRI followed",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43129281",
+      "title": "Modified ultrasound-guided transversus thoracic plane block: cadaveric study and preliminary clinical results in dogs undergoing median sternotomy for thoracic surgery.",
+      "authors": "Pérez BR, Parra Martínez C, Santoro F, Herrera-Linares ME, Palacios Jiménez C",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129281/",
+      "abstract": "To describe a modified ultrasound-guided technique of the approach to the transversus thoracic plane (TTP) block, to evaluate the distribution of the injectate, and to compare the perioperative use of opioids in dogs undergoing median sternotomy between TTP block or traditional opioid-based analgesic approach. In Phase I, 10 thawed mid-size adult canine cadavers were used for description of the technique and evaluation of injectate spread on computed tomography and anatomical dissection. In Phas",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43128563",
+      "title": "Clinical differentiation of histopathological subtypes of non-infectious meningoencephalitis in dogs.",
+      "authors": "Nessler JN, Vernau KM, Spohn F, Kschonek JD, Toedebusch CM",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128563/",
+      "abstract": "Non-infectious meningoencephalitis or meningoencephalomyelitis (NIME) comprises a heterogeneous group of inflammatory central nervous system (CNS) diseases in dogs. Its two most common histopathological subtypes, granulomatous meningoencephalitis (GME) and necrotizing encephalitis (NE), may differ clinically but are difficult to distinguish ante mortem. Identifying clinical markers of subtypes may improve case classification for studies. In this multicenter retrospective study, 196 dogs with his",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43128470",
+      "title": "Diagnostic accuracy and inter-observer variability of cardiac and left atrial radiographic measurements in cats with and without cardiomyopathies.",
+      "authors": "Valente C, Mastromattei N, Guglielmini C, Poser H, Banzato T",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128470/",
+      "abstract": "Radiographic assessment of cardiac size and left atrial enlargement (LAE) can be challenging in cats with suspected heart disease. Several radiographic indices, including vertebral heart size (VHS) and left atrial-specific indices, such as left atrial vertebral heart size (LA-VHS), vertebral left atrial size (VLAS), and radiographic left atrial dimension (RLAD), have been proposed to assess LAE. However, their reproducibility, repeatability and diagnostic accuracy in cats have not been fully est",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43128341",
+      "title": "Computed tomography findings in dogs with acute oropharyngeal stick injuries: 30 cases (2010-2020).",
+      "authors": "Cheung AWY, Kilduff-Taylor A, Baines E, Baines SJ",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128341/",
+      "abstract": "Oropharyngeal stick injuries (OSI) occur when dogs retrieve, carry, or chew wooden sticks, frequently leading to oropharyngeal, cervical, and less commonly thoracic and abdominal lesions. Accurately identifying diagnostic imaging features associated with acute stick injuries is crucial for guiding clinical treatment plans and improving patient outcomes. This study aimed to describe the computed tomography (CT) imaging features of acute OSIs in a cohort of dogs. A retrospective study including th",
       "category": "orthopedics",
       "summary_ko": ""
     },
