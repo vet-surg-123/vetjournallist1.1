@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 21:26 UTC",
+  "updated": "2026-12-04 10:59 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -294,17 +294,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43073020/",
       "abstract": "Conditions affecting the mandibular coronoid process and surgical approaches to it are rarely described in veterinary medicine. We describe and illustrate an alternative surgical approach to the mandibular coronoid process in two dogs. Two dogs presented with a chronic history of pain while opening the mouth. Computed tomography identified unilateral contrast-enhancing soft tissues around the proximal mandibular coronoid process. The mandibular coronoid process in each dog was approached via a t",
       "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43072603",
-      "title": "Evaluation of the association of serum paraoxonase-1 and butyrylcholinesterase activities with ultrasonographic gastrointestinal changes in dogs with acute pancreatitis.",
-      "authors": "Cordon B, Tvarijonaviciute A, Soler M, Agut A",
-      "journal": "Vet J",
-      "date": "2026 Nov 23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43072603/",
-      "abstract": "Gastrointestinal ultrasonographic (USGI) abnormalities are frequently detected in dogs with acute pancreatitis (AP), but their relationship with systemic biochemical changes has not been well studied. This retrospective study evaluated the association between serum paraoxonase-1 (PON1) and butyrylcholinesterase (BChE) activities and the presence and severity of USGI abnormalities in dogs with AP. The medical records of dogs diagnosed with AP between January 1, 2017, and January 1, 2026, were rev",
-      "category": "imaging",
       "summary_ko": ""
     },
     {
@@ -656,6 +645,17 @@
       "date": "2026 Nov 12",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43125891/",
       "abstract": "A nine-year-old intact male German shepherd and a five-year-old neutered male domestic shorthaired cat were presented with right-sided heart failure secondary to constrictive pericarditis and underwent pericardiectomy. Both had histological findings and intracardiac pressure measurements compatible with constrictive pericarditis. Intraoperatively, the dog and cat epicardia exhibited a greyish, matte discoloration. Postpericardiectomy, right-sided congestive heart failure persisted, secondary to ",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43131663",
+      "title": "Canine hindlimb function and perfusion following femoral arterial ligation versus repair for transcatheter patent ductus arteriosus occlusion.",
+      "authors": "Bowden S, Pierce KV, Keene B, Love KR, Yang C",
+      "journal": "J Vet Cardiol",
+      "date": "2026 Nov 11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131663/",
+      "abstract": "Transarterial device occlusion is the treatment of choice for patent ductus arteriosus in dogs. Following occlusion, femoral artery ligation is common and apparently well tolerated; however, there are no published functional and perfusion data comparing ligation and repair. This study evaluated whether femoral artery repair improved hindlimb perfusion and function when compared to ligation. Eleven client-owned dogs (&gt;5 kg) underwent transcatheter device occlusion of left-to-right shunting pat",
       "category": "orthopedics",
       "summary_ko": ""
     },
