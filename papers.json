@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 10:59 UTC",
+  "updated": "2026-12-05 03:30 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -286,17 +286,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43073020",
-      "title": "Description of a transtemporal surgical approach to the mandibular coronoid process region in two dogs with oral pain.",
-      "authors": "Pang YY, Hertel B, Logothetou V",
-      "journal": "J Small Anim Pract",
-      "date": "2026 Nov 23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073020/",
-      "abstract": "Conditions affecting the mandibular coronoid process and surgical approaches to it are rarely described in veterinary medicine. We describe and illustrate an alternative surgical approach to the mandibular coronoid process in two dogs. Two dogs presented with a chronic history of pain while opening the mouth. Computed tomography identified unilateral contrast-enhancing soft tissues around the proximal mandibular coronoid process. The mandibular coronoid process in each dog was approached via a t",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
       "id": "43087657",
       "title": "Genetic Characterization of a Divergent FIV Strain Using Sanger, Nanopore and Illumina Sequencing.",
       "authors": "Facile V, Gallina L, Magliocca M, Balboni A, Battilani M",
@@ -352,14 +341,14 @@
       "summary_ko": ""
     },
     {
-      "id": "43073872",
-      "title": "Efficacy and safety of atinvicitinib and oclacitinib in the control of pruritus in canine allergic dermatitis: a randomized, examiner-masked, positive-controlled multicenter clinical trial.",
-      "authors": "Heinau LK, Zschiesche E, Hakala M, Kavrik D, Hala P",
-      "journal": "BMC Vet Res",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073872/",
-      "abstract": "Atinvicitinib is a Janus kinase 1-selective-inhibitor approved for the treatment of pruritus associated with allergic dermatitis, including canine atopic dermatitis (cAD). An examiner-masked, randomized study assessed safety and clinical improvement in pruritus and dermatitis severity in dogs with allergic dermatitis following treatment with atinvicitinib (Numelvi&#xae; tablets, MSD Animal Health) or oclacitinib (Apoquel&#xae; chewable tablets, Zoetis). Client-owned dogs (n&#x2009;=&#x2009;69) w",
-      "category": "other",
+      "id": "43138488",
+      "title": "Detection of low-abundance urinary BRAF V588E mutation for early identification of subclinical urothelial carcinoma in dogs.",
+      "authors": "Breen M, Thomas R, Harris T, Seiler GS, Nelson NC",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138488/",
+      "abstract": "Due to overlap between the clinical presentations of urothelial carcinoma (UC) in dogs and more common lower urinary tract disorders, diagnosis of UC can be delayed until tumors have reached an advanced or invasive stage. To investigate the efficacy of identifying a low-abundance (&lt;10%) BRAF V588E mutation in free catch urine as a non-invasive indicator of early, subclinical UC in dogs. Free-catch urine samples from 956 healthy household dogs were submitted from which 30 dogs were enrolled. I",
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -514,17 +503,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43087643/",
       "abstract": "Continuous intravenous epoprostenol (prostacyclin, PGI2) is a cornerstone therapy for severe human pulmonary arterial hypertension, yet its hemodynamic safety profile in dogs remains incompletely defined. This study evaluated the systemic and pulmonary hemodynamic responses and acute tolerability of continuous intravenous epoprostenol titration in healthy, isoflurane-anesthetized dogs as a prerequisite for future pulmonary hypertension trials. Eight healthy beagle dogs were instrumented for inva",
       "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43074425",
-      "title": "Correction: Wolovelsky et al. Owned House Cats Show No Preference for Specific Land Cover Types When Roaming Outdoors. Animals 2026, 16, 864.",
-      "authors": "Wolovelsky L, Kadosh N, Gish M",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43074425/",
-      "abstract": "There was an error in the original publication [...].",
-      "category": "other",
       "summary_ko": ""
     },
     {
@@ -800,6 +778,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43119035/",
       "abstract": "To evaluate short-term (1-year, 3DHIP) and long-term (&gt;&#x2009;1 to &#x2264;&#x2009;5 years, ACE-X) outcomes of first-generation (ACE-X) and second-generation (3DHIP) patient-specific acetabular rim extension implants for treatment of canine hip dysplasia. Client-owned dogs with hip dysplasia were enrolled (ACE-X: 34 dogs, 61 hips; 3DHIP: 25 dogs, 50 hips). Outcomes were assessed using force plate analysis, imaging, and owner questionnaires over 12 months postoperatively. Long-term ACE-X data",
       "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43134999",
+      "title": "Deep learning-based automated Nottingham histological grading of canine invasive mammary carcinoma with a preliminary cross-species exploration on feline mammary carcinoma.",
+      "authors": "Guo Y, Zhu J, Wei T, Wang J, Li B",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134999/",
+      "abstract": "The Nottingham histological grading system (NHGS) for canine invasive mammary carcinoma relies on visual assessment, and inter-observer agreement remains below the accepted threshold for reliability, being lowest for nuclear pleomorphism (NP). We developed a deep learning system that scores all three NHGS components (tubule formation, TF; mitotic count, MC; and NP) on whole-slide images (WSIs) of confirmed canine invasive mammary carcinoma, with each score derived from a quantitative measurement",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43134908",
+      "title": "First isolation and whole genome characterization of canine adenovirus type 2 from dogs in Vietnam.",
+      "authors": "Lam Thanh N, My Tien PP, Vi NTY, Tran DH, Lan Anh NT",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134908/",
+      "abstract": "Canine adenovirus type 2 (CAV-2) is an important, globally distributed agent of the canine infectious respiratory disease complex (CIRDC). This study investigated CAV-2 in dogs in Vietnam, isolated a field strain, evaluated its replication in three cell lines, and performed whole-genome characterization. PCR targeting the E3 region detected CAV-2 in 17 of 70 (24.3%) clinical swabs from dogs with CIRDC-compatible signs. Partial E3 sequencing of three representative amplicons revealed co-circulati",
+      "category": "other",
       "summary_ko": ""
     },
     {
