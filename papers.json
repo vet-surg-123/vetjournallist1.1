@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 03:30 UTC",
+  "updated": "2026-12-06 03:07 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -250,39 +250,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43084916/",
       "abstract": "To evaluate clinical application and postoperative outcomes of traumatic, long bone fractures repaired using intramedullary nails locked with novel impaction interference design (IID) bolts. Dogs presented with traumatic long bone fractures amenable to intramedullary nail fixation were consecutively enrolled between July 2023 and December 2025. Intramedullary nails were implanted and stabilized using IID bolts in all patients enrolled. Surgery time, bolt implantation complications, drilling accu",
       "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43082252",
-      "title": "Canine Hypercalcaemia: part 1, Pathophysiology and Causes.",
-      "authors": "Cardoso M, Ward PM, Ramsey IK",
-      "journal": "J Small Anim Pract",
-      "date": "2026 Nov 25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43082252/",
-      "abstract": "Hypercalcaemia is an important metabolic abnormality that has been associated with a wide range of conditions in the dog. This paper reviews calcium regulation, the pathophysiological mechanisms leading to increased calcium concentrations and the clinical consequences. It then provides a narrative review of all reported causes of canine hypercalcaemia. Although neoplasia, particularly lymphoma, is the most frequently recognised cause, there are also important endocrine (hyperparathyroidism and h",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43078452",
-      "title": "Variation in Specialist Treatment Choice for Feline Cranial Cruciate Ligament Disease Is Associated with Recent Exposure to Adverse Clinical Scenarios.",
-      "authors": "Farrell M, Adams RJ, Jones SC, Ruixue Porcher T, Kieves N",
-      "journal": "Vet Comp Orthop Traumatol",
-      "date": "2026 Nov 24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078452/",
-      "abstract": "To investigate variation in specialist treatment choice for feline cranial cruciate ligament disease (CCLD) and determine whether recent exposure to adverse clinical scenarios influences decision-making. An online survey was distributed to veterinary specialists. Participants were randomised either to receive a priming vignette describing an adverse outcome after tibial plateau levelling osteotomy or lateral fabellotibial suture, or no priming. Respondents were subsequently presented with a scen",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43078422",
-      "title": "Cysteinyl leukotriene profiles in obstructive and non-obstructive feline lower urinary tract disease.",
-      "authors": "Bayendur SH, Tunç AC, Dinçer PFP, Saraçlı S, Acar A",
-      "journal": "Vet J",
-      "date": "2026 Nov 24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078422/",
-      "abstract": "Feline lower urinary tract disease is a complex syndrome characterized by high recurrence rates, and standard treatments targeting the cyclooxygenase pathway often lack efficacy. This suggests that alternative inflammatory mechanisms are involved in the pathology. This study aimed to investigate the role of the 5-lipoxygenase pathway and its byproducts, cysteinyl leukotrienes, along with the pro-inflammatory cytokine interleukin-18, in the pathophysiology of obstructive and non-obstructive felin",
-      "category": "other",
       "summary_ko": ""
     },
     {
@@ -715,6 +682,61 @@
       "summary_ko": ""
     },
     {
+      "id": "43140172",
+      "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with hemangiosarcoma.",
+      "authors": "Wilson-Robles H, Miller T, Jarvis J, Terrell J, Kelly TK",
+      "journal": "BMC Vet Res",
+      "date": "2026 Dec 5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140172/",
+      "abstract": "",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43139350",
+      "title": "Short- and Long-Term Complications Between Unilateral and Single-Session Bilateral Surgery for Humeral Intracondylar Fissure in 90 Dogs.",
+      "authors": "Kamieniarz K, John SK, Sprocatti M, Chitty J, Malkani RDA",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139350/",
+      "abstract": "To describe and discuss complications of unilateral versus single-session bilateral transcondylar screw (TS) placement for treatment of humeral intracondylar fissure (HIF) in a cohort of dogs. Retrospective multi-center study of dogs that underwent TS placement for treatment of HIF between 2018 and 2024. Dogs were divided in two groups if they had unilateral TS (UTS) or single-session bilateral TS (BSSTS). Complications were divided into short-term if they occurred within 90 days postoperatively",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43139344",
+      "title": "Antimicrobial-Resistant Bacteria in the External Auditory Canal of Healthy Dogs: A Culture-Based Survey with One Health Implications.",
+      "authors": "Dumont-Viollaz A, Mardones FO, García P, Guzmán-Marín B, Del Rio LC",
+      "journal": "Vet J",
+      "date": "2026 Dec 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139344/",
+      "abstract": "The external auditory canal (EAC) of dogs has characteristics that influence its bacterial colonization. When the animal is healthy, this microbiota contributes to maintaining homeostasis and protecting the EAC from opportunistic pathogens. This study characterizes the bacterial microbiota of the EAC in 191 healthy Chilean dogs through culture, MALDI-TOF identification, and antimicrobial susceptibility testing. Statistical analyses were also performed to determine (i) the evaluation of co-occurr",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43138791",
+      "title": "Improving vertebral screw placement in dogs.",
+      "authors": "Ramos RM, Mathenia AL, Jin L, Li C",
+      "journal": "Am J Vet Res",
+      "date": "2026 Dec 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138791/",
+      "abstract": "",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43138779",
+      "title": "Referral-guided veterinary specialty care is associated with positive owner experiences, perceived health benefits, and greater trust in veterinary medicine.",
+      "authors": "Saunders RS, Flory A, Clark B, Sramek A, Merkhassine M",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138779/",
+      "abstract": "To evaluate US animal owner perceptions of veterinary specialty care, including awareness, referral patterns, barriers, and the perceived impact of collaboration on animal health outcomes and trust in veterinary medicine. A cross-sectional survey of US animal owners was conducted from August to September 2025. Respondents owned dogs, cats, horses, and select large animals; had a primary care veterinarian (PCV); and had seen a veterinarian in the previous 24 months. Of 1,700 respondents, 1,368 ow",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
       "id": "43127487",
       "title": "Comparison of three immunoassays for measurement of feline insulin concentrations and investigation of the stability of feline insulin in EDTA plasma.",
       "authors": "Stahl AE, Rieder J, Packeiser EM, Volk HA, Schnelten T",
@@ -1086,28 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43094652/",
       "abstract": "Static CT measurements obtained in standardized head-neck positions (HNPs) have been proposed for the diagnosis of atlantoaxial instability (AAI), mainly on the basis of retrospective clinical studies. The objective of this cadaveric study was to evaluate how experimentally induced atlantoaxial ligament disruption affects CT-based measurements of AAI within the same small-breed dogs, using each cadaver as its own control before and after sequential ligament transection. Sagittal reconstructed CT",
       "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43080578",
-      "title": "Effect of pimobendan on right-heart remodeling in dogs with tricuspid valve dysplasia: an exploratory study.",
-      "authors": "Abbott-Johnson K, Potter B, Visser L, Scansen BA, Arai S",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080578/",
-      "abstract": "Tricuspid valve dysplasia (TVD) is a rare congenital heart defect in dogs often resulting in severe tricuspid valve regurgitation (TR). No guidelines for medical therapy have been established for dogs with severe TR. Tricuspid valve repair surgery is available for dogs but carries a moderate risk and high cost. This exploratory study evaluated the effect of oral pimobendan on chamber sizes and remodeling of the right side of the heart in dogs with TVD. Retrospective echocardiographic data from t",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43080372",
-      "title": "Association between lipid profile alterations and azotemia severity in dogs: a cross-sectional study.",
-      "authors": "Bhardwaj H, Behera A, Kumar A, Singh VK, Bhatt S",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080372/",
-      "abstract": "Renal dysfunction in dogs is accompanied by metabolic and biochemical disturbances, including dyslipidemia. However, information on the relationship between lipid abnormalities and azotemia severity remains limited. This study evaluated lipid profile alterations and their association with biochemical and hematological parameters in azotemic dogs. Clinical and laboratory records of 100 dogs presented to the Teaching Veterinary Clinical Complex, Bihar Veterinary College, Patna, India, between Apri",
-      "category": "internal",
       "summary_ko": ""
     }
   ]
