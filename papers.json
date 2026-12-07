@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 03:07 UTC",
+  "updated": "2026-12-07 03:13 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -10,17 +10,6 @@
     "other": "기타"
   },
   "papers": [
-    {
-      "id": "43085194",
-      "title": "Pharmacological cardioversion of atrial flutter with oral sotalol in a dog.",
-      "authors": "Cavalleri G, Oricco S, Quintavalla C, Apolloni I, Crosara S",
-      "journal": "J Vet Cardiol",
-      "date": "2026 Oct 31",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085194/",
-      "abstract": "A nine-year-old male Cane corso was referred for a tachyarrhythmia in the absence of symptoms. The electrocardiogram showed a narrow-QRS tachycardia with regular rhythm at 360 beats per minute. A positive atrial deflection in the ST segment was evident in leads I, II, III, augmented Vector Foot (aVF), and V2-V6. Based on these findings, typical reverse or atypical atrial flutter with 1:1 conduction was suspected. After oral administration of sotalol, the ventricular rate decreased, and flutter w",
-      "category": "other",
-      "summary_ko": ""
-    },
     {
       "id": "43110904",
       "title": "Diagnosis of parachute mitral valve dysplasia in two cats.",
@@ -242,17 +231,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43084916",
-      "title": "Prospective clinical evaluation of an impaction interference bolt design for intramedullary nail fracture fixation in dogs.",
-      "authors": "Hanlon J, Kim SE",
-      "journal": "J Am Vet Med Assoc",
-      "date": "2026 Nov 25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084916/",
-      "abstract": "To evaluate clinical application and postoperative outcomes of traumatic, long bone fractures repaired using intramedullary nails locked with novel impaction interference design (IID) bolts. Dogs presented with traumatic long bone fractures amenable to intramedullary nail fixation were consecutively enrolled between July 2023 and December 2025. Intramedullary nails were implanted and stabilized using IID bolts in all patients enrolled. Surgery time, bolt implantation complications, drilling accu",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
       "id": "43087657",
       "title": "Genetic Characterization of a Divergent FIV Strain Using Sanger, Nanopore and Illumina Sequencing.",
       "authors": "Facile V, Gallina L, Magliocca M, Balboni A, Battilani M",
@@ -304,6 +282,28 @@
       "date": "2026 Nov 20",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43087651/",
       "abstract": "Canine degenerative myelopathy (DM) is a progressive, non-inflammatory neurodegenerative disease of the spinal cord that primarily affects middle-aged to older dogs and is closely related to human amyotrophic lateral sclerosis (ALS). This narrative review synthesises current knowledge on the aetiology, clinical presentation, diagnosis, and therapy of canine DM, based on a literature search conducted between October 2024 and May 2025 using Scopus, PubMed, and Google Scholar; included primary stud",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43144579",
+      "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
+      "authors": "Hiramoto M, Shiozawa N, Ishikawa C, Tanaka K, Sekiguchi N",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144579/",
+      "abstract": "A 7-month-old intact female American shorthair cat was referred for dyspnea and regurgitation. Echocardiography and cardiac computed tomography (CT) with electrocardiography (ECG) gating demonstrated atrial situs inversus, with the left-sided atrium receiving the cranial and caudal vena cavae and the right-sided atrium receiving the pulmonary veins. The left-sided morphologic right atrium was connected to the morphologic left ventricle (LV), whereas the right-sided morphologic left atrium was co",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43144578",
+      "title": "Efficacy of combined intravenous and intramuscular phenobarbital for the control of cluster seizures in dogs: a retrospective study of 53 cases.",
+      "authors": "Mielke JFDS, Chaves JNF, Sekita AMT, Mangini LT, Freisleben P",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144578/",
+      "abstract": "Cluster seizures (CS) are a common neurologic emergency in dogs and may require additional antiseizure treatment after benzodiazepine administration. Clinical outcomes associated with combined intravenous (IV) and intramuscular (IM) phenobarbital (PB) administration have not been well characterized. Describe clinical outcomes associated with a PB loading regimen combining IV and IM administration in dogs with CS. Fifty-three client-owned dogs with CS. Retrospective study of dogs treated for CS b",
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -436,17 +436,6 @@
       "date": "2026 Nov 2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43118144/",
       "abstract": "Struvite urolithiasis in dogs, but not cats, is commonly associated with urease-producing Staphylococcus spp. Whether bacteria other than Staphylococcus contribute to ammonia production through other metabolic routes remains unexplored. Determine and characterize the taxonomic composition and ammonia-producing metabolic activity of the microbial community within struvite uroliths from dogs and cats using deep-sequencing metatranscriptomics. Extraction of RNA and shotgun metatranscriptomic sequen",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43085193",
-      "title": "Frequency of arrhythmias detected in 53,708 canine electrocardiograms by breed, life stage, and sex.",
-      "authors": "Gentile-Solomon J, Castaneda EL, Grimaldi DA, Spake AK, Estrada AH",
-      "journal": "J Vet Cardiol",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085193/",
-      "abstract": "The purpose of this study was to describe the frequency of arrhythmias detected in unsedated canine patients from general practice settings. A total of 57,950 canine electrocardiograms (ECGs) were retrospectively collected, of which 53,708 met the inclusion criteria. Recordings were evaluated by a board-certified cardiologist. If an arrhythmia was present in the ECG tracing, the cardiologist categorized the arrhythmia using pre-established keywords. The number of dogs with at least one arrhythmi",
       "category": "other",
       "summary_ko": ""
     },
@@ -660,25 +649,14 @@
       "summary_ko": ""
     },
     {
-      "id": "43087524",
-      "title": "Intact Cell Ultrastructure Is Sufficient for the Intestinal Protective Activity of Canine-Derived Lactobacillus acidophilus Against Dextran Sulfate Sodium-Induced Colitis.",
-      "authors": "Song C, Song J, Tang X, Wen M, Wang X",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087524/",
-      "abstract": "Chronic inflammatory enteropathy is common and clinically challenging in dogs. Probiotics are explored as dietary adjuncts, but how inactivation methods affect strain performance remains unclear. This study compared viable, heat-killed, electron beam-inactivated (3 kGy), and cell-free supernatant (CFS) preparations of canine-origin Lactobacillus acidophilus L1 in a DSS-induced mouse colitis model. Heat-killed L1 retained intact ultrastructure and matched viable cells in attenuating disease activ",
+      "id": "43143093",
+      "title": "Letter to the Editor: Comment: Construct Failure Following Cranial Closing Wedge Osteotomy of Canine Tibia Using Locking Plates.",
+      "authors": "Roe SC",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143093/",
+      "abstract": "",
       "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087516",
-      "title": "First Detection of Raccoon Dog and Fox Amdoparvovirus in a Clinically Ill Domestic Dog in Croatia.",
-      "authors": "Ćorić I, Miletić G, Gudan Kurilj A, Barbić L, Kovač S",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087516/",
-      "abstract": "Raccoon dog and fox amdoparvovirus (RFAV), classified as Amdoparvovirus carnivoran3, was recently identified in domestic dogs, though its clinical significance remains unclear. This study describes RFAV detection in a 4-year-old female Doberman Pinscher with multisystemic disease, including progressive weight loss, poor coat condition, ocular lesions, hyperkeratosis of the nasal planum and footpads, and marked icterus. Clinical progression and laboratory parameters were monitored during hospital",
-      "category": "other",
       "summary_ko": ""
     },
     {
@@ -799,6 +777,28 @@
       "date": "2026 Dec 1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43119035/",
       "abstract": "To evaluate short-term (1-year, 3DHIP) and long-term (&gt;&#x2009;1 to &#x2264;&#x2009;5 years, ACE-X) outcomes of first-generation (ACE-X) and second-generation (3DHIP) patient-specific acetabular rim extension implants for treatment of canine hip dysplasia. Client-owned dogs with hip dysplasia were enrolled (ACE-X: 34 dogs, 61 hips; 3DHIP: 25 dogs, 50 hips). Outcomes were assessed using force plate analysis, imaging, and owner questionnaires over 12 months postoperatively. Long-term ACE-X data",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43140813",
+      "title": "Evaluation of lymphocyte count and albumin concentration product in dogs with epilepsy.",
+      "authors": "Koo Y, Chae Y, Yun T, Kim H, Kang BT",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140813/",
+      "abstract": "Hematologic inflammatory parameters are widely used as diagnostic and monitoring tools for various diseases in both humans and animals, and reduced lymphocyte counts and albumin concentrations have been reported in association with epilepsy. This retrospective study aimed to evaluate the lymphocyte-albumin product (LA; calculated by multiplying the lymphocyte count by the serum albumin concentration) in dogs with epilepsy to determine whether LA is associated with epilepsy and whether it differs",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43140425",
+      "title": "Radiographic and clinical outcome of vital pulp therapy using a resin-modified calcium silicate material: a retrospective study of 107 teeth in 68 dogs (2013-2025).",
+      "authors": "Richman LW, Song E, Beebe D",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140425/",
+      "abstract": "Vital pulp therapy (VPT) is an endodontic procedure aimed at preserving pulp vitality in compromised teeth. In veterinary patients, it is commonly performed on strategic teeth in cases of malocclusion or recent tooth fracture. This study retrospectively evaluated the clinical and radiographic outcomes of VPT in dogs using a resin-modified calcium silicate material (TheraCal LC) as the pulp dressing agent and explored clinical variables for association with treatment outcome. Medical records were",
       "category": "orthopedics",
       "summary_ko": ""
     },
