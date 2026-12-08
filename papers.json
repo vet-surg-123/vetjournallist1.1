@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 03:13 UTC",
+  "updated": "2026-12-08 07:31 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -605,47 +605,36 @@
       "summary_ko": ""
     },
     {
-      "id": "43087528",
-      "title": "Intraoperative Ketamine Infusion and Postoperative Pain Trajectories, Rescue Analgesia, and Persistent Postsurgical Pain in Dogs Undergoing Orthopedic Surgery: A Retrospective Cohort Study.",
-      "authors": "Gunter AE, Azevedo TMBPR, Maxwell EA, Miscioscia EL, Portela DA",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087528/",
-      "abstract": "Ketamine is included in multimodal analgesic protocols, but evidence for its benefit on postoperative and persistent pain in dogs is limited. This retrospective cohort study evaluated the association between perianesthetic ketamine infusion and postoperative pain trajectories, rescue analgesia, and signs of persistent postsurgical pain in 508 client-owned dogs undergoing orthopedic surgery (May 2023-June 2024). Signalment, procedure, anesthetic management, pain scores, and rescue opioids during ",
-      "category": "orthopedics",
+      "id": "43148719",
+      "title": "Goat milk probiotic yogurt as a post-pharmacotherapy adjuvant improves clinical outcomes and gastrointestinal health of dogs with canine leishmaniasis caused by Leishmania infantum.",
+      "authors": "da Costa CF, Estrela-Lima A, de Pinho FA, Oliveira HSS, da Luz TC",
+      "journal": "Vet J",
+      "date": "2026 Dec 7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148719/",
+      "abstract": "Canine leishmaniasis (CanL) caused by Leishmania infantum is a multisystemic disease with gastrointestinal alterations, including dysbiosis and its consequences. We hypothesized that a standardized goat milk probiotic yogurt (GMPY), administered as an adjuvant after anti-CanL pharmacotherapy, would improve clinical response and enteric health beyond the effects of drugs alone. Fifty-two dogs were evaluated over 80 days; 44L. infantum PCR-positive dogs were assigned to groups: G-CanL-1 (n=18) rec",
+      "category": "internal",
       "summary_ko": ""
     },
     {
-      "id": "43087527",
-      "title": "Evaluation of Laryngeal View and Video-Based Percentage of Glottic Opening Scoring in Dogs Using a Video Laryngoscope.",
-      "authors": "Jeong SH, Kim SG, Han HJ",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087527/",
-      "abstract": "Direct laryngoscopy provides a transient view of the canine larynx that is difficult to document or review. We compared direct and monitor laryngeal views obtained using a video laryngoscope and evaluated the reproducibility of video-based percentage of glottic opening (POGO) scoring in clinical dogs. In a prospective study, an operator assessed modified Cormack-Lehane (C-L) grades by direct line of sight and on the monitor, without repositioning the blade, in 20 dogs. Three blinded raters indep",
-      "category": "other",
+      "id": "43146742",
+      "title": "Reirradiation in Canine and Feline Oncology: A Systematic Review of Clinical Outcomes, Toxicity and Cumulative Dose Reporting.",
+      "authors": "Oliveira WDS",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146742/",
+      "abstract": "Reirradiation may provide further local treatment for recurrent veterinary tumours, but its benefits and cumulative normal-tissue risks are uncertain. This systematic review examined outcomes, toxicity and dose reporting after second or later radiotherapy courses in dogs and cats. Five databases were first searched on 5 January 2026 and updated through 22 August 2026; supplementary sensitivity searches were performed on 25 September 2026. Fifty-seven reports were assessed and 44 primary reports ",
+      "category": "oncology",
       "summary_ko": ""
     },
     {
-      "id": "43087526",
-      "title": "Infrared Thermography of Periocular Temperature in Cats During Exhibitions: A Pilot Study.",
-      "authors": "Vojtkovská V, Konečná N, Kadlecová G, Voslářová E",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087526/",
-      "abstract": "Cat exhibitions may influence cats' physiological responses, warranting further investigation. This study evaluated infrared thermography (IRT) for assessing periocular temperature in cats under exhibition conditions. Images were obtained from 55 cats: 21 during home visits, 26 at an exhibition, and eight in both settings. Independent groups (n = 47) were compared using linear mixed-effects models; paired observations were analyzed separately. In the main model, adjusted for age, hair length, se",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087525",
-      "title": "Review of Achilles Tendon Rupture in Dogs and a Case Report of a Novel Surgical Repair Technique.",
-      "authors": "Bufalari A, Forti D, Ratto VF, Cupido S, Candon G",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087525/",
-      "abstract": "Rupture of the Achilles (common calcaneal) tendon remains one of the most demanding soft-tissue injuries in canine orthopaedic surgery, and recent large-cohort evidence confirms that no single surgical or postoperative strategy is clearly superior across all cases. This article first provides an updated, critical review of the anatomy, aetiology, diagnosis, and surgical management of Achilles tendon rupture in dogs, covering core suture patterns, biological and synthetic augmentation techniques,",
-      "category": "orthopedics",
+      "id": "43146637",
+      "title": "Prompt detection and neutralization of occult gastroesophageal acidic reflux reduces postoperative regurgitation in dogs.",
+      "authors": "Bray J, Stonebrook C, Lyons B, Lawrence A, Burns M",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146637/",
+      "abstract": "To investigate the incidence of occult gastroesophageal reflux (GER) during anesthesia and assess whether intraoperative detection and neutralization could reduce post anesthetic regurgitation. Clinical prospective study. A total of 66 monitored; 364 controls. All dogs undergoing anesthesia with an anticipated anesthesia time&#x2009;&#x2265;30&#x2009;min were eligible. Anesthesia protocols were assigned independently by the anesthesia team. For monitored dogs, esophageal pH was continuously reco",
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -727,12 +716,12 @@
     },
     {
       "id": "43126441",
-      "title": "Patterns of Medically Important Antimicrobial Use Among Companion Dogs in the Golden Retriever Lifetime Study, 2012-2024.",
+      "title": "Patterns of medically important antimicrobial use among companion dogs in the golden retriever lifetime study, 2012-2024.",
       "authors": "Idris I, Awosile B",
       "journal": "Vet J",
       "date": "2026 Dec 2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126441/",
-      "abstract": "Antimicrobial use (AMU) in companion dogs is usually measured from practice records, which cannot show how exposure accumulates in individual dogs. This descriptive secondary analysis used antibiotic records collected prospectively in the Golden Retriever Lifetime Study, a cohort of 3,044 dogs enrolled in the USA in 2012-2015 and followed annually. The analysis included 2,878 dogs with at least one annual study record (12,067 dog-study-years; September 2012 to September 2024). Antibiotic records",
+      "abstract": "Antimicrobial use (AMU) in companion dogs is usually measured from practice records, which cannot show how exposure accumulates in individual dogs. This descriptive secondary analysis used antibiotic records collected prospectively in the Golden Retriever Lifetime Study, a cohort of 3044 dogs enrolled in the USA in 2012-2015 and followed annually. The analysis included 2878 dogs with at least one annual study record (12,067 dog-study-years; September 2012 to September 2024). Antibiotic records w",
       "category": "other",
       "summary_ko": ""
     },
@@ -778,6 +767,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43119035/",
       "abstract": "To evaluate short-term (1-year, 3DHIP) and long-term (&gt;&#x2009;1 to &#x2264;&#x2009;5 years, ACE-X) outcomes of first-generation (ACE-X) and second-generation (3DHIP) patient-specific acetabular rim extension implants for treatment of canine hip dysplasia. Client-owned dogs with hip dysplasia were enrolled (ACE-X: 34 dogs, 61 hips; 3DHIP: 25 dogs, 50 hips). Outcomes were assessed using force plate analysis, imaging, and owner questionnaires over 12 months postoperatively. Long-term ACE-X data",
       "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43146709",
+      "title": "FelineVMA 2026 position statement on Cat Friendly interactions and handling.",
+      "authors": "",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146709/",
+      "abstract": "",
+      "category": "other",
       "summary_ko": ""
     },
     {
