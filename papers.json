@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 07:31 UTC",
+  "updated": "2026-12-09 06:34 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -561,17 +561,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43087551",
-      "title": "Matrix Metalloproteinase Expression in Canine Cutaneous Mast Cell Tumours: Clinicopathological Associations and Prognostic Value of MMP-9.",
-      "authors": "Prada J, Peña L, Alves A, Romero J, Oliveira A",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 13",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087551/",
-      "abstract": "Canine cutaneous mast cell tumours (MCTs) exhibit variable biological behaviour, requiring additional prognostic biomarkers to refine risk stratification. This study evaluated matrix metalloproteinase (MMP)-1, MMP-2, and MMP-9 immunohistochemical expression in 90 paraffin-embedded cutaneous MCTs, assessing correlations with clinicopathological features and outcome. MMP-9 expression significantly associated with histological grade (p = 0.001), tumour size (p = 0.040), age (p = 0.021), Ki-67 index",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
       "id": "43125891",
       "title": "Long-term curative treatment of recurrent right-sided congestive heart failure after pericardiectomy secondary to epicarditis in a dog and cat with colchicine and prednisolone.",
       "authors": "Schreiber N, Nolff MC, Meira C, Grest P, Glaus T",
@@ -591,17 +580,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43131663/",
       "abstract": "Transarterial device occlusion is the treatment of choice for patent ductus arteriosus in dogs. Following occlusion, femoral artery ligation is common and apparently well tolerated; however, there are no published functional and perfusion data comparing ligation and repair. This study evaluated whether femoral artery repair improved hindlimb perfusion and function when compared to ligation. Eleven client-owned dogs (&gt;5 kg) underwent transcatheter device occlusion of left-to-right shunting pat",
       "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087530",
-      "title": "A Preliminary Study of Multidimensional Welfare Assessment and Management Practices in Companion Dogs: Differences According to Owner and Dog Characteristics.",
-      "authors": "Choi Y, Lee J, Kang H",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087530/",
-      "abstract": "This study assessed companion dog welfare across multiple domains using owner-observable information and examined differences in welfare scores according to owner and dog characteristics. Drawing on the Five Domains Model and previous research, we developed an owner-reported welfare assessment tool covering four domains: environment (16 items), physical health (24 items), behavior and mental state (29 items), and management (17 items). An online survey included 206 adult dog owners. We also comp",
-      "category": "other",
       "summary_ko": ""
     },
     {
@@ -778,6 +756,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146709/",
       "abstract": "",
       "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43151723",
+      "title": "Establishment of reference data for canine erythrocyte membrane fatty acid balance to reduce disease risk.",
+      "authors": "Harauma A, Nishida R, Hoshi Y, Yokoi C, Ozaki K",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151723/",
+      "abstract": "The physiological functions of omega-3 (&#x3c9;3) and omega-6 (&#x3c9;6) fatty acids in mammals have been extensively investigated, establishing approximate optimal levels and balances in human health. The fatty acid balance in vivo is evaluated by measuring the erythrocyte membrane fatty acid composition, which reflects long-term dietary intake. Among the available indices, the erythrocyte membrane (EPA&#x202f;+&#x202f;DHA)% and the &#x3c9;6/&#x3c9;3 ratio have been widely used. However, there ",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43151069",
+      "title": "Case Report: Change in the (18)F-fluorodeoxyglucose avidity of the pituitary lesion following trilostane treatment in a dog with presumptive pituitary-dependent hypercortisolism.",
+      "authors": "Lee Y, Koo Y, Chae Y, Hyun SH, Yun T",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151069/",
+      "abstract": "A 6-year-old spayed female Maltese dog was presented with an 11-month history of polyuria and polydipsia and four seizure episodes within 24&#x202f;h before referral. The clinical presentation, adrenocorticotropic hormone-stimulation test results, clinicopathological findings, and abdominal ultrasonography were consistent with pituitary-dependent hypercortisolism (PDH). Magnetic resonance imaging (MRI) revealed a pituitary microtumor, measuring 5.25&#x202f;&#xd7;&#x202f;3.88&#x202f;&#xd7;&#x202f",
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
