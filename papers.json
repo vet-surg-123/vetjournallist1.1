@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 06:34 UTC",
+  "updated": "2026-12-10 10:16 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -517,50 +517,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43087575",
-      "title": "Differences in Nutrient Metabolism Between Male and Female Cats Based on Integrated Gut Microbiota and Serum Metabolomics Analysis.",
-      "authors": "Qin R, Ning Z, Zhang X, Tian W, Liu X",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 13",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087575/",
-      "abstract": "The purpose of this study is to investigate the effects of sex on the nutritional metabolism of domestic cats. Twelve healthy 1-year-old Chinese domestic cats (equal numbers of males and females) were randomly assigned to a female group (F group) and a male group (M group). They were fed the same diet for a 30-day experimental period. This study involved measuring growth performance, apparent total tract digestibility of nutrients, and Serum biochemical indices, combined with a comprehensive ana",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087564",
-      "title": "Extracellular Vesicles Mediate Feline Panleukopenia Virus to Suppress IFN-ω-Induced Antiviral Cytokine Expression.",
-      "authors": "Xu G, Jin M, Liang C, Zhang J, Li J",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 13",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087564/",
-      "abstract": "The immune escape and cross-host transmission mechanisms of feline panleukopenia virus (FPV) remain poorly elucidated, and extracellular vesicles (EVs) play critical regulatory roles in viral infection progression. To explore the molecular mechanism by which EVs mediate FPV infection, proliferation, and immune escape, EVs were isolated from FPV-infected F81 cells and peripheral blood of FPV-affected cats in this study. CD63 antibody-based magnetic bead immunoaffinity chromatography was applied f",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087563",
-      "title": "Physiologic Effects of Assisted Ventilation with Preserved Spontaneous Breathing Versus Controlled Ventilation in Anesthetized Dogs.",
-      "authors": "Jeong JM, Yoo SW, Park JH, Moon CH, Lee LY",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 13",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087563/",
-      "abstract": "Pressure support ventilation (PSV) is an assisted ventilation mode that supports spontaneous inspiratory efforts, whereas pressure-controlled ventilation (PCV) delivers mechanically controlled breaths. This randomized crossover study compared the cardiopulmonary effects of PSV and PCV in five clinically healthy adult Beagle dogs undergoing general anesthesia. Each dog underwent two anesthetic sessions separated by a minimum 2-week washout period. Hemodynamic variables, respiratory mechanics, and",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087553",
-      "title": "Deep Feature Fusion and Hybrid Machine Learning for Canine Dermatological Image Classification.",
-      "authors": "Yonar H",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 13",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087553/",
-      "abstract": "Automated classification of canine dermatological images is challenging because visually overlapping lesions, uncertain repository labels, and repeated or transformed source photographs can influence performance estimates. This study evaluated fixed ImageNet-pretrained DenseNet201, ResNet50, and EfficientNetB0 features, alone and in fusion, with support vector machine (SVM), multilayer perceptron (MLP), and logistic regression classifiers for six repository-provided categories. Transformation-ro",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
       "id": "43125891",
       "title": "Long-term curative treatment of recurrent right-sided congestive heart failure after pericardiectomy secondary to epicarditis in a dog and cat with colchicine and prednisolone.",
       "authors": "Schreiber N, Nolff MC, Meira C, Grest P, Glaus T",
@@ -580,6 +536,39 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43131663/",
       "abstract": "Transarterial device occlusion is the treatment of choice for patent ductus arteriosus in dogs. Following occlusion, femoral artery ligation is common and apparently well tolerated; however, there are no published functional and perfusion data comparing ligation and repair. This study evaluated whether femoral artery repair improved hindlimb perfusion and function when compared to ligation. Eleven client-owned dogs (&gt;5 kg) underwent transcatheter device occlusion of left-to-right shunting pat",
       "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43154270",
+      "title": "Sex, age and ancestral genomic lineage as independent predictors of tumor malignancy and anatomical distribution in dogs: a hospital-based retrospective study in Mexico.",
+      "authors": "Espino-Moreno G, Ramírez-Chequer JA, Alvarado-Aguilar DM, Castrellón-Ahumada VE, López-Carlos MA",
+      "journal": "Vet J",
+      "date": "2026 Dec 8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154270/",
+      "abstract": "Neoplastic disease is a major cause of death in companion animals worldwide. While breed-specific cancer predispositions have been studied extensively, the role of broader ancestral genomic clusters and baseline clinical-demographic variables remains poorly defined. We conducted a single-center, hospital-based retrospective, observational study of 1,273 histopathological records from dogs in west-central Mexico (2001-2010) to identify factors associated with tumor malignancy, histological tissue",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43154181",
+      "title": "Increased time to extubation is associated with reduced risk of reintubation: a retrospective study of 225 French bulldogs undergoing airway surgery.",
+      "authors": "Benham-Crosswell F, Palacios-Jimenez C",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154181/",
+      "abstract": "To assess if time to extubation or pre-recovery sedation reduces the risk of recovery complications in French bulldogs undergoing routine airway surgery due to brachycephalic obstructive airway syndrome. Single centre, retrospective analysis of 225 cases. Signalment, anaesthetic protocol, surgical details and recovery complications were extracted. An accordion recovery complication score was developed. Associations were tested between pre-recovery sedation and recovery complication score (Mann-W",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43153805",
+      "title": "Indicators of canine cognitive decline are associated with quality of life and euthanasia decisions in a Dog Aging Project cohort.",
+      "authors": "Franks BD, Patterson KM, Creevy KE, Bridges S, Dog Aging Project Consortium",
+      "journal": "Am J Vet Res",
+      "date": "2026 Dec 8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153805/",
+      "abstract": "To investigate relationships among canine cognitive decline (CCD), perimortem quality of life (QoL), and reasons for euthanasia and whether sensory deficits affect these relationships. Dog Aging Project participants with euthanasia as the manner of death and a Canine Social and Learned Behavior (CSLB) survey submitted within 12 months of death were included. Dogs were grouped by CSLB score (CCD-affected, &#x2265; 50; CCD-potentially-affected, 40 to 49; CCD-unaffected, &lt; 40). Quality of life r",
+      "category": "other",
       "summary_ko": ""
     },
     {
@@ -756,6 +745,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146709/",
       "abstract": "",
       "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43156574",
+      "title": "Evaluation of urine glutathione peroxidase 4 in dogs with chronic kidney disease.",
+      "authors": "Hsu WL, Huang SH, Chang WH, Wu VC, Chen YH",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156574/",
+      "abstract": "Ferroptosis is a regulated cell death pathway triggered by iron-dependent lipid peroxidation and this causes subsequent membrane damage. By reducing lipid peroxides, GPX4 functions as a critical antioxidant enzyme and a key regulator of ferroptosis. The role of GPX4 in dogs with chronic kidney disease (CKD) remains unknown. This study investigated the association between urine GPX4 concentration and CKD severity. Urine GPX4 concentrations were measured using a commercial canine ELISA kit, and th",
+      "category": "internal",
       "summary_ko": ""
     },
     {
