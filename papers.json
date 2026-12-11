@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 10:16 UTC",
+  "updated": "2026-12-11 11:29 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -231,58 +231,36 @@
       "summary_ko": ""
     },
     {
-      "id": "43087657",
-      "title": "Genetic Characterization of a Divergent FIV Strain Using Sanger, Nanopore and Illumina Sequencing.",
-      "authors": "Facile V, Gallina L, Magliocca M, Balboni A, Battilani M",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087657/",
-      "abstract": "Feline immunodeficiency virus (FIV) is characterized by extensive genetic variability, particularly within the env gene, complicating its molecular characterization and subtype classification. This study aimed to characterize the complete env gene of a previously identified divergent Italian FIV strain by comparing Sanger, Oxford Nanopore, and Illumina sequencing. Nanopore and Illumina reads were analyzed using de novo and reference-guided approaches, where intrahost variability, recombination, ",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087656",
-      "title": "Cholinesterase Inhibitors in the Management of Canine Cognitive Dysfunction: A Review on the Mechanisms of Action, Current Evidence from Experimental and Clinical Studies, and Future Directions.",
-      "authors": "Trobec T",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087656/",
-      "abstract": "Canine cognitive dysfunction is a progressive, age-related neurodegenerative disorder that shares several clinical and neuropathological features with human Alzheimer's disease, although important differences exist between the two conditions. The central mechanisms underlying the pathophysiology of canine cognitive dysfunction include the accumulation of amyloid-&#x3b2; plaques, cytoplasmic deposits of phosphorylated tau protein with rarely observed neurofibrillary tangles, cortical brain atroph",
+      "id": "43165587",
+      "title": "Severe pain associated with intracranial and spinal subarachnoid hemorrhage in a dog with acute leukemia.",
+      "authors": "Lee HS, Yun G, Hong HK, Kwon NH, Ko BG",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165587/",
+      "abstract": "A 15-year-old neutered male Shih Tzu with previously diagnosed acute leukemia was presented with acute, severe cervical pain. Thrombocytopenia had progressively worsened during the 17&#xa0;days before presentation and was severe on admission (platelet count, 16&#xa0;K/&#x3bc;L). Neurological examination revealed marked cervical hyperesthesia, with no abnormalities in mentation, gait, postural reactions, spinal reflexes, or cranial nerve assessment. Paroxysmal pain episodes subsequently developed",
       "category": "neurosurgery",
       "summary_ko": ""
     },
     {
-      "id": "43087655",
-      "title": "Between Public Service and Animal Welfare: The Legal Protection of Working Dogs in Polish Customs and Tax Service.",
-      "authors": "Haładyj A, Kruk E, Sagan-Martko M, Nowak I, Nowak A",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087655/",
-      "abstract": "Working dogs employed by the Polish Customs and Tax Service perform specialized tasks in customs control and fiscal enforcement, including the detection of prohibited and undeclared goods. Their public-service role raises important questions concerning the adequacy of the legal framework governing their welfare. This study examines the legal protection of working dogs in the Polish Customs and Tax Service and assesses whether applicable regulations provide comprehensive safeguards throughout the",
+      "id": "43165583",
+      "title": "Response to letter regarding simethicone in capsule endoscopy in dogs: clearer images are not a clinical outcome.",
+      "authors": "Jeong W, Kim G, Kim S, Ryu MO, Seo KW",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165583/",
+      "abstract": "",
       "category": "other",
       "summary_ko": ""
     },
     {
-      "id": "43087652",
-      "title": "Maternal Maillard Flavor Diet Is Associated with Altered Amniotic Fluid and Milk Volatile Profiles and Greater Starter Preference and Intake in Cashmere Goat Kids.",
-      "authors": "Chen P, Jin L, Nuo M, Yang D, Wang Q",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087652/",
-      "abstract": "This study investigated whether a maternal Maillard flavor diet was associated with altered volatile profiles in amniotic fluid and milk and with differences in offspring feeding preference, growth, selected blood biomarkers, and candidate appetite- and olfactory-related gene expression in cashmere goats. Forty healthy pregnant cashmere goats were randomly assigned to a control group (CON) receiving a basal diet or a Maillard reaction product group (MFD) receiving the basal diet supplemented wit",
+      "id": "43165582",
+      "title": "Letter regarding simethicone in capsule endoscopy in dogs: clearer images are not a clinical outcome.",
+      "authors": "Koulaouzidis A",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165582/",
+      "abstract": "",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087651",
-      "title": "Canine Degenerative Myelopathy: A Narrative Review of Aetiology, Clinical Signs, Diagnosis, and Therapy.",
-      "authors": "Brückler MS, Reicher B, Mucha M",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087651/",
-      "abstract": "Canine degenerative myelopathy (DM) is a progressive, non-inflammatory neurodegenerative disease of the spinal cord that primarily affects middle-aged to older dogs and is closely related to human amyotrophic lateral sclerosis (ALS). This narrative review synthesises current knowledge on the aetiology, clinical presentation, diagnosis, and therapy of canine DM, based on a literature search conducted between October 2024 and May 2025 using Scopus, PubMed, and Google Scholar; included primary stud",
-      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -440,83 +418,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43087645",
-      "title": "The Causes of Homelessness Among Dogs and the Role of Shelters in Its Prevention.",
-      "authors": "Pilarczyk B, Bąkowska M, Pilarczyk R, Tomza-Marciniak A, Matusevičius P",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087645/",
-      "abstract": "Animal shelters play a vital role in providing care for homeless animals and preparing them for adoption; however, homelessness still poses a significant challenge to the animal welfare system. In the case of dogs, the success of the adoption process is strongly influenced by their behaviour, which is shaped by both their previous life experiences and the shelter environment. The aim of this study was to evaluate the significance of behavioural problems in shelter dogs for the adoption process, ",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087643",
-      "title": "Systemic and Pulmonary Hemodynamic Tolerability of Escalating Intravenous Epoprostenol Infusion in Isoflurane-Anesthetized Healthy Dogs.",
-      "authors": "Semba S, Farag A, Yoshida T, Shimada K, Tanaka R",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087643/",
-      "abstract": "Continuous intravenous epoprostenol (prostacyclin, PGI2) is a cornerstone therapy for severe human pulmonary arterial hypertension, yet its hemodynamic safety profile in dogs remains incompletely defined. This study evaluated the systemic and pulmonary hemodynamic responses and acute tolerability of continuous intravenous epoprostenol titration in healthy, isoflurane-anesthetized dogs as a prerequisite for future pulmonary hypertension trials. Eight healthy beagle dogs were instrumented for inva",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087615",
-      "title": "Musculoskeletal Health in Search-And-Rescue Dogs: Occupational Injuries, Prevention, and Conditioning.",
-      "authors": "Lee DY, Kim GM",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087615/",
-      "abstract": "Search-and-rescue (SAR) dogs perform physically demanding tasks involving prolonged searches, repeated jumping, and movement across unstable terrain. This narrative review summarizes evidence on acute occupational injuries, long-term musculoskeletal health, potential risk factors, and physical conditioning in SAR dogs, supplemented by research on other working and sporting dogs where SAR-specific evidence was limited. Deployment studies consistently identify paw-pad injuries, cuts, and abrasions",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087612",
-      "title": "Tectorigenin Supplementation Enhances Cytoplasmic Competence and Promotes Subsequent Embryo Development in Tan Sheep Oocytes During In Vitro Maturation.",
-      "authors": "Zhao M, Min S, Liu H, Wang J, Lei A",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087612/",
-      "abstract": "Tectorigenin, a natural isoflavonoid, exhibits antioxidant and lipid-regulating properties, but its effects on ovine oocyte maturation remain unexplored. This study investigated the impact of tectorigenin supplementation during in vitro maturation (IVM) on cytoplasmic quality, mitochondrial function, lipid homeostasis, and subsequent embryonic development in Tan sheep oocytes. Oocytes were matured with graded tectorigenin concentrations (0, 1, 10, 50 &#x3bc;M). While no significant difference wa",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087601",
-      "title": "Effects of Embryonic Deoxynivalenol Exposure on Intestinal Health and Growth Performance in Broiler Chickens.",
-      "authors": "Adugna C, Du J, Li S, Tang Q, Zhang S",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087601/",
-      "abstract": "Deoxynivalenol (DON), a Fusarium-derived mycotoxin, commonly contaminates cereal-based poultry feeds. Although its post-hatch toxicity is well documented, the consequences of embryonic exposure remain poorly understood. This study investigated the effects of embryonic DON exposure on growth performance and intestinal health in broiler chickens. On embryonic day 14, 336 viable embryos were randomly assigned to three groups: saline control (C), low-dose DON (LD; 0.5 DON ng/egg), and high-dose DON ",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087581",
-      "title": "From Anatomical Representation to Quantitative Measurement: A Deep Learning-Based Multi-View Framework for Automated Cardiac Size Assessment in Canine Thoracic Radiographs.",
-      "authors": "Qin R, Chang J, Ze X, Jiang H, Wang T",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087581/",
-      "abstract": "Accurate and reproducible quantitative assessment of cardiac size from thoracic radiographs remains challenging because conventional measurements require manual identification of multiple anatomical structures and geometric relationships. This study develops an automated multi-view image analysis system for quantitative cardiac measurement in canine thoracic radiographs. The proposed system integrates anatomical segmentation, keypoint localization, geometric measurement, and quantitative agreeme",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43087578",
-      "title": "Acute Exercise-Associated Collapse in a Racing Siberian Husky: A Case Report.",
-      "authors": "Roger V, Grandjean D, Vrbanac Z, Benito M",
-      "journal": "Animals (Basel)",
-      "date": "2026 Nov 14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087578/",
-      "abstract": "The cause of exercise-associated collapse is rarely established when episodes are transient and occur in the field. A 4.5-year-old intact female Siberian Husky with a body condition score of 3/9 collapsed while competing in a 246 km multi-stage sled-dog race at about 1500 m altitude. On day 2, after 14 min of running and at the start of the first uphill section, she fell into lateral recumbency, became apnoeic and unresponsive, and recovered within seconds after chest compressions by the musher.",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
       "id": "43125891",
       "title": "Long-term curative treatment of recurrent right-sided congestive heart failure after pericardiectomy secondary to epicarditis in a dog and cat with colchicine and prednisolone.",
       "authors": "Schreiber N, Nolff MC, Meira C, Grest P, Glaus T",
@@ -535,6 +436,17 @@
       "date": "2026 Nov 11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43131663/",
       "abstract": "Transarterial device occlusion is the treatment of choice for patent ductus arteriosus in dogs. Following occlusion, femoral artery ligation is common and apparently well tolerated; however, there are no published functional and perfusion data comparing ligation and repair. This study evaluated whether femoral artery repair improved hindlimb perfusion and function when compared to ligation. Eleven client-owned dogs (&gt;5 kg) underwent transcatheter device occlusion of left-to-right shunting pat",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43165968",
+      "title": "Outpatient perineal urethrostomy surgeries performed in a nonspecialized setting have good clinical outcomes for cats suffering from urethral obstruction.",
+      "authors": "Whitaker D, Smith A, Lesnikowski S, Gayle J, Slater M",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165968/",
+      "abstract": "To determine the survival rate and identify any prognostic indicators for feline perineal urethrostomy (PU) surgeries performed on an outpatient basis in a nonspecialized setting focused on spectrum of care. In this retrospective observational cohort study, electronic medical records were searched for cats undergoing PU surgery from January 1, 2022, to December 31, 2023, at the Humane Colorado Veterinary Hospital. Variables of interest were compared between cats that survived to 14 days postoper",
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -574,11 +486,11 @@
     {
       "id": "43148719",
       "title": "Goat milk probiotic yogurt as a post-pharmacotherapy adjuvant improves clinical outcomes and gastrointestinal health of dogs with canine leishmaniasis caused by Leishmania infantum.",
-      "authors": "da Costa CF, Estrela-Lima A, de Pinho FA, Oliveira HSS, da Luz TC",
+      "authors": "Costa CFD, Estrela-Lima A, Pinho FA, Oliveira HSS, Luz TCD",
       "journal": "Vet J",
       "date": "2026 Dec 7",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43148719/",
-      "abstract": "Canine leishmaniasis (CanL) caused by Leishmania infantum is a multisystemic disease with gastrointestinal alterations, including dysbiosis and its consequences. We hypothesized that a standardized goat milk probiotic yogurt (GMPY), administered as an adjuvant after anti-CanL pharmacotherapy, would improve clinical response and enteric health beyond the effects of drugs alone. Fifty-two dogs were evaluated over 80 days; 44L. infantum PCR-positive dogs were assigned to groups: G-CanL-1 (n=18) rec",
+      "abstract": "Canine leishmaniasis (CanL) caused by Leishmania infantum is a multisystemic disease with gastrointestinal alterations, including dysbiosis and its consequences. We hypothesized that a standardized goat milk probiotic yogurt (GMPY), administered as an adjuvant after anti-CanL pharmacotherapy, would improve clinical response and enteric health beyond the effects of drugs alone. Fifty-two dogs were evaluated over 80 days; 44&#x202f;L. infantum PCR-positive dogs were assigned to groups: G-CanL-1 (n",
       "category": "internal",
       "summary_ko": ""
     },
@@ -639,7 +551,7 @@
     },
     {
       "id": "43139344",
-      "title": "Antimicrobial-Resistant Bacteria in the External Auditory Canal of Healthy Dogs: A Culture-Based Survey with One Health Implications.",
+      "title": "Antimicrobial-resistant bacteria in the external auditory canal of healthy dogs: A culture-based survey with one health implications.",
       "authors": "Dumont-Viollaz A, Mardones FO, García P, Guzmán-Marín B, Del Rio LC",
       "journal": "Vet J",
       "date": "2026 Dec 4",
@@ -715,6 +627,72 @@
       "summary_ko": ""
     },
     {
+      "id": "43168493",
+      "title": "Outcomes for ventral atlantoaxial stabilization with self-drilling screws and PMMA managed postoperatively with cervical coaptation: A retrospective study in 30 dogs (2015-2024).",
+      "authors": "Becker KM, Taylor AR",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168493/",
+      "abstract": "To determine outcomes in dogs with atlantoaxial subluxation treated with ventral stabilization with self-drilling screws and polymethylmethacrylate (PMMA) between 2015 and 2024. Observational clinical retrospective study. A total of 30 client-owned dogs diagnosed with atlantoaxial subluxation. Medical records of dogs with atlantoaxial subluxation that underwent ventral stabilization with self-drilling screws and PMMA were reviewed. Data on signalment, pre- and postoperative neurologic status (mo",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43167265",
+      "title": "EXPRESS: Right ventricular longitudinal systolic function in cats with restrictive versus obstructive respiratory disease.",
+      "authors": "Shimizu K, Saito C, Fujita M",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167265/",
+      "abstract": "ObjectivesRespiratory diseases may increase pulmonary vascular resistance through hypoxic pulmonary vasoconstriction and affect right ventricular (RV) function. However, the association between respiratory disease subtype and RV systolic function in cats is unclear. This study evaluated echocardiographic findings suggestive of overt pulmonary hypertension (PH) and compared longitudinal RV systolic function between cats with restrictive lung disease (RLD) and obstructive airway/lung disease (OALD",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43166664",
+      "title": "The Use of Interlocking Nail for Revision of Failed Tibial and Femoral Diaphyseal Fracture Repair.",
+      "authors": "Ben-Amotz R, Yair N, Milgram J, von Pfeil DJF, Rochat M",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166664/",
+      "abstract": "This study describes the perioperative outcomes associated with the use of interlocking nails (ILN) as a revision strategy for failed diaphyseal fracture repairs in dogs. This is a retrospective case series. Fourteen diaphyseal fracture repair failures in 13 dogs were identified. The failed implants included bone plates and screws (n&#x2009;=&#x2009;13) and an intramedullary pin with cerclage wires (n&#x2009;=&#x2009;1). Recovery was uneventful in 8 fractures revised with ILN. Major complication",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43165964",
+      "title": "Single-dose oral tadalafil exhibits a short elimination half-life in healthy dogs.",
+      "authors": "Torrealba H, Jaffey JA, Butler AF, Montalvo N, Davis A",
+      "journal": "Am J Vet Res",
+      "date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165964/",
+      "abstract": "To characterize the pharmacokinetic profile of tadalafil in healthy dogs following a single oral dose of an FDA-approved generic formulation administered at a clinically relevant dose. Each dog received a single 30-mg oral dose of tadalafil. Blood samples were collected over 48 hours. Plasma tadalafil concentrations were measured using LC-MS. Pharmacokinetic parameters were determined by noncompartmental analysis, and 1- and 2-compartment models were compared. 6 healthy, client-owned dogs were p",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43164235",
+      "title": "Effect of pretreatment with antiseizure medication on the incidence of postattenuation neurologic signs in cats undergoing surgical attenuation of single congenital portosystemic shunts: 121 cases (2007-2023).",
+      "authors": "Otero Balda I, Selmic LE, Stamenova P, Simpson M, Lipscomb VJ",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164235/",
+      "abstract": "To report incidence of postattenuation neurologic signs (PANS) in cats undergoing surgical attenuation of congenital portosystemic shunts (CPSS) and compare incidence between cats with and without antiseizure pretreatment. Multi-institutional retrospective study. A total of 121 cats. Medical records from 10 institutions were searched for cats that underwent surgical attenuation of a single CPSS between January 1, 2007, and June 30, 2023. Exclusion criteria included arteriovenous malformation, de",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43162350",
+      "title": "Maxillary transfacial approach with an upper buccolabial flap for caudal maxillectomy and ventral orbitectomy in dogs: 51 cases.",
+      "authors": "Seki M, Asano K, Ishigaki K, Yoshida O, Hayakawa T",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162350/",
+      "abstract": "To report the clinical application and perioperative complications of a maxillary transfacial approach with an upper buccolabial flap for caudal maxillectomy with ventral orbitectomy in dogs. Retrospective case series. A total of 51 client-owned dogs. Records from June 2013 to July 2025 were reviewed for signalment, lesion features, resection extent, operative time, packed cell volume (PCV), transfusion, complications, and margin status. The approach was completed in 51/51 dogs (100%). Median op",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
       "id": "43120369",
       "title": "EXPRESS: Comparison of a modified once-every-3-week CHOP protocol (CHOP-3w) to CHOP-25 for feline large cell lymphoma: a retrospective study.",
       "authors": "Andrews B, Martin O, Legendre A, Zhu X, Cowan C",
@@ -745,6 +723,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146709/",
       "abstract": "",
       "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43162711",
+      "title": "From One Health policy to operational action: strengthening rabies elimination governance in Ghana.",
+      "authors": "Danquah JB, Yamoah JAA, Ohene-Asa H, Kwara LK, Ababio PT",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162711/",
+      "abstract": "Dog-mediated human rabies deaths are preventable, but achieving the global target of zero deaths by 2030 depends on translating One Health commitments into sustained operational action. This Perspective examines the gap between Ghana's One Health policy architecture and the delivery of routine rabies prevention. It draws on an online recorded World Rabies Day meeting convened by the Council for Scientific and Industrial Research - Animal Research Institute (CSIR - ARI) on 23rd October 2023 and p",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43162709",
+      "title": "Spontaneous resolution of traumatic chylothorax managed conservatively in a dog: a case report.",
+      "authors": "Saengsawang P, Bordelon JT, Smith MR, Lee JA",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162709/",
+      "abstract": "A 7-year-old intact male German Shepherd mix was presented for treatment of injuries suspected to be caused by vehicular trauma. The identified injuries included non-ambulatory paraparesis, hypovolemic shock, urethral rupture, and pelvic fractures. Four days after the trauma and the day following exploratory laparotomy and cystostomy tube placement, pleural effusion was noted. Diagnostic imaging confirmed pleural effusion, and fluid analysis was consistent with chylous effusion. The suspected tr",
+      "category": "orthopedics",
       "summary_ko": ""
     },
     {
