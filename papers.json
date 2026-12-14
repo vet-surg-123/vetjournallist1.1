@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 09:32 UTC",
+  "updated": "2026-12-14 09:56 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -374,28 +374,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43118147",
-      "title": "Serum albumin concentration is associated with hyperthyroidism severity in cats but not with radio-iodine treatment success.",
-      "authors": "Ganey CN, Frederick SW, Whitlow JB, Cochran LA",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118147/",
-      "abstract": "In humans, hyperthyroidism leads to a catabolic state and increased albumin turnover resulting in up to 73% of human hyperthyroid patients being hypoalbuminemic. Hypoalbuminemia will be prevalent in hyperthyroid cats and associated with more severe hyperthyroidism. A total of 682 client-owned hyperthyroid cats. The electronic medical records of cats presented to the internal medicine service at a single hospital for 131I therapy between January 2019 and December 2024 were assessed. Cats were enr",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43118146",
-      "title": "A survey of the management of chronic kidney disease in cats by European veterinarians.",
-      "authors": "Magalhães TR, Lourenço AL, Corbee RJ, Blanchard T, Pitropaki MN",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118146/",
-      "abstract": "Chronic kidney disease (CKD) is a prevalent condition in cats, requiring long-term care. To describe how CKD in cats was being clinically managed in Europe. None. A cross-sectional questionnaire-based study involved veterinarians from 15 European countries who had diagnosed and treated &#x2265;1 cat with CKD in the preceding year. Previously published Portuguese data were included, and countries were grouped into 4 regions-Northern, Southern, Western, and Eastern Europe. Overall, 3275 entries we",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
       "id": "43125891",
       "title": "Long-term curative treatment of recurrent right-sided congestive heart failure after pericardiectomy secondary to epicarditis in a dog and cat with colchicine and prednisolone.",
       "authors": "Schreiber N, Nolff MC, Meira C, Grest P, Glaus T",
@@ -726,6 +704,17 @@
       "summary_ko": ""
     },
     {
+      "id": "43180010",
+      "title": "Sympathetic alterations characterized by decreased expression of tyrosine hydroxylase and adrenergic receptors associated with chronic inflammation in feline ureteral obstruction.",
+      "authors": "Oe S, Namba T, Otani Y, Oyamada K, Aoki H",
+      "journal": "Vet J",
+      "date": "2026 Dec 12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180010/",
+      "abstract": "Feline ureteral obstruction is a prevalent cause of acute and chronic kidney injury. Medical management using &#x3b1;1-adrenergic receptor (ADRA1) antagonists has been proposed for calculus expulsion; however, their localization and sympathetic innervation mechanisms in feline ureters remain poorly understood. Here, we characterized the histopathological changes and the sympathetic nervous system profiles, specifically ADRA1 expression and localization, in obstructed feline ureters. Obstructed f",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
       "id": "43172684",
       "title": "Femoral Torsion Differs Between Bull-Type and Non-Bull-Type Dog Breeds Undergoing Femoral Corrective Osteotomy for Medial Patellar Luxation.",
       "authors": "Oxley B, Serck B, Keeley B, Bright S",
@@ -888,6 +877,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146709/",
       "abstract": "",
       "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43178504",
+      "title": "Circulating microRNAs as noninvasive biomarkers for canine hepatotoxicity and hepatobiliary disease: current evidence from experimental injury models, spontaneous hepatopathies and congenital vascular disorders, and translational challenges.",
+      "authors": "Yufa M, Liping C, Xin L, Li S, Xiaobing Z",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178504/",
+      "abstract": "Hepatotoxicity remains one of the most frequent adverse findings in beagle dog repeat-dose toxicology studies and poses a major diagnostic challenge in companion-animal clinical practice. Conventional serum biochemistry and liver histopathology have notable limitations for early detection of liver damage: serum enzyme elevation typically occurs after substantial parenchymal injury, whereas liver biopsy is invasive and unsuitable for repeated longitudinal monitoring. Circulating microRNAs (miRNAs",
+      "category": "internal",
       "summary_ko": ""
     },
     {
