@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 09:56 UTC",
+  "updated": "2026-12-15 15:58 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -139,6 +139,17 @@
       "date": "2026 Nov 25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175788/",
       "abstract": "The COVID-19 pandemic abruptly reorganized college students' daily routines and increased time spent at home with companion dogs. This study examined how that disruption affected human-dog relationships, with particular attention to shared routines, caregiving, and students' perceptions of canine adjustment. Open-ended survey responses from 146 college students were analyzed using an iterative thematic approach. Three themes were identified: changes in shared routines and increased co-presence; ",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43186352",
+      "title": "Symbolic and sequential analysis of canine sinus dynamics using Poincaré plots.",
+      "authors": "Lamas-Oliveira A, Santamarina G",
+      "journal": "J Vet Cardiol",
+      "date": "2026 Nov 24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186352/",
+      "abstract": "Conventional heart rate variability (HRV) indices summarize variation in intervals between consecutive R waves (RR intervals) but not temporal order. This study used a symbolic Poincar&#xe9; framework to quantify the geometric and sequential organization of canine sinus rhythm and examine associations with HRV. Sixty-eight retrospectively selected clinical referral 24-h Holter recordings compatible with preserved sinus node function were analysed. Geometric rules assigned seven symbols to consec",
       "category": "other",
       "summary_ko": ""
     },
@@ -305,72 +316,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43130369/",
       "abstract": "Neutrophil-to-lymphocyte ratio (NLR), a CBC-derived inflammatory index, is associated with survival in humans with chronic kidney disease (CKD), but its prognostic value in dogs is unknown. To determine whether baseline NLR is independently associated with shorter survival and stratifies prognosis within International Renal Interest Society (IRIS) stages in dogs with CKD. Two hundred one client-owned dogs with CKD (IRIS stage 2, n&#xa0;=&#xa0;91; stage 3, n&#xa0;=&#xa0;74; stage 4, n&#xa0;=&#xa0",
       "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43118302",
-      "title": "Retrospective evaluation of polyethylene glycol 3350 administered by enteral feeding tubes in cats with constipation.",
-      "authors": "Babione C, Hung WC, Odunayo A, O'Brien J",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118302/",
-      "abstract": "Constipation is common in cats but data evaluating the use of polyethylene glycol 3350 (PEG 3350) electrolyte solution for its clinical outcomes and safety in hospitalized cats with constipation are limited. Describe the clinical use, safety, and outcomes of PEG 3350 electrolyte solution, administered by enteral feeding tubes, for the treatment of constipation in cats. Forty-seven client-owned cats with 49 hospital visits for constipation, treated with PEG 3350 electrolyte solution at a tertiary",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43118300",
-      "title": "Heart rate change as an adjunctive indicator of nociception in paraplegic dogs.",
-      "authors": "Narum M, Garcia G, Montalbano C",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118300/",
-      "abstract": "Nociception is the most reliable indicator for prognosis of functional recovery after disc extrusions. Currently, objective indicators for evaluation of nociception are lacking. Evaluate utility of percent change in heart rate from baseline, measured via smart watch, as an indicator for presence of nociception in paraplegic dogs with T3-L3 intervertebral disc herniation. Explore the diagnostic performance of percent change in heart rate as an indicator of nociception in paraplegic dogs using tra",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43118299",
-      "title": "A Bayesian survival analysis of variables causally associated with the outcome of medical or interventional management of pulmonic stenosis in UK French Bulldogs.",
-      "authors": "Vastano M, German AJ, Dukes-McEwan J, Brown A, Sudunagunta S",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118299/",
-      "abstract": "French bulldogs (FBDs) are disproportionately affected by congenital pulmonic stenosis (PS), yet breed-related prognostic factors remain poorly defined. To identify variables causally associated with survival in FBDs with PS. One hundred thirteen client-owned FBDs diagnosed with PS. Electronic records were retrospectively reviewed. Clinical, echocardiographic, and treatment variables were analyzed using Bayesian multilevel time-to-event models, with variable selection guided by directed acyclic ",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43118298",
-      "title": "Safety and efficacy of coadministration of omecamtiv mecarbil and pimobendan to healthy dogs.",
-      "authors": "Lawson PB, Rivas VN, Kurogochi K, Hardgrove CN, Losa SM",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118298/",
-      "abstract": "Inotropic support is a mainstay of congestive heart failure therapy and an area of novel drug discovery. Pimobendan and omecamtiv mecarbil (OM) support systolic function through 2 unique mechanisms, yet their possible additive action is unknown. We hypothesize that combination therapy of OM and pimobendan will be safe and effective in increasing systolic function in dogs. Six healthy research colony adult beagle dogs. A single-blinded, placebo-controlled, fixed-sequence, pharmacodynamic study wa",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43118296",
-      "title": "Evaluation of venous blood electrolytes in cats before and after transsphenoidal hypophysectomy to treat hypersomatotropism and diabetes mellitus.",
-      "authors": "Drapeau M, Scudder CJ, Church D, Fenn J",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118296/",
-      "abstract": "Hypersomatotropism (HST) in cats can be treated with transsphenoidal hypophysectomy which causes transient or long-term diabetes insipidus (DI), increasing the risk of postoperative electrolyte derangements. To describe plasma electrolyte concentrations in cats after hypophysectomy and investigate associations with clinical variables, mass size, or outcome. Ninety cats with HST and diabetes mellitus (DM) treated by transsphenoidal hypophysectomy (2012-2023). Retrospective cohort study. Preoperat",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43118148",
-      "title": "Lapatinib-based treatment in dogs with metastatic mammary carcinoma: a retrospective multicenter case series.",
-      "authors": "Kim D, Kim D, Kim KW, Lee H, Ryu J",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118148/",
-      "abstract": "Treatment options for dogs with metastatic mammary carcinoma are limited, and clinical data on human epidermal growth factor receptor 2 (HER2)-targeted therapies remain scarce. To describe clinical outcomes and safety of lapatinib-based treatment in dogs with metastatic mammary carcinoma and explore associations between HER2 expression and outcomes. Fifteen client-owned dogs with stage IV or V mammary carcinoma: 5 with inflammatory mammary carcinoma (IMC) and 10 with non-IMC. Retrospective multi",
-      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -704,6 +649,83 @@
       "summary_ko": ""
     },
     {
+      "id": "43189048",
+      "title": "The role of fenestration in acute canine thoracolumbar intervertebral disc extrusion: Part 1-Surgical approaches, clinical evidence and controversies.",
+      "authors": "Crowley JD, Freeman P, Walsh WR",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189048/",
+      "abstract": "Intervertebral disc fenestration is widely performed as an adjunctive surgical procedure in canine acute thoracolumbar intervertebral disc extrusion (IVDE) to mitigate recurrence risk. However, substantial clinical variability persists regarding when, where, and how the procedure should be performed. This review presents an updated perspective on fenestration in acute canine thoracolumbar IVDE, synthesizing current evidence for fenestration of the affected disc space versus adjacent or distant d",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189032",
+      "title": "Prospective evaluation of thoracoscopic placement of ameroid ring constrictors for the attenuation of portoazygos shunts in dogs.",
+      "authors": "Carroll KA, McNamara KL, Fox-Alvarez WA, Nelson N, Scharf VF",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189032/",
+      "abstract": "To evaluate the safety and feasibility of thoracoscopic ameroid ring constrictor (ARC) attenuation of portazygos (PA) shunts in dogs. Prospective clinical trial. Eight client-owned dogs were prospectively enrolled at two university teaching hospitals. Preoperative computed tomography angiography (CTA) and bloodwork were performed. Thoracoscopic PA shunt attenuation was performed in all dogs. Postoperative rechecks were performed at 3-month intervals until no persistent flow was seen on CTA and s",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43188360",
+      "title": "Development and Clinical Validation of a Deep Learning-Based Auto-Segmentation Model for Target and Organ-at-Risk Delineation in Radiotherapy Planning of Canine and Feline Nasal Carcinoma.",
+      "authors": "Aumarm W, Theerapan W, Wattanagul N, Suntiwong S, Dechaworakul K",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188360/",
+      "abstract": "This study aimed to develop and evaluate a two-dimensional (2D) U-Net-based auto-segmentation model for delineating the gross tumour volume (GTV) and organs at risk (OARs) in canine and feline nasal tumours using computed tomography (CT) images. The model was trained using 56 CT datasets with expert-defined contours and fivefold cross-validation, and was evaluated on an independent hold-out test set of 13 datasets. Model performance was assessed using the Dice Similarity Coefficient (DSC), 95th ",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43187967",
+      "title": "HSP90AA1 Expression and HSP90α Immunoreactivity in Canine Mammary Tumours.",
+      "authors": "Bhardwaj H, Kumar BVS, Singh C, Gupta K, Kashyap N",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187967/",
+      "abstract": "Canine mammary tumours (CMTs) are among the most common neoplasms in female dogs and exhibit considerable heterogeneity in their biological behaviour. Heat shock protein 90&#x3b1; (HSP90&#x3b1;), encoded by HSP90AA1, is a molecular chaperone implicated in tumour development and progression in several human cancers; however, its role in CMTs remains poorly understood. This study evaluated HSP90AA1 mRNA expression and HSP90&#x3b1; protein immunoreactivity in CMTs and examined the relationship betw",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43187062",
+      "title": "Plasma Metabolomic Profiling of Canine Mammary Tumours: Diagnostic Biomarkers and Metabolic Signatures.",
+      "authors": "Çolakoğlu HE, Reçber T, Nemutlu E, Esen A, Alçığır ME",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187062/",
+      "abstract": "Canine mammary tumours (CMTs) are common neoplasms in intact female dogs and represent a valuable translational model for human breast cancer. This study aimed to identify metabolic alterations associated with tumour presence and metastasis using untargeted metabolomics. Plasma samples from healthy dogs (n&#x2009;=&#x2009;20) and dogs with mammary tumours without (n&#x2009;=&#x2009;20) or with distant metastasis (n&#x2009;=&#x2009;20) were analysed using complementary GC-MS and LC-qTOF-MS platfo",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43186807",
+      "title": "Early Clinical and Tear Cytokine Responses to Topical Autologous Platelet-Rich Plasma, Tacrolimus, and their Combination in Dogs with Keratoconjunctivitis Sicca.",
+      "authors": "Uribe D, López C, Carmona JU",
+      "journal": "Vet J",
+      "date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186807/",
+      "abstract": "This study evaluated early clinical and tear cytokine responses to topical autologous pure platelet-rich plasma (P-PRP), 0.03% tacrolimus, and their combination in 24 client-owned dogs with naturally occurring Keratoconjunctivitis sicca (KCS) randomly allocated to four treatment groups, including saline control. Treatments were administered three times daily for 6 days, with assessments at Days 0, 7, and 14. Compared with whole blood, P-PRP showed 1.60-fold platelet enrichment and 92% leukocyte ",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43182092",
+      "title": "Mechanical evaluation of tension band wire configuration resistance to fragment distraction in a tibial tuberosity osteotomy model.",
+      "authors": "Poletto D, Bird G, Beierer L, Pickering E, Roe S",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182092/",
+      "abstract": "To determine the stability of tension band wire (TBW) configurations in a canine tibial tuberosity model under tensile loading. Experimental study. Three dimensional (3D)-printed canine tibial tuberosity osteotomy models secured with 1.2&#x2009;mm Kirschner-wires. Five TBW configurations were tested: single-twist (ST), double-twist (DT), made-loop (ML), commercial-loop (CL) and a modified tucked-loop (TL). Each TBW configuration was evaluated in isolation and as pin-TBW constructs (n&#x2009;=&#x",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
       "id": "43180010",
       "title": "Sympathetic alterations characterized by decreased expression of tyrosine hydroxylase and adrenergic receptors associated with chronic inflammation in feline ureteral obstruction.",
       "authors": "Oe S, Namba T, Otani Y, Oyamada K, Aoki H",
@@ -847,28 +869,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43120369",
-      "title": "EXPRESS: Comparison of a modified once-every-3-week CHOP protocol (CHOP-3w) to CHOP-25 for feline large cell lymphoma: a retrospective study.",
-      "authors": "Andrews B, Martin O, Legendre A, Zhu X, Cowan C",
-      "journal": "J Feline Med Surg",
-      "date": "2026 Dec 1",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43120369/",
-      "abstract": "ObjectivesThis study compared response, tolerability and outcome in cats with large cell lymphoma treated with an every-3-week CHOP (CHOP-3w) and CHOP-25 chemotherapy. Secondarily, prognostic factors for cats undergoing CHOP-3w were evaluated.MethodsRecords of cats treated with either CHOP-3w or CHOP-25 at the University of Tennessee between 2000-2022 were retrospectively reviewed.ResultsSixty-two client-owned cats fit the inclusion criteria. Fifty and 12 cats were treated with CHOP-3w and CHOP-",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43119035",
-      "title": "Short- and Long-Term Outcomes of Dogs with Hip Dysplasia Treated with a 3D-Printed Acetabular Rim Extension Implant.",
-      "authors": "Kwananocha I, Magré J, Verseijden F, Sakkers RJB, Tryfonidou MA",
-      "journal": "Vet Comp Orthop Traumatol",
-      "date": "2026 Dec 1",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119035/",
-      "abstract": "To evaluate short-term (1-year, 3DHIP) and long-term (&gt;&#x2009;1 to &#x2264;&#x2009;5 years, ACE-X) outcomes of first-generation (ACE-X) and second-generation (3DHIP) patient-specific acetabular rim extension implants for treatment of canine hip dysplasia. Client-owned dogs with hip dysplasia were enrolled (ACE-X: 34 dogs, 61 hips; 3DHIP: 25 dogs, 50 hips). Outcomes were assessed using force plate analysis, imaging, and owner questionnaires over 12 months postoperatively. Long-term ACE-X data",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
       "id": "43146709",
       "title": "FelineVMA 2026 position statement on Cat Friendly interactions and handling.",
       "authors": "",
@@ -876,6 +876,39 @@
       "date": "2026 Dec",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146709/",
       "abstract": "",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189520",
+      "title": "Case Report: Complete reconstruction of extensive traumatic nuchal ligament rupture in a dog using autologous fascia lata graft with suture tape augmentation.",
+      "authors": "Oh J, Yoon J, Bae S, Jeon Y, Kim DH",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189520/",
+      "abstract": "This case report describes single-stage reconstruction of an extensive traumatic nuchal ligament rupture in an 8-year-old castrated male mixed-breed dog. The dog was referred approximately 2 weeks after a dog-bite injury for persistent cervical ventroflexion unresponsive to wound care and external coaptation. Advanced imaging revealed complete nuchal ligament rupture with tears of the left cervical epaxial muscles. At surgery, approximately 4 weeks after the injury, the retracted stumps left a d",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189330",
+      "title": "Quantitative assessment of anterior segment structures in dogs with primary angle-closure glaucoma using ultrasound biomicroscopy.",
+      "authors": "Kim D, Kim S, Park KM",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189330/",
+      "abstract": "Primary angle-closure glaucoma (PACG) is the predominant form of primary glaucoma in dogs, yet the structural basis for disease predisposition remains incompletely characterized. This study used ultrasound biomicroscopy (UBM) to compare anterior segment structures across PACG disease stages in dogs and to identify parameters associated with PACG risk. Sixty-two eyes from 41 dogs were prospectively allocated to normal (n&#x202f;=&#x202f;34), PACG-predisposed (n&#x202f;=&#x202f;19), and postconges",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189152",
+      "title": "Development of an anatomical body coding scheme toward automated full-body pose estimation of domestic cats.",
+      "authors": "Farhat N, Bremhorst A, Zamansky A, van der Linden D, Finka L",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189152/",
+      "abstract": "Assessing welfare in domestic cats presents significant challenges due to their tendency to exhibit subtle behavioral cues that are difficult for human observers to reliably identify and interpret. This is particularly difficult in shelter settings, where stress and disease risks are high, many cats must be monitored under time constraints, and individual cats may be adversely affected by the observer effect due to fear of unfamiliar humans. Automated camera-based solutions offer a promising dir",
       "category": "other",
       "summary_ko": ""
     },
@@ -1075,39 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43128341/",
       "abstract": "Oropharyngeal stick injuries (OSI) occur when dogs retrieve, carry, or chew wooden sticks, frequently leading to oropharyngeal, cervical, and less commonly thoracic and abdominal lesions. Accurately identifying diagnostic imaging features associated with acute stick injuries is crucial for guiding clinical treatment plans and improving patient outcomes. This study aimed to describe the computed tomography (CT) imaging features of acute OSIs in a cohort of dogs. A retrospective study including th",
       "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43121957",
-      "title": "Identification of animal suffering in images and videos intended to be entertaining-a comparison between laypeople and veterinary medical students.",
-      "authors": "Brünker LC, Herbrandt S, Kemper N, Fels M",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121957/",
-      "abstract": "Pet depictions on social media may be associated with impaired animal welfare, often masked by humorous portrayals. The aim of this study was to ascertain to what extent participants without professional expertise (group 1, n&#x202f;=&#x202f;100) and veterinary medical students (group 2, n&#x202f;=&#x202f;156) are able to identify animal suffering in videos and images of dogs, cats and rabbits. Each participant was shown three illustrations, to be evaluated using a questionnaire. Each person was",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43121923",
-      "title": "Editorial: Sports medicine and physical rehabilitation, volume IV.",
-      "authors": "Reesink HL, Levine D, Marcellin-Little DJ, Pechette Markley A, Manfredi JM",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121923/",
-      "abstract": "",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43121631",
-      "title": "Effect of dilution ratio on 0 °C refrigerated storage of simmental bull semen.",
-      "authors": "Huang F, He XX, Hu K, Chen H, Deng XW",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121631/",
-      "abstract": "This study was conducted to investigate the effects of different dilution ratios on the cryopreservation (0 &#xb0;C) of Simmental bull semen. The collected semen was diluted at ratios of 1:1, 1:3, 1:5, 1:7, and 1:9 and designated Groups I to V, respectively. The diluted semen samples were then subjected to low-temperature preservation at 0 &#xb0;C. The sperm viability, acrosome integrity, and plasma membrane integrity, as indicators of semen quality, were evaluated at 0 h, 24 h, 72 h, 120 h, 168",
-      "category": "other",
       "summary_ko": ""
     }
   ]
