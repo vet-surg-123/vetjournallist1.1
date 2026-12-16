@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 15:58 UTC",
+  "updated": "2026-12-16 09:45 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -319,17 +319,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43125891",
-      "title": "Long-term curative treatment of recurrent right-sided congestive heart failure after pericardiectomy secondary to epicarditis in a dog and cat with colchicine and prednisolone.",
-      "authors": "Schreiber N, Nolff MC, Meira C, Grest P, Glaus T",
-      "journal": "J Vet Cardiol",
-      "date": "2026 Nov 12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43125891/",
-      "abstract": "A nine-year-old intact male German shepherd and a five-year-old neutered male domestic shorthaired cat were presented with right-sided heart failure secondary to constrictive pericarditis and underwent pericardiectomy. Both had histological findings and intracardiac pressure measurements compatible with constrictive pericarditis. Intraoperatively, the dog and cat epicardia exhibited a greyish, matte discoloration. Postpericardiectomy, right-sided congestive heart failure persisted, secondary to ",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
       "id": "43131663",
       "title": "Canine hindlimb function and perfusion following femoral arterial ligation versus repair for transcatheter patent ductus arteriosus occlusion.",
       "authors": "Bowden S, Pierce KV, Keene B, Love KR, Yang C",
@@ -605,46 +594,68 @@
       "summary_ko": ""
     },
     {
-      "id": "43127487",
-      "title": "Comparison of three immunoassays for measurement of feline insulin concentrations and investigation of the stability of feline insulin in EDTA plasma.",
-      "authors": "Stahl AE, Rieder J, Packeiser EM, Volk HA, Schnelten T",
-      "journal": "BMC Vet Res",
-      "date": "2026 Dec 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43127487/",
-      "abstract": "For the safe use of SGLT-2 inhibitors as monotherapy in diabetic cats, an assessment of endogenous insulin production would be beneficial, however, no assay is currently established. Since the insulin molecule differs only slightly between species, some assays can be used across species. This study aimed to identify the most suitable assay among three ELISAs developed for different species (human, equine, feline) and to assess the stability of feline insulin in EDTA plasma. Leftover EDTA-plasma ",
-      "category": "internal",
+      "id": "43192200",
+      "title": "Landmark palpation-based lumbosacral epidural injection in the dog.",
+      "authors": "Ellis KM, Frye C, Martin-Flores M, Miller AV, Campoy L",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192200/",
+      "abstract": "To provide a video tutorial on landmark palpation-based lumbosacral epidural injection in the dog. Dogs undergoing epidural injections for analgesia or supplementation of general anesthesia. The epidural space at the L7-S1 junction is clipped, prepped, and located by palpation of bony landmarks. A small subcutaneous bleb of 1% to 2% lidocaine is injected for local anesthesia at the site of injection. A Tuohy needle is inserted, bevel up, into the interspinous ligament and advanced into the epidu",
+      "category": "orthopedics",
       "summary_ko": ""
     },
     {
-      "id": "43126441",
-      "title": "Patterns of medically important antimicrobial use among companion dogs in the golden retriever lifetime study, 2012-2024.",
-      "authors": "Idris I, Awosile B",
-      "journal": "Vet J",
-      "date": "2026 Dec 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126441/",
-      "abstract": "Antimicrobial use (AMU) in companion dogs is usually measured from practice records, which cannot show how exposure accumulates in individual dogs. This descriptive secondary analysis used antibiotic records collected prospectively in the Golden Retriever Lifetime Study, a cohort of 3044 dogs enrolled in the USA in 2012-2015 and followed annually. The analysis included 2878 dogs with at least one annual study record (12,067 dog-study-years; September 2012 to September 2024). Antibiotic records w",
+      "id": "43192185",
+      "title": "Increased centrifugation duration alters cellular composition in feline autologous conditioned plasma.",
+      "authors": "Waskover EC, Barnhard JA, Brunke MW, Levine D, Goodale MB",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192185/",
+      "abstract": "To evaluate centrifugation parameters for enhanced platelet concentration in feline autologous conditioned plasma. 31 mLs of anticoagulated whole blood was collected and divided into a baseline whole blood sample and 2 autologous conditioned plasma (ACP) double syringes for ACP preparation. Each syringe was randomly assigned to 1 of 6 groups with varying centrifugation settings. Complete blood counts were performed on all samples to assess cellular composition. 42 cats were enrolled in this ex v",
       "category": "other",
       "summary_ko": ""
     },
     {
-      "id": "43126440",
-      "title": "Morphological and morphometric evaluation of the spinal cord-meningeal complex from atlas to sacrum in European Shorthair cats using computed tomography.",
-      "authors": "Richter J, Loderstedt S, Mülling CKW, Röhrmann N",
-      "journal": "Vet J",
-      "date": "2026 Dec 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126440/",
-      "abstract": "Despite their worldwide popularity, fundamental anatomical research on cats remains limited. Using computed tomography (CT), this cadaveric study presents the first morphological and morphometric characterization of the feline spinal cord-meningeal complex from atlas (C1) to sacrum (Sc). Of 20 European Shorthair cats initially included, 16 constituted the main study population, while four cats with lumbosacral transitional vertebrae (LTV) were evaluated separately. In the main study population, ",
+      "id": "43192169",
+      "title": "Small-profile implantable loop recorder captured electrocardiogram abnormalities that remained undetected with 6-lead electrocardiography or telemetry in cats with collapse or syncope.",
+      "authors": "Serna A, Tjostheim S",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192169/",
+      "abstract": "To describe the use of a small-profile implantable loop recorder (ILR) in cats. 5 client-owned cats identified through a search of medical records as undergoing ILR implantation between June 2016 and February 2025 for further investigation of intermittent collapse or syncope. All cats were castrated males. Median age and heart rate were 6 years (range, 1.5 to 12 years) and 190 beats per minute (bpm; range, 148 to 210 bpm), respectively. Additional findings included arrhythmia (n = 2), systolic m",
       "category": "neurosurgery",
       "summary_ko": ""
     },
     {
-      "id": "43125660",
-      "title": "Early experience with articulated laparoscopic instruments for laparoscopic adrenalectomy in dogs: Operative outcomes and learning curve analysis of 44 consecutive cases.",
-      "authors": "Sihn DD, Kim W",
-      "journal": "Vet Surg",
-      "date": "2026 Dec 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43125660/",
-      "abstract": "To describe the early clinical experience and learning curve associated with articulated laparoscopic instruments (ALI) for laparoscopic adrenalectomy (LA) in dogs. Single-center retrospective case series. A total of 44 client-owned dogs that underwent LA using ALI (ArtiSential) at a single referral center. Medical records of dogs that underwent LA using ALI were reviewed. Perioperative variables including signalment, tumor characteristics, operative times, complications, and conversion rates we",
+      "id": "43192164",
+      "title": "Veterinarians' perceptions of antimicrobial stewardship resources for canine acute diarrhea are influenced by educational format, practice norms, and training.",
+      "authors": "Frey E, Kedrowicz A, Granick J, Hedgpeth MW, Townsend L",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192164/",
+      "abstract": "To explore veterinarians' perceptions of educational resources designed to increase their intention to avoid prescribing antibiotics for canine acute diarrhea (CAD). 8 semistructured focus groups were conducted with 37 US-based veterinarians who participated in a survey about antibiotic use for CAD. Participants viewed an educational handout and video based on antimicrobial stewardship (AMS) guidelines for CAD and discussed the format, content, and potential uses in practice. Transcripts were an",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43192160",
+      "title": "Diagnostic accuracy, sensitivity, and specificity of preoperative fine-needle aspirate cytology for the characterization of mammary gland neoplasia in cats.",
+      "authors": "Juda CE, Cray M, Mouser PJ, Frydman GH, Ewing P",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192160/",
+      "abstract": "The aim of this study was to determine the utility of fine-needle aspirate (FNA) cytology for the characterization of mammary gland masses and investigate factors impacting the correlation of cytology with histopathology. Retrospective review of medical records from a single institution was completed to identify feline patients undergoing mammary mass biopsy. Patients were included in the final analysis only if FNA cytology of the mass was evaluated by a pathologist prior to biopsy. Seventy-five",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43192891",
+      "title": "Effect of sedation with dexmedetomidine and methadone on renal resistive and pulsatility indices in non-azotemic healthy dogs.",
+      "authors": "Ortiz-Gutiérrez J, Portero-Fuentes M, Domínguez RB, García HF, González MÁD",
+      "journal": "Vet J",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192891/",
+      "abstract": "The Renal Resistive Index (RRI) and the Renal Pulsatility Index (RPI) are valuable tools for the early diagnosis and monitoring of acute kidney injury and the assessment of chronic kidney disease. They also provide prognostic information in extrarenal conditions such as arterial hypertension. However, measurement of these indices is highly patient-dependent, and sedation is often required to perform the procedure reliably in dogs. However, few studies have investigated the impact of sedation on ",
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -1097,17 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43128470/",
       "abstract": "Radiographic assessment of cardiac size and left atrial enlargement (LAE) can be challenging in cats with suspected heart disease. Several radiographic indices, including vertebral heart size (VHS) and left atrial-specific indices, such as left atrial vertebral heart size (LA-VHS), vertebral left atrial size (VLAS), and radiographic left atrial dimension (RLAD), have been proposed to assess LAE. However, their reproducibility, repeatability and diagnostic accuracy in cats have not been fully est",
       "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43128341",
-      "title": "Computed tomography findings in dogs with acute oropharyngeal stick injuries: 30 cases (2010-2020).",
-      "authors": "Cheung AWY, Kilduff-Taylor A, Baines E, Baines SJ",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43128341/",
-      "abstract": "Oropharyngeal stick injuries (OSI) occur when dogs retrieve, carry, or chew wooden sticks, frequently leading to oropharyngeal, cervical, and less commonly thoracic and abdominal lesions. Accurately identifying diagnostic imaging features associated with acute stick injuries is crucial for guiding clinical treatment plans and improving patient outcomes. This study aimed to describe the computed tomography (CT) imaging features of acute OSIs in a cohort of dogs. A retrospective study including th",
-      "category": "orthopedics",
       "summary_ko": ""
     }
   ]
