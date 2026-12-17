@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 09:45 UTC",
+  "updated": "2026-12-17 02:09 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -308,28 +308,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43130369",
-      "title": "Association of baseline neutrophil-to-lymphocyte ratio with survival in dogs with azotemic chronic kidney disease.",
-      "authors": "Lee JY, Kim JK, Park JH, Hong YJ, Kim SH",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43130369/",
-      "abstract": "Neutrophil-to-lymphocyte ratio (NLR), a CBC-derived inflammatory index, is associated with survival in humans with chronic kidney disease (CKD), but its prognostic value in dogs is unknown. To determine whether baseline NLR is independently associated with shorter survival and stratifies prognosis within International Renal Interest Society (IRIS) stages in dogs with CKD. Two hundred one client-owned dogs with CKD (IRIS stage 2, n&#xa0;=&#xa0;91; stage 3, n&#xa0;=&#xa0;74; stage 4, n&#xa0;=&#xa0",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43131663",
-      "title": "Canine hindlimb function and perfusion following femoral arterial ligation versus repair for transcatheter patent ductus arteriosus occlusion.",
-      "authors": "Bowden S, Pierce KV, Keene B, Love KR, Yang C",
-      "journal": "J Vet Cardiol",
-      "date": "2026 Nov 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131663/",
-      "abstract": "Transarterial device occlusion is the treatment of choice for patent ductus arteriosus in dogs. Following occlusion, femoral artery ligation is common and apparently well tolerated; however, there are no published functional and perfusion data comparing ligation and repair. This study evaluated whether femoral artery repair improved hindlimb perfusion and function when compared to ligation. Eleven client-owned dogs (&gt;5 kg) underwent transcatheter device occlusion of left-to-right shunting pat",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
       "id": "43165968",
       "title": "Outpatient perineal urethrostomy surgeries performed in a nonspecialized setting have good clinical outcomes for cats suffering from urethral obstruction.",
       "authors": "Whitaker D, Smith A, Lesnikowski S, Gayle J, Slater M",
@@ -594,6 +572,17 @@
       "summary_ko": ""
     },
     {
+      "id": "43194659",
+      "title": "Should the owner stay? Owner presence during canine and feline veterinary examinations: welfare evidence and clinical risk assessment.",
+      "authors": "Bauer JA, Sysel AM",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194659/",
+      "abstract": "When a dog or cat is taken away from its owner for a routine veterinary examination, what does that decision mean for the animal, the owner and the veterinary team? Clinical studies suggest that owner presence or supportive interaction may reduce some signs of fear and stress in dogs and cats, although not all measurements improve and some studies also change the examination location. A familiar person may provide reassurance, but the animal's response, the owner's behaviour, the procedure and t",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
       "id": "43192200",
       "title": "Landmark palpation-based lumbosacral epidural injection in the dog.",
       "authors": "Ellis KM, Frye C, Martin-Flores M, Miller AV, Campoy L",
@@ -646,6 +635,50 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43192160/",
       "abstract": "The aim of this study was to determine the utility of fine-needle aspirate (FNA) cytology for the characterization of mammary gland masses and investigate factors impacting the correlation of cytology with histopathology. Retrospective review of medical records from a single institution was completed to identify feline patients undergoing mammary mass biopsy. Patients were included in the final analysis only if FNA cytology of the mass was evaluated by a pathologist prior to biopsy. Seventy-five",
       "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43193502",
+      "title": "EXPRESS: Minimally Invasive Ultrasound-guided Technique for Bladder Wall Biopsy in Three Female Cats.",
+      "authors": "Bondi C, Graham JL, Bousquet K, Butty EM",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193502/",
+      "abstract": "Three female cats were presented for further evaluation of lower urinary tract diseases and had urinary bladder wall abnormalities on ultrasound. Blind sterile urinary catheterization was performed under sedation in dorsal recumbency using an 8 French red rubber catheter cut to the estimated urethral length. The catheter served as a working channel for 5 French endoscopic forceps to sample bladder wall lesions using ultrasound guidance. The bladder was partially decompressed when the abnormaliti",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43193474",
+      "title": "EXPRESS: ULTRASONOGRAPHIC CHARACTERIZATION OF RETAINED TESTES IN CATS WITH CRYPTORCHIDISM: A RETROSPECTIVE STUDY.",
+      "authors": "Puccinelli C, Pelligra T, Laganà G, Citi S, Vannozzi I",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193474/",
+      "abstract": "ObjectivesThis retrospective study aimed to evaluate the diagnostic value of ultrasonography in identifying and localizing retained testes in cats, and to characterize their sonographic appearance.MethodsThe study was conducted over a period of ten years (January 2016 - December 2025). Cats with surgically confirmed cryptorchidism and a complete abdominal ultrasound were included in the study. For each cat, an ultrasonographic exam of the urogenital tract was performed, focusing on its ability t",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43193473",
+      "title": "EXPRESS: Long-term outcomes and postoperative complications following subcutaneous ureteral bypass placement in 120 cats with ureteral obstruction.",
+      "authors": "Cho GB, Shin KI, Kim JH, Hong YJ, Kim HY",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193473/",
+      "abstract": "ObjectivesThis study evaluated long-term survival, prognostic factors, postoperative complications and urine culture findings in cats undergoing subcutaneous ureteral bypass (SUB) placement for ureteral obstruction.MethodsMedical records of 120 cats undergoing SUB placement between May 2018 and July 2024 were retrospectively reviewed. Survival was assessed using Kaplan-Meier analysis and Cox regression. Separate models included preoperative or 1-month postoperative serum creatinine, with a landm",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43193464",
+      "title": "EXPRESS: A prospective blinded crossover study comparing gabapentin and pregabalin to facilitate clinical examination of difficult-to-handle cats in rescue facilities.",
+      "authors": "Alinier-Molignier E, Lacoste M, Masson S",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193464/",
+      "abstract": "ObjectivesTo compare pregabalin 5 mg/kg and gabapentin 20 mg/kg for improving tolerance of a standardized clinical examination in difficult-to-handle cats living in rescue facilities, and secondarily to explore the effect and tolerability of dose escalation in partial responders.MethodsThirty-two cats housed and examined at four rescue facilities in France and Romania underwent a baseline nine-step clinical examination without medication, followed by pregabalin 5 mg/kg and gabapentin 20 mg/kg or",
+      "category": "other",
       "summary_ko": ""
     },
     {
@@ -891,6 +924,39 @@
       "summary_ko": ""
     },
     {
+      "id": "43195030",
+      "title": "Case Report: SARS-CoV-2 omicron infection and severe cardiac comorbidity in a Trypanosoma cruzi-infected domestic cat and subsequent viral detection in a veterinary technician.",
+      "authors": "Ferreira FC, Zelachowski K, Tang WW, Pervin T, Shah D",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195030/",
+      "abstract": "Companion animals are susceptible to SARS-CoV-2, but natural infections with late-Omicron lineages remain uncommon despite ongoing surveillance, and little is known about their health impact. We report a case of a domestic cat with pre-existing cardiac disease and persistently elevated cardiac troponin I that developed a relapse of respiratory distress during an episode of SARS-CoV-2 infection, resulting in owner-elected euthanasia. Virological analysis demonstrated the cat shed infectious virus",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43194903",
+      "title": "Case Report: Calcite rhinolithiasis in a Chihuahua with chronic nasal discharge.",
+      "authors": "Yang HS, An YH, Song MG, Kim DH, Lee JE",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194903/",
+      "abstract": "A 13-year-old spayed female Chihuahua was presented with right-sided nasal discharge, nasal pain, blepharospasm and recurrent epistaxis. The dog had a history of chronic rhinitis and reverse sneezing. Computed tomography (CT) revealed two mineral-attenuating structures within the right nasal cavity and one mineral-attenuating structure within the left nasal cavity. Rhinoscopic examination identified firm mineralized lesions in the right nasal cavity with surrounding mucosal edema. The right-side",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43194857",
+      "title": "Case Report: Pelvic wall closure: a new flap technique in three cases.",
+      "authors": "Kiniger C, Moioli M, Heidrich Y, Meneses F, Soto S",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194857/",
+      "abstract": "One dog and one cat underwent external partial hemipelvectomy to remove, respectively, a pelvic and a hindlimb tumor, achieving clean margins. A hit-by-car cat with a comminuted femur fracture and a prepubic hernia underwent limb amputation. All three cases presented a large pelvic defect afterward, which was closed with an intact or pathology-free rectus femoris muscle flap. All cases were discharged after a few days in good general condition and progressively improved gait and walking coordina",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
       "id": "43189520",
       "title": "Case Report: Complete reconstruction of extensive traumatic nuchal ligament rupture in a dog using autologous fascia lata graft with suture tape augmentation.",
       "authors": "Oh J, Yoon J, Bae S, Jeon Y, Kim DH",
@@ -1042,72 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134908/",
       "abstract": "Canine adenovirus type 2 (CAV-2) is an important, globally distributed agent of the canine infectious respiratory disease complex (CIRDC). This study investigated CAV-2 in dogs in Vietnam, isolated a field strain, evaluated its replication in three cell lines, and performed whole-genome characterization. PCR targeting the E3 region detected CAV-2 in 17 of 70 (24.3%) clinical swabs from dogs with CIRDC-compatible signs. Partial E3 sequencing of three representative amplicons revealed co-circulati",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43129722",
-      "title": "Canine cognitive dysfunction: an updated review of mechanisms, biomarkers, and clinical management.",
-      "authors": "Yuxiang Y, Zhou S, Suxiong L, Pengpeng W, Fuxiao X",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43129722/",
-      "abstract": "Canine cognitive dysfunction (CCD) is a common age-associated neurodegenerative disorder characterized by progressive changes in memory, learning, spatial orientation, social interaction, and awareness, with adverse consequences for canine welfare and caregiver quality of life. In addition to its clinical importance in veterinary medicine, CCD shares several behavioral and neuropathological features with Alzheimer's disease (AD), making affected dogs a valuable comparative model of human brain a",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43129702",
-      "title": "Effect of a core conditioning program on lumbar paraspinal muscle area, density, pain and functional scores in Military Working Dogs with lumbosacral pain.",
-      "authors": "Henderson A, Hecht S, Millis D, Best E, Majoy S",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43129702/",
-      "abstract": "Lumbosacral pain and stenosis are common causes of retirement from duty for Military Working Dogs (MWDs). Humans with chronic low back pain demonstrate paraspinal muscle asymmetry, pain and dysfunction that often improve in response to an exercise program. This exploratory pilot study investigated whether MWDs with mild lumbosacral pain have decreased lumbar paraspinal muscle area, symmetry, and density, as well as increased pain and dysfunction compared to control dogs. Additionally, response o",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43129643",
-      "title": "Time to onset differs according to the cause of neurological deterioration after thoracolumbar hemilaminectomy for intervertebral disc extrusion in dogs (65 dogs).",
-      "authors": "Patel AR, Crawford AH, Cardy TJA",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43129643/",
-      "abstract": "The aim of this study was to characterise the clinical presentation and outcomes of surgically treated dogs experiencing post-operative neurological deterioration within 90 days of hemilaminectomy for thoracolumbar intervertebral disc extrusion. Medical records from two small animal referral hospitals between 2007 and 2024 were retrospectively reviewed. Dogs that experienced post-operative neurological deterioration within 90 days of the initial hemilaminectomy, and underwent repeat MRI followed",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43129281",
-      "title": "Modified ultrasound-guided transversus thoracic plane block: cadaveric study and preliminary clinical results in dogs undergoing median sternotomy for thoracic surgery.",
-      "authors": "Pérez BR, Parra Martínez C, Santoro F, Herrera-Linares ME, Palacios Jiménez C",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43129281/",
-      "abstract": "To describe a modified ultrasound-guided technique of the approach to the transversus thoracic plane (TTP) block, to evaluate the distribution of the injectate, and to compare the perioperative use of opioids in dogs undergoing median sternotomy between TTP block or traditional opioid-based analgesic approach. In Phase I, 10 thawed mid-size adult canine cadavers were used for description of the technique and evaluation of injectate spread on computed tomography and anatomical dissection. In Phas",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43128563",
-      "title": "Clinical differentiation of histopathological subtypes of non-infectious meningoencephalitis in dogs.",
-      "authors": "Nessler JN, Vernau KM, Spohn F, Kschonek JD, Toedebusch CM",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43128563/",
-      "abstract": "Non-infectious meningoencephalitis or meningoencephalomyelitis (NIME) comprises a heterogeneous group of inflammatory central nervous system (CNS) diseases in dogs. Its two most common histopathological subtypes, granulomatous meningoencephalitis (GME) and necrotizing encephalitis (NE), may differ clinically but are difficult to distinguish ante mortem. Identifying clinical markers of subtypes may improve case classification for studies. In this multicenter retrospective study, 196 dogs with his",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43128470",
-      "title": "Diagnostic accuracy and inter-observer variability of cardiac and left atrial radiographic measurements in cats with and without cardiomyopathies.",
-      "authors": "Valente C, Mastromattei N, Guglielmini C, Poser H, Banzato T",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43128470/",
-      "abstract": "Radiographic assessment of cardiac size and left atrial enlargement (LAE) can be challenging in cats with suspected heart disease. Several radiographic indices, including vertebral heart size (VHS) and left atrial-specific indices, such as left atrial vertebral heart size (LA-VHS), vertebral left atrial size (VLAS), and radiographic left atrial dimension (RLAD), have been proposed to assess LAE. However, their reproducibility, repeatability and diagnostic accuracy in cats have not been fully est",
-      "category": "imaging",
       "summary_ko": ""
     }
   ]
