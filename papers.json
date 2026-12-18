@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 02:09 UTC",
+  "updated": "2026-12-18 01:19 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -297,17 +297,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43138488",
-      "title": "Detection of low-abundance urinary BRAF V588E mutation for early identification of subclinical urothelial carcinoma in dogs.",
-      "authors": "Breen M, Thomas R, Harris T, Seiler GS, Nelson NC",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138488/",
-      "abstract": "Due to overlap between the clinical presentations of urothelial carcinoma (UC) in dogs and more common lower urinary tract disorders, diagnosis of UC can be delayed until tumors have reached an advanced or invasive stage. To investigate the efficacy of identifying a low-abundance (&lt;10%) BRAF V588E mutation in free catch urine as a non-invasive indicator of early, subclinical UC in dogs. Free-catch urine samples from 956 healthy household dogs were submitted from which 30 dogs were enrolled. I",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
       "id": "43165968",
       "title": "Outpatient perineal urethrostomy surgeries performed in a nonspecialized setting have good clinical outcomes for cats suffering from urethral obstruction.",
       "authors": "Whitaker D, Smith A, Lesnikowski S, Gayle J, Slater M",
@@ -440,17 +429,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43140172",
-      "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with hemangiosarcoma.",
-      "authors": "Wilson-Robles H, Miller T, Jarvis J, Terrell J, Kelly TK",
-      "journal": "BMC Vet Res",
-      "date": "2026 Dec 5",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140172/",
-      "abstract": "",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
       "id": "43175919",
       "title": "Effects of Fermented Mixture from Three Chinese Herbal Stems and Leaves on Growth Performance, Gastrointestinal Microbiota and Serum Metabolites in Tibetan Lambs.",
       "authors": "Ren J, Luo Z, Tao S, Jiang J, Wang Y",
@@ -480,50 +458,6 @@
       "date": "2026 Dec 4",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175910/",
       "abstract": "Canine infection with Trypanosoma cruzi, the causative agent of American trypanosomiasis (AT), has been documented in multiple regions of Mexico. Dogs may contribute to domestic and peridomestic transmission and may serve as indicators of T. cruzi exposure in human communities. The objective of this review was to summarize the published evidence on the epidemiological distribution, diagnostic approaches, and clinical manifestations of canine T. cruzi infection in Mexico, and to identify importan",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43139350",
-      "title": "Short- and Long-Term Complications Between Unilateral and Single-Session Bilateral Surgery for Humeral Intracondylar Fissure in 90 Dogs.",
-      "authors": "Kamieniarz K, John SK, Sprocatti M, Chitty J, Malkani RDA",
-      "journal": "Vet Comp Orthop Traumatol",
-      "date": "2026 Dec 4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139350/",
-      "abstract": "To describe and discuss complications of unilateral versus single-session bilateral transcondylar screw (TS) placement for treatment of humeral intracondylar fissure (HIF) in a cohort of dogs. Retrospective multi-center study of dogs that underwent TS placement for treatment of HIF between 2018 and 2024. Dogs were divided in two groups if they had unilateral TS (UTS) or single-session bilateral TS (BSSTS). Complications were divided into short-term if they occurred within 90 days postoperatively",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43139344",
-      "title": "Antimicrobial-resistant bacteria in the external auditory canal of healthy dogs: A culture-based survey with one health implications.",
-      "authors": "Dumont-Viollaz A, Mardones FO, García P, Guzmán-Marín B, Del Rio LC",
-      "journal": "Vet J",
-      "date": "2026 Dec 4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139344/",
-      "abstract": "The external auditory canal (EAC) of dogs has characteristics that influence its bacterial colonization. When the animal is healthy, this microbiota contributes to maintaining homeostasis and protecting the EAC from opportunistic pathogens. This study characterizes the bacterial microbiota of the EAC in 191 healthy Chilean dogs through culture, MALDI-TOF identification, and antimicrobial susceptibility testing. Statistical analyses were also performed to determine (i) the evaluation of co-occurr",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43138791",
-      "title": "Improving vertebral screw placement in dogs.",
-      "authors": "Ramos RM, Mathenia AL, Jin L, Li C",
-      "journal": "Am J Vet Res",
-      "date": "2026 Dec 4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138791/",
-      "abstract": "",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43138779",
-      "title": "Referral-guided veterinary specialty care is associated with positive owner experiences, perceived health benefits, and greater trust in veterinary medicine.",
-      "authors": "Saunders RS, Flory A, Clark B, Sramek A, Merkhassine M",
-      "journal": "J Am Vet Med Assoc",
-      "date": "2026 Dec 4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138779/",
-      "abstract": "To evaluate US animal owner perceptions of veterinary specialty care, including awareness, referral patterns, barriers, and the perceived impact of collaboration on animal health outcomes and trust in veterinary medicine. A cross-sectional survey of US animal owners was conducted from August to September 2025. Respondents owned dogs, cats, horses, and select large animals; had a primary care veterinarian (PCV); and had seen a veterinarian in the previous 24 months. Of 1,700 respondents, 1,368 ow",
       "category": "other",
       "summary_ko": ""
     },
@@ -572,6 +506,61 @@
       "summary_ko": ""
     },
     {
+      "id": "43202861",
+      "title": "RETRACTED: Johnson, A.C.; Wynne, C.D.L. Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs. Animals 2024, 14, 2632.",
+      "authors": "Johnson AC, Wynne CDL",
+      "journal": "Animals (Basel)",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202861/",
+      "abstract": "The Journal retracts the article \"Comparison of the Efficacy and Welfare of Different Training Methods in Stopping Chasing Behavior in Dogs\" [...].",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43200584",
+      "title": "A preliminary evaluation of D-dimer and ferritin concentrations in dogs with non-associative immune-mediated polyarthritis.",
+      "authors": "Black V, Milodowski EJ, Katsikioti P, Packham LAF",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200584/",
+      "abstract": "D-dimer and ferritin concentrations are increased in humans with systemic juvenile idiopathic arthritis and correlate with disease activity and prognosis. These biomarkers may also be increased in canine immune-mediated polyarthritis and could potentially have prognostic utility in affected dogs. This prospective observational study aimed to evaluate D-dimer and ferritin concentrations in dogs with newly diagnosed non-associative immune-mediated polyarthritis and to assess for associations with ",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43200184",
+      "title": "Multidrug resistance in canine and feline urinary bacterial isolates in Chile: antimicrobial susceptibility patterns and clinical predictors.",
+      "authors": "Escobar B, Zelaya-Menjívar A, Anticevic S, Ríos MP, Volpi V",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200184/",
+      "abstract": "To describe the bacterial distribution and antimicrobial susceptibility patterns of canine and feline urinary isolates in Chile and to identify clinical factors associated with multidrug resistance. A retrospective observational study was conducted on 1150 bacterial isolates recovered from urine samples of 705 dogs and 445 cats submitted to a university reference laboratory between January 2023 and October 2025. Bacterial identification and antimicrobial susceptibility testing were performed usi",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43198178",
+      "title": "Respiratory rates recorded by a smart collar show negative mean bias compared to visually counted respiratory rates in hospitalized cats.",
+      "authors": "Nelson H, Karlin E, Freeman L, Love K",
+      "journal": "Am J Vet Res",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198178/",
+      "abstract": "To compare the respiratory rate (RR) obtained by a commercially available smart collar sensor to the gold standard of visually counted RR in hospitalized cats and to assess factors related to the accuracy and functionality of the smart collar. Cats were prospectively enrolled at a veterinary teaching hospital from June through October 2025 if they were expected to be hospitalized for at least 24 hours, were able to wear a collar, and were not experiencing life-threatening respiratory distress or",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43198172",
+      "title": "Whole-genome characterization of canine parvovirus type 2c from southwestern Nigeria identifies VP2 substitutions in surface-exposed loops.",
+      "authors": "Adebowale EA, Aiki-Raji CO, Olatunji UO, E Eguaoje S, Adewole Y",
+      "journal": "Am J Vet Res",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198172/",
+      "abstract": "This study used whole-genome sequencing to characterize canine parvovirus (CPV) associated with enteritis in southwestern Nigeria. Fecal samples were collected from dogs &#x2264; 2 years old with clinical signs of parvoviral enteritis at veterinary clinics in the states of Oyo, Lagos, and Ogun in southwestern Nigeria from January to December 2025. Canine parvovirus was confirmed by PCR of a 350-bp fragment of the viral protein 2 (VP2) gene. Four PCR-positive samples (vaccinated and unvaccinated ",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
       "id": "43194659",
       "title": "Should the owner stay? Owner presence during canine and feline veterinary examinations: welfare evidence and clinical risk assessment.",
       "authors": "Bauer JA, Sysel AM",
@@ -580,6 +569,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43194659/",
       "abstract": "When a dog or cat is taken away from its owner for a routine veterinary examination, what does that decision mean for the animal, the owner and the veterinary team? Clinical studies suggest that owner presence or supportive interaction may reduce some signs of fear and stress in dogs and cats, although not all measurements improve and some studies also change the examination location. A familiar person may provide reassurance, but the animal's response, the owner's behaviour, the procedure and t",
       "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43192891",
+      "title": "Effect of sedation with dexmedetomidine and methadone on renal resistive and pulsatility indices in non-azotemic healthy dogs.",
+      "authors": "Ortiz-Gutiérrez J, Portero-Fuentes M, Bustamante Domínguez R, Fominaya García H, Daza González MÁ",
+      "journal": "Vet J",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192891/",
+      "abstract": "The Renal Resistive Index (RRI) and the Renal Pulsatility Index (RPI) are valuable tools for the early diagnosis and monitoring of acute kidney injury and the assessment of chronic kidney disease. They also provide prognostic information in extrarenal conditions such as arterial hypertension. However, measurement of these indices is highly patient-dependent, and sedation is often required to perform the procedure reliably in dogs. However, few studies have investigated the impact of sedation on ",
+      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -638,6 +638,17 @@
       "summary_ko": ""
     },
     {
+      "id": "43200018",
+      "title": "Effect of injectate volume on distribution following ultrasound-guided lateral quadratus lumborum injection in canine cadavers.",
+      "authors": "Abd Elhafiz Abdallah AM, Abdellah BEA, Elrashidy MH, Fahmy EM, Lillo-Araya FJ",
+      "journal": "BMC Vet Res",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200018/",
+      "abstract": "The quadratus lumborum block (QLB) is an ultrasound-guided regional anaesthetic technique that targets the interfascial plane between the quadratus lumborum and psoas muscles, providing multisegmental somatic and visceral analgesia for abdominal procedures. Injectate volume is a key determinant of the extent of spread. This prospective, bilateral, cadaveric study evaluated the anatomical spread of a high-volume (HV, 0.6 mL/kg) versus low-volume (LV, 0.3 mL/kg) injectate for the ultrasound-guided",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
       "id": "43193502",
       "title": "EXPRESS: Minimally Invasive Ultrasound-guided Technique for Bladder Wall Biopsy in Three Female Cats.",
       "authors": "Bondi C, Graham JL, Bousquet K, Butty EM",
@@ -679,17 +690,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43193464/",
       "abstract": "ObjectivesTo compare pregabalin 5 mg/kg and gabapentin 20 mg/kg for improving tolerance of a standardized clinical examination in difficult-to-handle cats living in rescue facilities, and secondarily to explore the effect and tolerability of dose escalation in partial responders.MethodsThirty-two cats housed and examined at four rescue facilities in France and Romania underwent a baseline nine-step clinical examination without medication, followed by pregabalin 5 mg/kg and gabapentin 20 mg/kg or",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43192891",
-      "title": "Effect of sedation with dexmedetomidine and methadone on renal resistive and pulsatility indices in non-azotemic healthy dogs.",
-      "authors": "Ortiz-Gutiérrez J, Portero-Fuentes M, Domínguez RB, García HF, González MÁD",
-      "journal": "Vet J",
-      "date": "2026 Dec 15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192891/",
-      "abstract": "The Renal Resistive Index (RRI) and the Renal Pulsatility Index (RPI) are valuable tools for the early diagnosis and monitoring of acute kidney injury and the assessment of chronic kidney disease. They also provide prognostic information in extrarenal conditions such as arterial hypertension. However, measurement of these indices is highly patient-dependent, and sedation is often required to perform the procedure reliably in dogs. However, few studies have investigated the impact of sedation on ",
-      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -749,7 +749,7 @@
     },
     {
       "id": "43186807",
-      "title": "Early Clinical and Tear Cytokine Responses to Topical Autologous Platelet-Rich Plasma, Tacrolimus, and their Combination in Dogs with Keratoconjunctivitis Sicca.",
+      "title": "Early clinical and tear cytokine responses to topical autologous platelet-rich plasma, tacrolimus, and their combination in dogs with keratoconjunctivitis sicca.",
       "authors": "Uribe D, López C, Carmona JU",
       "journal": "Vet J",
       "date": "2026 Dec 14",
@@ -924,6 +924,39 @@
       "summary_ko": ""
     },
     {
+      "id": "43201146",
+      "title": "Investigation of CD25, CD30, and KIT expressions in feline cutaneous mast cell tumor.",
+      "authors": "Sirivisoot S, Kasantikul T, Rungsipipat A",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201146/",
+      "abstract": "Feline cutaneous mast cell tumors (FeMCTs) are classified into three histomorphological subtypes: well-differentiated, atypical, and pleomorphic. Common diagnostic methods, such as toluidine blue (TB) staining and CD117 (KIT) immunostaining, may fail to identify all FeMCTs, particularly the pleomorphic and atypical types. Additional markers are still needed for FeMCT diagnosis. CD25 and CD30, which are lymphocyte markers, are aberrantly expressed in human neoplastic mast cells and have been used",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43201140",
+      "title": "Effect of renin-angiotensin-aldosterone system inhibition on serum erythropoietin in dogs with proteinuric chronic kidney disease.",
+      "authors": "Huang JHC, Lourenço BN, Wood M, Evans H, Martinez B",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201140/",
+      "abstract": "The renin-angiotensin-aldosterone system (RAAS) affects erythropoiesis through pathways dependent or independent of serum erythropoietin concentration. Inhibitors of this system are often prescribed to dogs with proteinuric chronic kidney disease (CKD). This retrospective study aimed at describing the effects of treatment with enalapril (0.5 mg/kg PO q12h) or telmisartan (1.0 mg/kg PO q24h) on serum erythropoietin concentrations in these dogs. Serum erythropoietin concentration was measured in b",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43201067",
+      "title": "Cytology-led, topical-first antimicrobial prescribing for surface and superficial pyoderma in canine atopic dermatitis: a retrospective study of 192 dogs.",
+      "authors": "Mastan LE, Pintilie AC, Sevastre B, Mircean V",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201067/",
+      "abstract": "Canine atopic dermatitis (cAD) is frequently complicated by recurrent secondary bacterial and Malassezia infections, making this population an important driver of antimicrobial use in companion-animal practice. This single-centre, retrospective study describes cytology-guided antimicrobial prescribing at the first consultation for surface and superficial pyoderma in dogs with cAD presented to a referral dermatology service between January 2022 and July 2025. Of 696 dogs screened, 369 were diagno",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
       "id": "43195030",
       "title": "Case Report: SARS-CoV-2 omicron infection and severe cardiac comorbidity in a Trypanosoma cruzi-infected domestic cat and subsequent viral detection in a veterinary technician.",
       "authors": "Ferreira FC, Zelachowski K, Tang WW, Pervin T, Shah D",
@@ -1075,39 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43140813/",
       "abstract": "Hematologic inflammatory parameters are widely used as diagnostic and monitoring tools for various diseases in both humans and animals, and reduced lymphocyte counts and albumin concentrations have been reported in association with epilepsy. This retrospective study aimed to evaluate the lymphocyte-albumin product (LA; calculated by multiplying the lymphocyte count by the serum albumin concentration) in dogs with epilepsy to determine whether LA is associated with epilepsy and whether it differs",
       "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43140425",
-      "title": "Radiographic and clinical outcome of vital pulp therapy using a resin-modified calcium silicate material: a retrospective study of 107 teeth in 68 dogs (2013-2025).",
-      "authors": "Richman LW, Song E, Beebe D",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140425/",
-      "abstract": "Vital pulp therapy (VPT) is an endodontic procedure aimed at preserving pulp vitality in compromised teeth. In veterinary patients, it is commonly performed on strategic teeth in cases of malocclusion or recent tooth fracture. This study retrospectively evaluated the clinical and radiographic outcomes of VPT in dogs using a resin-modified calcium silicate material (TheraCal LC) as the pulp dressing agent and explored clinical variables for association with treatment outcome. Medical records were",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43134999",
-      "title": "Deep learning-based automated Nottingham histological grading of canine invasive mammary carcinoma with a preliminary cross-species exploration on feline mammary carcinoma.",
-      "authors": "Guo Y, Zhu J, Wei T, Wang J, Li B",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43134999/",
-      "abstract": "The Nottingham histological grading system (NHGS) for canine invasive mammary carcinoma relies on visual assessment, and inter-observer agreement remains below the accepted threshold for reliability, being lowest for nuclear pleomorphism (NP). We developed a deep learning system that scores all three NHGS components (tubule formation, TF; mitotic count, MC; and NP) on whole-slide images (WSIs) of confirmed canine invasive mammary carcinoma, with each score derived from a quantitative measurement",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43134908",
-      "title": "First isolation and whole genome characterization of canine adenovirus type 2 from dogs in Vietnam.",
-      "authors": "Lam Thanh N, My Tien PP, Vi NTY, Tran DH, Lan Anh NT",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43134908/",
-      "abstract": "Canine adenovirus type 2 (CAV-2) is an important, globally distributed agent of the canine infectious respiratory disease complex (CIRDC). This study investigated CAV-2 in dogs in Vietnam, isolated a field strain, evaluated its replication in three cell lines, and performed whole-genome characterization. PCR targeting the E3 region detected CAV-2 in 17 of 70 (24.3%) clinical swabs from dogs with CIRDC-compatible signs. Partial E3 sequencing of three representative amplicons revealed co-circulati",
-      "category": "other",
       "summary_ko": ""
     }
   ]
