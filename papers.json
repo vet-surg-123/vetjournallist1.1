@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 01:19 UTC",
+  "updated": "2026-12-19 01:07 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -231,6 +231,39 @@
       "summary_ko": ""
     },
     {
+      "id": "43210927",
+      "title": "Frequency of the STAT5BN642H mutation in feline indolent T cell neoplasms.",
+      "authors": "Burnett R, Rout E, Contreras C, Bork SB, Schaffer P",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210927/",
+      "abstract": "A mutation in the transcription factor STAT5B (STAT5BN642H) occurs in feline low-grade intestinal T-cell&#xa0;lymphoma (LGITL). This mutation is frequently seen in human T-cell lymphoma/leukemia and is an oncogenic driver mutation. The goal of this study was to develop an assay for detection and determine the prevalence of STAT5BN642H in 2 feline indolent T-cell neoplasms-LGITL and T-cell leukemia. Forty-one cats with LGITL and 34 cats without LGITL were used in this retrospective study. Retrosp",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43210926",
+      "title": "Association of antithrombotic therapy with survival of cats with acute cytauxzoonosis.",
+      "authors": "Stubbs EL, Wolf J, Colee J, Birkenheuer A",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210926/",
+      "abstract": "Disseminated intravascular coagulation occurs in cats with acute cytauxzoonosis. To determine if antithrombotic therapy in cats with acute cytauxzoonosis is associated with survival. Thirty-eight cats hospitalized for acute cytauxzoonosis treated with atovaquone and azithromycin (A&amp;A). Single-center retrospective cohort study from June 2014 to December 2025. Cytauxzoonosis was diagnosed based on blood smear cytology with a compatible history and clinical signs. Cats were excluded if they wer",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43209083",
+      "title": "Correction to: Effect of simethicone on visualization quality and capsule transit time during video capsule endoscopy in healthy dogs.",
+      "authors": "",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209083/",
+      "abstract": "",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
       "id": "43177749",
       "title": "Serum (1➔3) β-D-Glucan concentrations in dogs with newly diagnosed coccidioidomycosis.",
       "authors": "Potter E, Jaffey JA, Hanzlicek AS, Goetz L, Rayhel LH",
@@ -272,28 +305,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43165582/",
       "abstract": "",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43144579",
-      "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
-      "authors": "Hiramoto M, Shiozawa N, Ishikawa C, Tanaka K, Sekiguchi N",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144579/",
-      "abstract": "A 7-month-old intact female American shorthair cat was referred for dyspnea and regurgitation. Echocardiography and cardiac computed tomography (CT) with electrocardiography (ECG) gating demonstrated atrial situs inversus, with the left-sided atrium receiving the cranial and caudal vena cavae and the right-sided atrium receiving the pulmonary veins. The left-sided morphologic right atrium was connected to the morphologic left ventricle (LV), whereas the right-sided morphologic left atrium was co",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43144578",
-      "title": "Efficacy of combined intravenous and intramuscular phenobarbital for the control of cluster seizures in dogs: a retrospective study of 53 cases.",
-      "authors": "Mielke JFDS, Chaves JNF, Sekita AMT, Mangini LT, Freisleben P",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144578/",
-      "abstract": "Cluster seizures (CS) are a common neurologic emergency in dogs and may require additional antiseizure treatment after benzodiazepine administration. Clinical outcomes associated with combined intravenous (IV) and intramuscular (IM) phenobarbital (PB) administration have not been well characterized. Describe clinical outcomes associated with a PB loading regimen combining IV and IM administration in dogs with CS. Fifty-three client-owned dogs with CS. Retrospective study of dogs treated for CS b",
-      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -363,39 +374,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43148719",
-      "title": "Goat milk probiotic yogurt as a post-pharmacotherapy adjuvant improves clinical outcomes and gastrointestinal health of dogs with canine leishmaniasis caused by Leishmania infantum.",
-      "authors": "Costa CFD, Estrela-Lima A, Pinho FA, Oliveira HSS, Luz TCD",
-      "journal": "Vet J",
-      "date": "2026 Dec 7",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148719/",
-      "abstract": "Canine leishmaniasis (CanL) caused by Leishmania infantum is a multisystemic disease with gastrointestinal alterations, including dysbiosis and its consequences. We hypothesized that a standardized goat milk probiotic yogurt (GMPY), administered as an adjuvant after anti-CanL pharmacotherapy, would improve clinical response and enteric health beyond the effects of drugs alone. Fifty-two dogs were evaluated over 80 days; 44&#x202f;L. infantum PCR-positive dogs were assigned to groups: G-CanL-1 (n",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43146742",
-      "title": "Reirradiation in Canine and Feline Oncology: A Systematic Review of Clinical Outcomes, Toxicity and Cumulative Dose Reporting.",
-      "authors": "Oliveira WDS",
-      "journal": "Vet Comp Oncol",
-      "date": "2026 Dec 7",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146742/",
-      "abstract": "Reirradiation may provide further local treatment for recurrent veterinary tumours, but its benefits and cumulative normal-tissue risks are uncertain. This systematic review examined outcomes, toxicity and dose reporting after second or later radiotherapy courses in dogs and cats. Five databases were first searched on 5 January 2026 and updated through 22 August 2026; supplementary sensitivity searches were performed on 25 September 2026. Fifty-seven reports were assessed and 44 primary reports ",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43146637",
-      "title": "Prompt detection and neutralization of occult gastroesophageal acidic reflux reduces postoperative regurgitation in dogs.",
-      "authors": "Bray J, Stonebrook C, Lyons B, Lawrence A, Burns M",
-      "journal": "Vet Surg",
-      "date": "2026 Dec 7",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146637/",
-      "abstract": "To investigate the incidence of occult gastroesophageal reflux (GER) during anesthesia and assess whether intraoperative detection and neutralization could reduce post anesthetic regurgitation. Clinical prospective study. A total of 66 monitored; 364 controls. All dogs undergoing anesthesia with an anticipated anesthesia time&#x2009;&#x2265;30&#x2009;min were eligible. Anesthesia protocols were assigned independently by the anesthesia team. For monitored dogs, esophageal pH was continuously reco",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
       "id": "43175931",
       "title": "Dietary Supplementation of Essential Oils, Saccharomyces cerevisiae, and Isomaltooligosaccharides Optimizes Growth and Antioxidant Defense in Weaned Piglets.",
       "authors": "Guo P, Qiu J, Lv C, Liu K, Zhang C",
@@ -415,17 +393,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175928/",
       "abstract": "Methicillin-resistant Staphylococcus pseudintermedius (MRSP) and Staphylococcus aureus (MRSA) are important antimicrobial-resistant bacteria in companion animals, with potential public health implications. Data on their carriage in clinically healthy dogs remain limited, particularly in Southeastern Europe. This study investigated nasal carriage and antimicrobial resistance in clinically healthy shelter dogs in Serbia. From November 2020 to November 2022, 312 nasal swabs from 156 dogs were exami",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43143093",
-      "title": "Letter to the Editor: Comment: Construct Failure Following Cranial Closing Wedge Osteotomy of Canine Tibia Using Locking Plates.",
-      "authors": "Roe SC",
-      "journal": "Vet Comp Orthop Traumatol",
-      "date": "2026 Dec 5",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143093/",
-      "abstract": "",
-      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -503,6 +470,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175878/",
       "abstract": "A total of 360 Mastacembelus armatus (3.5 &#xb1; 0.5 g, 8.0 &#xb1; 2.0 cm) were used in an 8-week feeding trial to evaluate the effects of dietary Anemoside B4 (AB4) at 0, 1, 2, 4, 8, and 16 mg/kg on growth performance, as well as liver and intestinal health. In this study, dietary 4 mg/kg AB4 significantly increased the WGR, SGR, and reduced the FCR of M. armatus (p &lt; 0.05). In addition, dietary AB4 supplementation (4 and 8 mg/kg) significantly alleviated hepatocellular vacuolation, improved",
       "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43206631",
+      "title": "EXPRESS: Analytical and Clinical Accuracy of a Continuous Glucose Monitor in Diabetic Cats in the United States.",
+      "authors": "Arceri L, Riley EF, Carney PC, Chandler AM, Merkhassine M",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206631/",
+      "abstract": "ObjectiveTo determine the clinical and analytical accuracy of a continuous glucose monitor (CGM) in diabetic cats in the United States.MethodsInterstitial glucose concentrations were measured with the FreeStyle Libre3 (FSL3) CGM and compared with blood glucose concentrations measured with a peripheral blood glucose monitor (PBGM, PETRACKR) and reference analyzer (Roche Cobas c501) in 16 client-owned diabetic cats.Analytical accuracy was evaluated with the Spearman rank correlation coefficient, B",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43206630",
+      "title": "EXPRESS: Comparative analysis of three morphometric indices for radiographic tracheal diameter assessment in cats according to respiratory phase and anatomical region.",
+      "authors": "Şengöz Şirin Ö, Aydin T",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206630/",
+      "abstract": "ObjectivesTo describe regional and respiratory phase-related variation in radiographic vertical tracheal diameter (VTD) in healthy cats, and to compare the thoracic inlet-tracheal index (Ti-TI), manubrium-tracheal index (M-TI) and proximal third rib-tracheal score (PR3-TS) for between-cat variability and intra-observer repeatability, and to assess the association between VTD and the reference measurement of each index.MethodsRight lateral thoracic radiographs were obtained prospectively at peak ",
+      "category": "imaging",
       "summary_ko": ""
     },
     {
@@ -913,13 +902,35 @@
       "summary_ko": ""
     },
     {
-      "id": "43146709",
-      "title": "FelineVMA 2026 position statement on Cat Friendly interactions and handling.",
-      "authors": "",
-      "journal": "J Feline Med Surg",
-      "date": "2026 Dec",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146709/",
-      "abstract": "",
+      "id": "43207726",
+      "title": "Case Report: Schiff-Sherrington-like posture in a dog with central cord syndrome and multifocal intervertebral disc disease.",
+      "authors": "Park SW, Park SJ, Kim K, Cho YT, Baek SH",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207726/",
+      "abstract": "The Schiff-Sherrington posture is classically associated with an acute, severe thoracolumbar (T3-L3) spinal cord lesion and is characterized by thoracic-limb extensor hypertonia despite preserved thoracic-limb postural reactions. In contrast, central cord syndrome (CCS) is characterized by paresis that is more severe in the thoracic limbs than in the pelvic limbs, or that involves only the thoracic limbs. This report describes a dog with multifocal intervertebral disc disease (IVDD) presenting w",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43207719",
+      "title": "Comprehensive resistance profiling in Staphylococcus pseudintermedius from canine pyoderma: integrating whole genome and phenotypic data.",
+      "authors": "Martín-Cañabate J, Martí-Carreras J, Migura-Garcia L, Ferrer L, Francino O",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207719/",
+      "abstract": "Staphylococcus pseudintermedius is the leading cause of canine pyoderma, and methicillin-resistant (MRSP) and multidrug-resistant (MDR) strains pose a growing therapeutic and zoonotic concern. Genomic approaches increasingly complement phenotypic susceptibility testing, but genotype-phenotype concordance varies across antimicrobial classes and populations. This study evaluated the performance of genotypic antimicrobial resistance prediction against phenotypic susceptibility in 60 S. pseudinterme",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43207685",
+      "title": "Six-hour urine output and temporal profiles following enavogliflozin and furosemide administration in healthy beagle dogs.",
+      "authors": "Kim M, Kim J, Seo M, Cho J, Park C",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207685/",
+      "abstract": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors induce osmotic diuresis and may complement conventional diuretic therapy; however, their acute diuretic effects in dogs remain poorly characterized. This study evaluated the short-term diuretic and biochemical effects of enavogliflozin compared with furosemide in healthy dogs. Seven healthy Beagle dogs were enrolled in a prospective, fixed-order, four-period crossover study with 2-week washout intervals. Each dog received no treatment (control), ",
       "category": "other",
       "summary_ko": ""
     },
@@ -1096,17 +1107,6 @@
       "date": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43151069/",
       "abstract": "A 6-year-old spayed female Maltese dog was presented with an 11-month history of polyuria and polydipsia and four seizure episodes within 24&#x202f;h before referral. The clinical presentation, adrenocorticotropic hormone-stimulation test results, clinicopathological findings, and abdominal ultrasonography were consistent with pituitary-dependent hypercortisolism (PDH). Magnetic resonance imaging (MRI) revealed a pituitary microtumor, measuring 5.25&#x202f;&#xd7;&#x202f;3.88&#x202f;&#xd7;&#x202f",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43140813",
-      "title": "Evaluation of lymphocyte count and albumin concentration product in dogs with epilepsy.",
-      "authors": "Koo Y, Chae Y, Yun T, Kim H, Kang BT",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140813/",
-      "abstract": "Hematologic inflammatory parameters are widely used as diagnostic and monitoring tools for various diseases in both humans and animals, and reduced lymphocyte counts and albumin concentrations have been reported in association with epilepsy. This retrospective study aimed to evaluate the lymphocyte-albumin product (LA; calculated by multiplying the lymphocyte count by the serum albumin concentration) in dogs with epilepsy to determine whether LA is associated with epilepsy and whether it differs",
       "category": "neurosurgery",
       "summary_ko": ""
     }
