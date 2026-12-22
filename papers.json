@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 01:03 UTC",
+  "updated": "2026-12-22 03:12 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -319,39 +319,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43154270",
-      "title": "Sex, age and ancestral genomic lineage as independent predictors of tumor malignancy and anatomical distribution in dogs: A hospital-based retrospective study in Mexico.",
-      "authors": "Espino-Moreno G, Ramírez-Chequer JA, Alvarado-Aguilar DM, Castrellón-Ahumada VE, López-Carlos MA",
-      "journal": "Vet J",
-      "date": "2026 Dec 8",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154270/",
-      "abstract": "Neoplastic disease is a major cause of death in companion animals worldwide. While breed-specific cancer predispositions have been studied extensively, the role of broader ancestral genomic clusters and baseline clinical-demographic variables remains poorly defined. We conducted a single-center, hospital-based retrospective, observational study of 1273 histopathological records from dogs in west-central Mexico (2001-2010) to identify factors associated with tumor malignancy, histological tissue ",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43154181",
-      "title": "Increased time to extubation is associated with reduced risk of reintubation: a retrospective study of 225 French bulldogs undergoing airway surgery.",
-      "authors": "Benham-Crosswell F, Palacios-Jimenez C",
-      "journal": "J Small Anim Pract",
-      "date": "2026 Dec 8",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154181/",
-      "abstract": "To assess if time to extubation or pre-recovery sedation reduces the risk of recovery complications in French bulldogs undergoing routine airway surgery due to brachycephalic obstructive airway syndrome. Single centre, retrospective analysis of 225 cases. Signalment, anaesthetic protocol, surgical details and recovery complications were extracted. An accordion recovery complication score was developed. Associations were tested between pre-recovery sedation and recovery complication score (Mann-W",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43153805",
-      "title": "Indicators of canine cognitive decline are associated with quality of life and euthanasia decisions in a Dog Aging Project cohort.",
-      "authors": "Franks BD, Patterson KM, Creevy KE, Bridges S, Dog Aging Project Consortium",
-      "journal": "Am J Vet Res",
-      "date": "2026 Dec 8",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153805/",
-      "abstract": "To investigate relationships among canine cognitive decline (CCD), perimortem quality of life (QoL), and reasons for euthanasia and whether sensory deficits affect these relationships. Dog Aging Project participants with euthanasia as the manner of death and a Canine Social and Learned Behavior (CSLB) survey submitted within 12 months of death were included. Dogs were grouped by CSLB score (CCD-affected, &#x2265; 50; CCD-potentially-affected, 40 to 49; CCD-unaffected, &lt; 40). Quality of life r",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
       "id": "43175935",
       "title": "Effects of In Ovo Injection of Small Peptide Chelated Manganese on Intestinal Manganese Deposition, Antioxidant Capacity, Inflammatory Response, and Cell Apoptosis in Chicks.",
       "authors": "Su R, Shi Q, Zhang X, Lv P, He Y",
@@ -447,6 +414,61 @@
       "date": "2026 Dec 3",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175897/",
       "abstract": "Stress is a major public health concern, and animal-assisted services (AAS) are increasingly recognized as a strategy for stress reduction. Reported physiological responses vary across studies and may depend on the level and context of stress. This review synthesizes evidence on acute physiological responses to human-dog and human-horse interactions in nonclinical human populations across settings with no designated stressor, naturally occurring stress, or experimentally induced stress. We also ",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43218936",
+      "title": "Mitral valve-associated mass-like lesion with leaflet restriction and presumed pulmonary oedema in a dog.",
+      "authors": "Lee GH, Kim CU",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218936/",
+      "abstract": "",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43218136",
+      "title": "Multiple intracranial abscesses with intralesional T2*W susceptibility foci suggestive of haemorrhage in a dog.",
+      "authors": "Vila Cabaleiro A, Crawford A, Horvath DG, Fitzgerald E, Gouveia D",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218136/",
+      "abstract": "",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43218041",
+      "title": "Bedinvetmab, an Anti-Nerve Growth Factor Monoclonal Antibody, Improves Pain Management and Urinary Parameters in Small-Breed Dogs with Concurrent Osteoarthritis and Urolithiasis: A Randomized Controlled Trial.",
+      "authors": "Kamil FI, Rujiranon P, Linh HD, Soontornvipart K",
+      "journal": "Vet J",
+      "date": "2026 Dec 20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218041/",
+      "abstract": "Osteoarthritis (OA) is a leading cause of chronic pain in dogs, and pain-related reductions in mobility and water intake have been proposed to increase the risk of urolithiasis. This randomized controlled trial evaluated the analgesic efficacy of bedinvetmab, an anti-nerve growth factor monoclonal antibody (anti-NGF mAb), in small-breed dogs with OA and a history of surgically removed cystic calculi, and investigated whether pain relief was accompanied by changes in urine specific gravity (USG) ",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43218040",
+      "title": "Perioperative analgesia for elective ovariectomy and ovariohysterectomy in dogs: a systematic review and network meta-analysis.",
+      "authors": "Polat B, Çiplak AY, Arı S, Eltaş Ö, Okur DT",
+      "journal": "Vet J",
+      "date": "2026 Dec 20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218040/",
+      "abstract": "This review asked how far randomised trials can distinguish between classes of perioperative analgesia used in dogs undergoing elective ovariectomy or ovariohysterectomy. Three databases and Google Scholar were searched to August 2026 for trials in healthy bitches observed for at least six postoperative hours. Screening, extraction and risk-of-bias assessment were done in duplicate. A seven-node random-effects network meta-analysis was fitted with the proportion of animals receiving rescue analg",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43218039",
+      "title": "Body size and distinct ventricular blood flow characteristics in dogs.",
+      "authors": "Kusakari Y, Idezawa N, Fujii Y",
+      "journal": "Vet J",
+      "date": "2026 Dec 20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218039/",
+      "abstract": "Although indices of left ventricular function have been reported to vary with body size in dogs, whether body size is also associated with intraventricular flow dynamics remains poorly understood. Vector flow mapping (VFM) enables noninvasive visualization and quantification of intraventricular blood flow dynamics, including energy loss (EL), vorticity, kinetic energy (KE), energetic performance index (EPI), and vortex area-to-left ventricular area ratio (VAR). This study investigated the relati",
       "category": "other",
       "summary_ko": ""
     },
@@ -1086,28 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43156574/",
       "abstract": "Ferroptosis is a regulated cell death pathway triggered by iron-dependent lipid peroxidation and this causes subsequent membrane damage. By reducing lipid peroxides, GPX4 functions as a critical antioxidant enzyme and a key regulator of ferroptosis. The role of GPX4 in dogs with chronic kidney disease (CKD) remains unknown. This study investigated the association between urine GPX4 concentration and CKD severity. Urine GPX4 concentrations were measured using a commercial canine ELISA kit, and th",
       "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43151723",
-      "title": "Establishment of reference data for canine erythrocyte membrane fatty acid balance to reduce disease risk.",
-      "authors": "Harauma A, Nishida R, Hoshi Y, Yokoi C, Ozaki K",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43151723/",
-      "abstract": "The physiological functions of omega-3 (&#x3c9;3) and omega-6 (&#x3c9;6) fatty acids in mammals have been extensively investigated, establishing approximate optimal levels and balances in human health. The fatty acid balance in vivo is evaluated by measuring the erythrocyte membrane fatty acid composition, which reflects long-term dietary intake. Among the available indices, the erythrocyte membrane (EPA&#x202f;+&#x202f;DHA)% and the &#x3c9;6/&#x3c9;3 ratio have been widely used. However, there ",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43151069",
-      "title": "Case Report: Change in the (18)F-fluorodeoxyglucose avidity of the pituitary lesion following trilostane treatment in a dog with presumptive pituitary-dependent hypercortisolism.",
-      "authors": "Lee Y, Koo Y, Chae Y, Hyun SH, Yun T",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43151069/",
-      "abstract": "A 6-year-old spayed female Maltese dog was presented with an 11-month history of polyuria and polydipsia and four seizure episodes within 24&#x202f;h before referral. The clinical presentation, adrenocorticotropic hormone-stimulation test results, clinicopathological findings, and abdominal ultrasonography were consistent with pituitary-dependent hypercortisolism (PDH). Magnetic resonance imaging (MRI) revealed a pituitary microtumor, measuring 5.25&#x202f;&#xd7;&#x202f;3.88&#x202f;&#xd7;&#x202f",
-      "category": "neurosurgery",
       "summary_ko": ""
     }
   ]
