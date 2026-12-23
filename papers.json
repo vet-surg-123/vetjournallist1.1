@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 03:12 UTC",
+  "updated": "2026-12-23 02:03 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -275,39 +275,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43165587",
-      "title": "Severe pain associated with intracranial and spinal subarachnoid hemorrhage in a dog with acute leukemia.",
-      "authors": "Lee HS, Yun G, Hong HK, Kwon NH, Ko BG",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43165587/",
-      "abstract": "A 15-year-old neutered male Shih Tzu with previously diagnosed acute leukemia was presented with acute, severe cervical pain. Thrombocytopenia had progressively worsened during the 17&#xa0;days before presentation and was severe on admission (platelet count, 16&#xa0;K/&#x3bc;L). Neurological examination revealed marked cervical hyperesthesia, with no abnormalities in mentation, gait, postural reactions, spinal reflexes, or cranial nerve assessment. Paroxysmal pain episodes subsequently developed",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43165583",
-      "title": "Response to letter regarding simethicone in capsule endoscopy in dogs: clearer images are not a clinical outcome.",
-      "authors": "Jeong W, Kim G, Kim S, Ryu MO, Seo KW",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43165583/",
-      "abstract": "",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43165582",
-      "title": "Letter regarding simethicone in capsule endoscopy in dogs: clearer images are not a clinical outcome.",
-      "authors": "Koulaouzidis A",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43165582/",
-      "abstract": "",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
       "id": "43165968",
       "title": "Outpatient perineal urethrostomy surgeries performed in a nonspecialized setting have good clinical outcomes for cats suffering from urethral obstruction.",
       "authors": "Whitaker D, Smith A, Lesnikowski S, Gayle J, Slater M",
@@ -418,6 +385,50 @@
       "summary_ko": ""
     },
     {
+      "id": "43226194",
+      "title": "EXPRESS: Clinical outcomes of refractory feline chronic gingivostomatitis (caudal stomatitis) treated with oromucosal recombinant feline interferon omega: a retrospective study.",
+      "authors": "Catelain P, Labruère-Chazal C, Hennet P",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226194/",
+      "abstract": "This study aimed to evaluate clinical outcomes of oromucosal recombinant feline interferon-&#x3c9; (rFeIFN-&#x3c9;) in 41 cats with feline chronic gingivostomatitis (FCGS) refractory to dental extractions. Medical records from 41 cats diagnosed with FCGS refractory to dental extractions and treated with oromucosal rFeIFN-&#x3c9; between January 2010 and December 2025 at a single referral hospital were retrospectively reviewed. Patient characteristics (history, age, baseline viral status), baseli",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43225076",
+      "title": "EXPRESS: Multifocal millimetric ulcer-like gastric lesions in cats: a retrospective case series.",
+      "authors": "Pichard D, Liwszyc C, Le Dudal M, Freiche V",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225076/",
+      "abstract": "Although gastric ulcers have already been described in cats, multifocal millimetric ulcer-like gastric lesions (MUG), defined as more than five multifocally distributed, well-demarcated, ulcer-like gastric mucosal defects measuring 1-3 mm, is still an unknown condition. The objectives of this case series were to describe signalment, clinical, imaging, endoscopic and histological features of feline MUG. Medical records of 23 cats with an endoscopic diagnosis of MUG between 2016 and 2024 were retr",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43225075",
+      "title": "EXPRESS: Machine Learning Tools Can Accurately Predict Feline Infectious Peritonitis in Sick Cats.",
+      "authors": "Reagan KL, Eusebi SE, Koo C, Phyo B, Karthikeyan L",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225075/",
+      "abstract": "Antemortem diagnosis of feline infectious peritonitis (FIP) often requires diagnostics that may be costly, invasive, and delay treatment. Techniques enabling rapid and confident identification of affected cats are essential for the timely initiation of antiviral therapy. The objective of the study was to develop a machine learning tool trained on clinicopathologic data to predict a diagnosis of FIP. A multi-institutional, retrospective, case-control study was conducted using records from 2002-20",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43224910",
+      "title": "Retrospective study of dogs and cats with blue-green inclusions in peripheral leucocytes: 17 cats and 14 dogs (2021-2024).",
+      "authors": "Bertin A, Speziale G, Kurtz M, Gaillard E, Lavoué R",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224910/",
+      "abstract": "To describe feline and canine clinical cases with blue-green inclusions, similar to lipofuscin, in peripheral blood neutrophils and/or mononuclear phagocytes, estimate their detected frequency among complete blood counts and summarise concurrent clinicopathological findings, underlying diseases and outcomes. Cases identified on blood smears between January 2021 and October 2024 were retrospectively reviewed. Cases were included only if the blue-green inclusions exhibited autofluorescence, consis",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
       "id": "43218936",
       "title": "Mitral valve-associated mass-like lesion with leaflet restriction and presumed pulmonary oedema in a dog.",
       "authors": "Lee GH, Kim CU",
@@ -452,7 +463,7 @@
     },
     {
       "id": "43218040",
-      "title": "Perioperative analgesia for elective ovariectomy and ovariohysterectomy in dogs: a systematic review and network meta-analysis.",
+      "title": "Perioperative analgesia for elective ovariectomy and ovariohysterectomy in dogs: A systematic review and network meta-analysis.",
       "authors": "Polat B, Çiplak AY, Arı S, Eltaş Ö, Okur DT",
       "journal": "Vet J",
       "date": "2026 Dec 20",
@@ -891,28 +902,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43164235",
-      "title": "Effect of pretreatment with antiseizure medication on the incidence of postattenuation neurologic signs in cats undergoing surgical attenuation of single congenital portosystemic shunts: 121 cases (2007-2023).",
-      "authors": "Otero Balda I, Selmic LE, Stamenova P, Simpson M, Lipscomb VJ",
-      "journal": "Vet Surg",
-      "date": "2026 Dec 10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43164235/",
-      "abstract": "To report incidence of postattenuation neurologic signs (PANS) in cats undergoing surgical attenuation of congenital portosystemic shunts (CPSS) and compare incidence between cats with and without antiseizure pretreatment. Multi-institutional retrospective study. A total of 121 cats. Medical records from 10 institutions were searched for cats that underwent surgical attenuation of a single CPSS between January 1, 2007, and June 30, 2023. Exclusion criteria included arteriovenous malformation, de",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43162350",
-      "title": "Maxillary transfacial approach with an upper buccolabial flap for caudal maxillectomy and ventral orbitectomy in dogs: 51 cases.",
-      "authors": "Seki M, Asano K, Ishigaki K, Yoshida O, Hayakawa T",
-      "journal": "Vet Surg",
-      "date": "2026 Dec 10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43162350/",
-      "abstract": "To report the clinical application and perioperative complications of a maxillary transfacial approach with an upper buccolabial flap for caudal maxillectomy with ventral orbitectomy in dogs. Retrospective case series. A total of 51 client-owned dogs. Records from June 2013 to July 2025 were reviewed for signalment, lesion features, resection extent, operative time, packed cell volume (PCV), transfusion, complications, and margin status. The approach was completed in 51/51 dogs (100%). Median op",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
       "id": "43175869",
       "title": "Fatal Canine Leptospirosis in Korea: Partial hap1 and rpoB Sequences Match Strains of Serovars Hardjo and Lai.",
       "authors": "Choi WY, Choi CH, Park HA, Kim JO, Kang MK",
@@ -920,6 +909,50 @@
       "date": "2026 Dec 1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175869/",
       "abstract": "An 11-year-old male German Shorthaired Pointer in Korea presented with inappetence, lethargy, vomiting, diarrhea, and anuria. Laboratory abnormalities included severe azotemia, hyperbilirubinemia, leukocytosis, and thrombocytopenia. Despite antimicrobial treatment and one session of prolonged intermittent renal replacement therapy, the dog died three days after admission. Whole blood, serum, and catheterized urine were collected before antimicrobial administration. Urine real-time PCR was positi",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43225714",
+      "title": "Association between etiology and outcome: a retrospective study of hyperthermia in dogs.",
+      "authors": "Main M, Rogers J, Odunayo A, Hung WC, 't Hoen M",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225714/",
+      "abstract": "Heat-related illness is a life-threatening condition in dogs that may arise from environmental/exertional causes or underlying medical conditions such as seizures and upper airway disease, though prognostic differences between these etiologies are poorly defined. This retrospective study evaluated medical records of dogs presenting to a veterinary teaching hospital with a body temperature &#x2265;105&#xb0;F (40.6&#xb0;C) between 2013 and 2023. Data collected included signalment, clinical finding",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43225630",
+      "title": "Case Report: Juvenile-onset copper-associated chronic hepatitis in a Bichon Frise with marked hepatic copper accumulation and long-term follow-up.",
+      "authors": "Yoo SH, Park J, Hong YJ",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225630/",
+      "abstract": "An 8-month-old neutered male Bichon Frise was evaluated for persistent hyporexia, reported weight loss, and biochemical evidence of hepatobiliary disease. Multiphase computed tomography did not identify a macroscopic portosystemic shunt. A liver biopsy showed mild chronic mixed hepatitis, pigment granulomas, and marked hepatocellular copper accumulation. Copper accumulation was graded as 5 by rhodanine staining, with a reported predominantly centrilobular distribution. The hepatic copper concent",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43225164",
+      "title": "Editorial: Innovative sustainable proteins: transforming pet nutrition for better health and welfare.",
+      "authors": "Cabrita ARJ, Fonseca AJM, Oba PM, Rankovic A",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225164/",
+      "abstract": "",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43225153",
+      "title": "Diosgenin attenuates pancreatic β-cell injury in streptozotocin-induced diabetes: involvement of Nrf2/Keap1/HO-1 signaling.",
+      "authors": "Albrakati A",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225153/",
+      "abstract": "Persistent oxidative stress contributes to pancreatic &#x3b2;-cell dysfunction in diabetes, and the involvement of Nrf2/Keap1/HO-1 signaling in diosgenin-mediated pancreatic protection remains incompletely defined. This study evaluated whether diosgenin attenuates streptozotocin-induced pancreatic injury in association with modulation of this pathway. Forty male Sprague-Dawley rats (Rattus norvegicus) were assigned to five groups (n&#x202f;=&#x202f;8): control, diosgenin alone (80&#x202f;mg/kg),",
       "category": "internal",
       "summary_ko": ""
     },
@@ -1075,39 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43169894/",
       "abstract": "Cat behavioural issues can place considerable strain on human-cat relationships, with potential consequences for owner wellbeing, household safety, cat welfare, and retention. Although previous research has identified behavioural problems, owner circumstances, housing, finances, and household composition as factors associated with companion animal relinquishment, little is known about cat owners' perceptions of the relationship between behavioural strain, relinquishment risk, and the forms of su",
       "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43162711",
-      "title": "From One Health policy to operational action: strengthening rabies elimination governance in Ghana.",
-      "authors": "Danquah JB, Yamoah JAA, Ohene-Asa H, Kwara LK, Ababio PT",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43162711/",
-      "abstract": "Dog-mediated human rabies deaths are preventable, but achieving the global target of zero deaths by 2030 depends on translating One Health commitments into sustained operational action. This Perspective examines the gap between Ghana's One Health policy architecture and the delivery of routine rabies prevention. It draws on an online recorded World Rabies Day meeting convened by the Council for Scientific and Industrial Research - Animal Research Institute (CSIR - ARI) on 23rd October 2023 and p",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43162709",
-      "title": "Spontaneous resolution of traumatic chylothorax managed conservatively in a dog: a case report.",
-      "authors": "Saengsawang P, Bordelon JT, Smith MR, Lee JA",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43162709/",
-      "abstract": "A 7-year-old intact male German Shepherd mix was presented for treatment of injuries suspected to be caused by vehicular trauma. The identified injuries included non-ambulatory paraparesis, hypovolemic shock, urethral rupture, and pelvic fractures. Four days after the trauma and the day following exploratory laparotomy and cystostomy tube placement, pleural effusion was noted. Diagnostic imaging confirmed pleural effusion, and fluid analysis was consistent with chylous effusion. The suspected tr",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43156574",
-      "title": "Evaluation of urine glutathione peroxidase 4 in dogs with chronic kidney disease.",
-      "authors": "Hsu WL, Huang SH, Chang WH, Wu VC, Chen YH",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43156574/",
-      "abstract": "Ferroptosis is a regulated cell death pathway triggered by iron-dependent lipid peroxidation and this causes subsequent membrane damage. By reducing lipid peroxides, GPX4 functions as a critical antioxidant enzyme and a key regulator of ferroptosis. The role of GPX4 in dogs with chronic kidney disease (CKD) remains unknown. This study investigated the association between urine GPX4 concentration and CKD severity. Urine GPX4 concentrations were measured using a commercial canine ELISA kit, and th",
-      "category": "internal",
       "summary_ko": ""
     }
   ]
