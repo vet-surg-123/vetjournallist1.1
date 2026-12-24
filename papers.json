@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 02:03 UTC",
+  "updated": "2026-12-24 02:21 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -385,6 +385,17 @@
       "summary_ko": ""
     },
     {
+      "id": "43227986",
+      "title": "Comparison of Double-Loop Cerclage Wire Application Using a Double-Crank Wire Tightener versus a Single-Crank Wire Tightener.",
+      "authors": "Sliman MP, Rochat MC, Lescun TB, Moore GE",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227986/",
+      "abstract": "To compare the tension generated (N), peak load resisted (N), and number of cycles to failure of double-loop (DL) cerclage wire applied with a double-crank wire tightener (DCWT) to a single-crank wire tightener (SCWT). In vitro biomechanical study. Cerclage wire (1.0&#x2009;mm) applied by a small animal surgery resident or board-certified surgeon with a DCWT and a SCWT. Tension generated (N) and peak load resisted (N) were determined for each wire. Samples were loaded cyclically to 80% of peak l",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
       "id": "43226194",
       "title": "EXPRESS: Clinical outcomes of refractory feline chronic gingivostomatitis (caudal stomatitis) treated with oromucosal recombinant feline interferon omega: a retrospective study.",
       "authors": "Catelain P, Labruère-Chazal C, Hennet P",
@@ -452,8 +463,8 @@
     },
     {
       "id": "43218041",
-      "title": "Bedinvetmab, an Anti-Nerve Growth Factor Monoclonal Antibody, Improves Pain Management and Urinary Parameters in Small-Breed Dogs with Concurrent Osteoarthritis and Urolithiasis: A Randomized Controlled Trial.",
-      "authors": "Kamil FI, Rujiranon P, Linh HD, Soontornvipart K",
+      "title": "Bedinvetmab, an anti-nerve growth factor monoclonal antibody, improves pain management and urinary parameters in small-breed dogs with concurrent osteoarthritis and urolithiasis: A randomized controlled trial.",
+      "authors": "Kamil FI, Rujiranon P, Hoang DL, Soontornvipart K",
       "journal": "Vet J",
       "date": "2026 Dec 20",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43218041/",
@@ -888,17 +899,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166664/",
       "abstract": "This study describes the perioperative outcomes associated with the use of interlocking nails (ILN) as a revision strategy for failed diaphyseal fracture repairs in dogs. This is a retrospective case series. Fourteen diaphyseal fracture repair failures in 13 dogs were identified. The failed implants included bone plates and screws (n&#x2009;=&#x2009;13) and an intramedullary pin with cerclage wires (n&#x2009;=&#x2009;1). Recovery was uneventful in 8 fractures revised with ILN. Major complication",
       "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43165964",
-      "title": "Single-dose oral tadalafil exhibits a short elimination half-life in healthy dogs.",
-      "authors": "Torrealba H, Jaffey JA, Butler AF, Montalvo N, Davis A",
-      "journal": "Am J Vet Res",
-      "date": "2026 Dec 10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43165964/",
-      "abstract": "To characterize the pharmacokinetic profile of tadalafil in healthy dogs following a single oral dose of an FDA-approved generic formulation administered at a clinically relevant dose. Each dog received a single 30-mg oral dose of tadalafil. Blood samples were collected over 48 hours. Plasma tadalafil concentrations were measured using LC-MS. Pharmacokinetic parameters were determined by noncompartmental analysis, and 1- and 2-compartment models were compared. 6 healthy, client-owned dogs were p",
-      "category": "other",
       "summary_ko": ""
     },
     {
