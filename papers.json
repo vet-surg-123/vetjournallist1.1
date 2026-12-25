@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 02:21 UTC",
+  "updated": "2026-12-25 02:20 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -231,6 +231,28 @@
       "summary_ko": ""
     },
     {
+      "id": "43237433",
+      "title": "Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype.",
+      "authors": "Goodrich S, Sarcinella F, Dean J, Tursi M",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237433/",
+      "abstract": "Distinguishing between a left atrial aneurysm and a left atrial appendage aneurysm might be challenging when both structures are extensively dilated. This condition has not been described in cats. This case report describes the clinical, echocardiographic, and necropsy findings in a young cat presenting with pleural effusion and subsequent sudden death, diagnosed with hypertrophic cardiomyopathy, mitral valve apparatus abnormalities, and a giant aneurysm of the left atrium and appendage.",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43237432",
+      "title": "Expanding the genetic and clinical spectrum of mucopolysaccharidosis type I in dogs by identification of three novel pathogenic IDUA variants.",
+      "authors": "Yu Y, Werner P, Berger-Robinson K, Bogle RG, Benetato M",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237432/",
+      "abstract": "Mucopolysaccharidoses are a group of inherited lysosomal storage diseases. Mucopolysaccharidosis type I (MPS I) has been reported in dogs, but the clinical and genetic spectrum of MPS I in dogs remains unclear, with only a few pathogenic variants reported. Identify disease-associated variants in dogs with MPS I and characterize the associated clinical, biochemical, and genetic findings to expand current understanding of the genetic and phenotypic variability in dogs with MPS I. Five client-owned",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
       "id": "43210927",
       "title": "Frequency of the STAT5BN642H mutation in feline indolent T cell neoplasms.",
       "authors": "Burnett R, Rout E, Contreras C, Bork SB, Schaffer P",
@@ -272,17 +294,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43177749/",
       "abstract": "Serum (1&#x2794;3) &#x3b2;-D-Glucan (BDG) is an established biomarker for invasive fungal infections in people, but its diagnostic utility in dogs with coccidioidomycosis remains unclear. To characterize serum BDG concentrations in dogs with newly diagnosed coccidioidomycosis compared with healthy controls and evaluate its ability to identify dissemination. One hundred fifty client-owned dogs with newly diagnosed coccidioidomycosis (pulmonary, n&#xa0;=&#xa0;100; disseminated, n&#xa0;=&#xa0;50) a",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43165968",
-      "title": "Outpatient perineal urethrostomy surgeries performed in a nonspecialized setting have good clinical outcomes for cats suffering from urethral obstruction.",
-      "authors": "Whitaker D, Smith A, Lesnikowski S, Gayle J, Slater M",
-      "journal": "J Am Vet Med Assoc",
-      "date": "2026 Dec 9",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43165968/",
-      "abstract": "To determine the survival rate and identify any prognostic indicators for feline perineal urethrostomy (PU) surgeries performed on an outpatient basis in a nonspecialized setting focused on spectrum of care. In this retrospective observational cohort study, electronic medical records were searched for cats undergoing PU surgery from January 1, 2022, to December 31, 2023, at the Humane Colorado Veterinary Hospital. Variables of interest were compared between cats that survived to 14 days postoper",
-      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -385,6 +396,28 @@
       "summary_ko": ""
     },
     {
+      "id": "43235855",
+      "title": "Feline scapular fractures: classification, management and long-term outcomes in 23 cats (2010-2024).",
+      "authors": "Anderson O, Frykfors von Hekkel A, Meeson R",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235855/",
+      "abstract": "Report the classification, concurrent injuries, treatment and outcome of feline scapular fractures. Retrospective descriptive study of feline scapular fractures presented to a single referral hospital. Data obtained included clinical examination, imaging findings, concurrent injuries, scapular fracture classification and treatment. Fractures were classified using a previously established system: stable extra-articular, unstable extra-articular and intra-articular (IA). Long-term owner follow-up ",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43234083",
+      "title": "Optimal timing of contrast-enhanced image acquisition for lung subtraction CT in dogs: Evaluation with a fixed contrast injection duration.",
+      "authors": "Yamazaki K, Taniguchi A, Nagakawa M, Teraoka K, Ito C",
+      "journal": "Vet J",
+      "date": "2026 Dec 23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234083/",
+      "abstract": "Lung subtraction computed tomography (LSCT) assesses pulmonary perfusion by quantifying iodine distribution in the lung parenchyma based on differences in CT values between contrast-enhanced and non-contrast-enhanced images. This study aimed to determine the optimal contrast-enhanced image acquisition window for LSCT in dogs receiving contrast medium over 30s and to identify an indicator of acquisition within this window. Cine CT was performed in five Beagles during a 30-s intravenous injection ",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
       "id": "43227986",
       "title": "Comparison of Double-Loop Cerclage Wire Application Using a Double-Crank Wire Tightener versus a Single-Crank Wire Tightener.",
       "authors": "Sliman MP, Rochat MC, Lescun TB, Moore GE",
@@ -425,6 +458,17 @@
       "date": "2026 Dec 22",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43225075/",
       "abstract": "Antemortem diagnosis of feline infectious peritonitis (FIP) often requires diagnostics that may be costly, invasive, and delay treatment. Techniques enabling rapid and confident identification of affected cats are essential for the timely initiation of antiviral therapy. The objective of the study was to develop a machine learning tool trained on clinicopathologic data to predict a diagnosis of FIP. A multi-institutional, retrospective, case-control study was conducted using records from 2002-20",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43237242",
+      "title": "Correction: Gunter et al. The Influence of Brief Outing and Temporary Fostering Programs on Shelter Dog Welfare. Animals 2023, 13, 3528.",
+      "authors": "Gunter LM, Blade EM, Gilchrist RJ, Nixon BJ, Reed JL",
+      "journal": "Animals (Basel)",
+      "date": "2026 Dec 21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237242/",
+      "abstract": "There was an error in the original publication [...].",
       "category": "other",
       "summary_ko": ""
     },
@@ -858,50 +902,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43171724",
-      "title": "Congenital vertebral malformations in French Bulldogs without owner-recognized neurologic abnormalities are not associated with reduced paraspinal mechanical sensory thresholds.",
-      "authors": "Pinal K, Cameron S, Zhao Q, Guevar J, Zidan N",
-      "journal": "Am J Vet Res",
-      "date": "2026 Dec 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171724/",
-      "abstract": "To evaluate paraspinal mechanical sensory thresholds (MSTs) in French Bulldogs with radiographic congenital vertebral malformations (CVMs) and no owner-recognized neurologic abnormalities compared with controls without CVMs. We hypothesized that French Bulldogs would have lower MSTs than controls. This prospective observational study included French Bulldogs and controls enrolled at the University of Wisconsin Veterinary Care from June through November 2024. Dogs were 1 to 7 years old without ow",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43168493",
-      "title": "Outcomes for ventral atlantoaxial stabilization with self-drilling screws and PMMA managed postoperatively with cervical coaptation: A retrospective study in 30 dogs (2015-2024).",
-      "authors": "Becker KM, Taylor AR",
-      "journal": "Vet Surg",
-      "date": "2026 Dec 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43168493/",
-      "abstract": "To determine outcomes in dogs with atlantoaxial subluxation treated with ventral stabilization with self-drilling screws and polymethylmethacrylate (PMMA) between 2015 and 2024. Observational clinical retrospective study. A total of 30 client-owned dogs diagnosed with atlantoaxial subluxation. Medical records of dogs with atlantoaxial subluxation that underwent ventral stabilization with self-drilling screws and PMMA were reviewed. Data on signalment, pre- and postoperative neurologic status (mo",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43167265",
-      "title": "EXPRESS: Right ventricular longitudinal systolic function in cats with restrictive versus obstructive respiratory disease.",
-      "authors": "Shimizu K, Saito C, Fujita M",
-      "journal": "J Feline Med Surg",
-      "date": "2026 Dec 10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43167265/",
-      "abstract": "ObjectivesRespiratory diseases may increase pulmonary vascular resistance through hypoxic pulmonary vasoconstriction and affect right ventricular (RV) function. However, the association between respiratory disease subtype and RV systolic function in cats is unclear. This study evaluated echocardiographic findings suggestive of overt pulmonary hypertension (PH) and compared longitudinal RV systolic function between cats with restrictive lung disease (RLD) and obstructive airway/lung disease (OALD",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43166664",
-      "title": "The Use of Interlocking Nail for Revision of Failed Tibial and Femoral Diaphyseal Fracture Repair.",
-      "authors": "Ben-Amotz R, Yair N, Milgram J, von Pfeil DJF, Rochat M",
-      "journal": "Vet Comp Orthop Traumatol",
-      "date": "2026 Dec 10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43166664/",
-      "abstract": "This study describes the perioperative outcomes associated with the use of interlocking nails (ILN) as a revision strategy for failed diaphyseal fracture repairs in dogs. This is a retrospective case series. Fourteen diaphyseal fracture repair failures in 13 dogs were identified. The failed implants included bone plates and screws (n&#x2009;=&#x2009;13) and an intramedullary pin with cerclage wires (n&#x2009;=&#x2009;1). Recovery was uneventful in 8 fractures revised with ILN. Major complication",
-      "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
       "id": "43175869",
       "title": "Fatal Canine Leptospirosis in Korea: Partial hap1 and rpoB Sequences Match Strains of Serovars Hardjo and Lai.",
       "authors": "Choi WY, Choi CH, Park HA, Kim JO, Kang MK",
@@ -909,6 +909,17 @@
       "date": "2026 Dec 1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175869/",
       "abstract": "An 11-year-old male German Shorthaired Pointer in Korea presented with inappetence, lethargy, vomiting, diarrhea, and anuria. Laboratory abnormalities included severe azotemia, hyperbilirubinemia, leukocytosis, and thrombocytopenia. Despite antimicrobial treatment and one session of prolonged intermittent renal replacement therapy, the dog died three days after admission. Whole blood, serum, and catheterized urine were collected before antimicrobial administration. Urine real-time PCR was positi",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43236268",
+      "title": "From human reproductive liquid biopsy to veterinary precision diagnostics: emerging molecular biomarkers, translational barriers, and clinical opportunities in dogs and cats.",
+      "authors": "Roșca P, Hrițcu TD, Nechifor F, Burtan LC, Hrițcu LD",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236268/",
+      "abstract": "Reproductive liquid biopsy is an emerging approach for investigating molecular signals associated with fertility, gamete competence, and reproductive tissue communication. This narrative review examines human reproductive applications of cell-free DNA, cell-free RNA, microRNAs, extracellular vesicles, proteins, and integrated molecular profiling, and critically evaluates their potential translation to dogs and cats. The review distinguishes clinically established veterinary endocrine tests from ",
       "category": "internal",
       "summary_ko": ""
     },
@@ -1097,17 +1108,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43178504/",
       "abstract": "Hepatotoxicity remains one of the most frequent adverse findings in beagle dog repeat-dose toxicology studies and poses a major diagnostic challenge in companion-animal clinical practice. Conventional serum biochemistry and liver histopathology have notable limitations for early detection of liver damage: serum enzyme elevation typically occurs after substantial parenchymal injury, whereas liver biopsy is invasive and unsuitable for repeated longitudinal monitoring. Circulating microRNAs (miRNAs",
       "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43169894",
-      "title": "Protecting cat welfare and owner wellbeing: a qualitative study informing a neuroinclusive support framework for behaviour-related relinquishment risk.",
-      "authors": "Kargas N, Hatam EV, Mills DS, Barcelos AM",
-      "journal": "Front Vet Sci",
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43169894/",
-      "abstract": "Cat behavioural issues can place considerable strain on human-cat relationships, with potential consequences for owner wellbeing, household safety, cat welfare, and retention. Although previous research has identified behavioural problems, owner circumstances, housing, finances, and household composition as factors associated with companion animal relinquishment, little is known about cat owners' perceptions of the relationship between behavioural strain, relinquishment risk, and the forms of su",
-      "category": "neurosurgery",
       "summary_ko": ""
     }
   ]
