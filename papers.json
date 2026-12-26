@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 02:20 UTC",
+  "updated": "2026-12-26 02:09 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -413,7 +413,7 @@
       "journal": "Vet J",
       "date": "2026 Dec 23",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234083/",
-      "abstract": "Lung subtraction computed tomography (LSCT) assesses pulmonary perfusion by quantifying iodine distribution in the lung parenchyma based on differences in CT values between contrast-enhanced and non-contrast-enhanced images. This study aimed to determine the optimal contrast-enhanced image acquisition window for LSCT in dogs receiving contrast medium over 30s and to identify an indicator of acquisition within this window. Cine CT was performed in five Beagles during a 30-s intravenous injection ",
+      "abstract": "Lung subtraction computed tomography (LSCT) assesses pulmonary perfusion by quantifying iodine distribution in the lung parenchyma based on differences in CT values between contrast-enhanced and non-contrast-enhanced images. This study aimed to determine the optimal contrast-enhanced image acquisition window for LSCT in dogs receiving contrast medium over 30&#x202f;s and to identify an indicator of acquisition within this window. Cine CT was performed in five Beagles during a 30-s intravenous in",
       "category": "imaging",
       "summary_ko": ""
     },
