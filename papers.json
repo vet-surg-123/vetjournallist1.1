@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 02:09 UTC",
+  "updated": "2026-12-27 01:19 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -392,6 +392,39 @@
       "date": "2026 Dec 3",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175897/",
       "abstract": "Stress is a major public health concern, and animal-assisted services (AAS) are increasingly recognized as a strategy for stress reduction. Reported physiological responses vary across studies and may depend on the level and context of stress. This review synthesizes evidence on acute physiological responses to human-dog and human-horse interactions in nonclinical human populations across settings with no designated stressor, naturally occurring stress, or experimentally induced stress. We also ",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43242327",
+      "title": "Canine Immune Response Evaluation Criteria in Solid Tumours (ciRECIST): A Consensus Modification of the Veterinary Cooperative Oncology Group (cRECIST v1.0) for Use in Canine Trials Testing Immunotherapeutics.",
+      "authors": "Al-Nadaf S, Brady RV, Johnson EG, Thamm DH, Vail DM",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242327/",
+      "abstract": "Canine Response Evaluation Criteria in Solid Tumours (cRECIST v1.0) provides a standardized framework for assessing antitumor treatment response in dogs. Adapted from human RECIST v1.1, cRECIST v1.0 does not require confirmation of progressive disease (PD) when evaluating response to conventional antitumor therapies. Immune-based therapies, however, can produce atypical response patterns, including pseudoprogression, in which apparent progression is followed by delayed and sometimes durable regr",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43242213",
+      "title": "Hysteropexy during surgical correction of ureteral ectopia in 10 dogs.",
+      "authors": "Payne RS, Hosgood GL",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242213/",
+      "abstract": "To describe the application of hysteropexy in the surgical management of ureteral ectopia in female dogs, and to report on outcomes and complications. Retrospective case series. Ten female dogs. Electronic medical records between 2015 and 2025 were reviewed to identify intact female dogs undergoing surgery to correct ureteral ectopia with concurrent hysteropexy. Urinary continence was scored 1-3 (incontinent to fully continent) before surgery, and at short-term (3&#x2009;months) and long-term (&",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43241880",
+      "title": "In vitro assessment of the compatibility and function of SynthoPlate(TM) in canine blood.",
+      "authors": "Edwards T, Newton A, Peltier G, Shalloup K, Wheeler L",
+      "journal": "Vet J",
+      "date": "2026 Dec 25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241880/",
+      "abstract": "The aim of this study was to evaluate whether the synthetic platelet-mimetic particle SynthoPlate&#x2122; (SP) binds to canine platelets (experiment one) and to assess platelet hemostatic function with and without SP (experiment two). In experiment one, platelet-rich plasma (PRP) was harvested from the blood of five dogs. The PRP was combined with SP, and the area of platelet coverage on a collagen substrate was analyzed using BioFlux&#xae;. In experiment two, blood collected from 23 normal dogs",
       "category": "other",
       "summary_ko": ""
     },
@@ -866,39 +899,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172684/",
       "abstract": "To investigate whether French Bulldogs with medial patellar luxation (MPL) treated with femoral corrective osteotomy have significantly different femoral torsion values compared to other breeds with MPL. Retrospective review and analysis of dogs undergoing femoral corrective osteotomy for the treatment of MPL from a single institution. Femoral torsion (FT) and anatomical lateral distal femoral angle (aLDFA) were measured on computed tomography images of the femurs. A statistical comparison was m",
       "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43172320",
-      "title": "Feline renal fusion (horseshoe kidney) with ureteral obstruction: CT and intraoperative findings.",
-      "authors": "Myung H, Son S, Yun I, Lee J, Im D",
-      "journal": "J Small Anim Pract",
-      "date": "2026 Dec 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172320/",
-      "abstract": "",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43171743",
-      "title": "Carbapenem-resistant Enterobacterales infections in 6 dogs at a tertiary veterinary teaching hospital.",
-      "authors": "Brookshire WC, Hellmann KT, Robinson DA, Ferdous KA, Mackin A",
-      "journal": "Am J Vet Res",
-      "date": "2026 Dec 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171743/",
-      "abstract": "To describe the clinical, epidemiologic, antimicrobial susceptibility, and targeted molecular characteristics of carbapenem-resistant Enterobacterales (CRE) recovered from dogs at a tertiary veterinary teaching hospital. 6 client-owned dogs identified retrospectively from records from 2021 through 2023. Inclusion required clinically relevant Enterobacterales recovery and confirmatory meropenem MIC &#x2265; 4 &#x3bc;g/mL by gradient diffusion. Median age was 9.7 years (range, 0.6 to 14.2 years), ",
-      "category": "neurosurgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43171735",
-      "title": "Population pharmacokinetic modeling shows markedly reduced ampicillin clearance in dogs with oliguric acute kidney injury given ampicillin-sulbactam.",
-      "authors": "André A, Ferran A, Espana B, Nectoux A, Pouzot-Nevoret C",
-      "journal": "Am J Vet Res",
-      "date": "2026 Dec 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171735/",
-      "abstract": "To characterize the population pharmacokinetics (PK) of IV ampicillin, administered as ampicillin-sulbactam (Unacim; 2:1; 22 mg/kg of ampicillin, q 8 h), in dogs with oliguric acute kidney injury (OAKI) and to assess pharmacodynamic target attainment of a lower dosage with Monte Carlo simulations. In this prospective study, client-owned dogs with OAKI of suspected or confirmed infectious etiology (from February 2024 through December 2025) received ampicillin-sulbactam IV every 8 hours, and plasm",
-      "category": "internal",
       "summary_ko": ""
     },
     {
