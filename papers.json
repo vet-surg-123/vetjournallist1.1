@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 04:10 UTC",
+  "updated": "2026-12-30 02:34 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -18,6 +18,17 @@
       "date": "2026 Nov 24",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43186352/",
       "abstract": "Conventional heart rate variability (HRV) indices summarize variation in intervals between consecutive R waves (RR intervals) but not temporal order. This study used a symbolic Poincar&#xe9; framework to quantify the geometric and sequential organization of canine sinus rhythm and examine associations with HRV. Sixty-eight retrospectively selected clinical referral 24-h Holter recordings compatible with preserved sinus node function were analysed. Geometric rules assigned seven symbols to consec",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43252996",
+      "title": "Clinical validation of a wireless wearable physiologic monitoring system in hospitalized dogs.",
+      "authors": "Yoon S, Kim M, Chang M, Kim S, Kim BY",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252996/",
+      "abstract": "Continuous physiologic monitoring is essential in intensive care, but evidence supporting the performance of wireless wearable devices in dogs with naturally occurring cardiac disease remains limited. To validate the accuracy and agreement of a wireless wearable device for continuous monitoring of heart rate (HR), respiratory rate (RR), body temperature, and electrocardiographic (ECG) parameters in dogs admitted to the intensive care unit (ICU). Twenty client-owned dogs admitted to a veterinary ",
       "category": "other",
       "summary_ko": ""
     },
@@ -187,50 +198,6 @@
       "summary_ko": ""
     },
     {
-      "id": "43175914",
-      "title": "Dietary Curcumin Alters Muscle Nutritional Composition and Improves Hepatopancreatic Homeostasis in the Green-Pacific Abalone Hybrid (Haliotis discus hannai ♀ × H. fulgens ♂): Physiological and Transcriptomic Evidence.",
-      "authors": "Luo L, Zhou X, An Z, Feng K, Zheng B",
-      "journal": "Animals (Basel)",
-      "date": "2026 Dec 4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175914/",
-      "abstract": "Curcumin is a plant-derived polyphenol with antioxidant, immunomodulatory, and metabolic regulatory activities, but its integrated effects on muscle nutritional composition and hepatopancreatic homeostasis in abalone remain unclear. We evaluated five dietary curcumin levels (0%, 0.02%, 0.04%, 0.06%, and 0.08% of the diet) in 240 green-Pacific abalone hybrids (Haliotis discus hannai &#x2640; &#xd7; H. fulgens &#x2642;) for 8 weeks. The Cur 0.04 and Cur 0.06 groups showed higher weight gain rate (",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43175910",
-      "title": "Canine American Trypanosomiasis in Mexico: A Scoping Review of Epidemiological Distribution and Clinical Evidence.",
-      "authors": "Ortega-Pacheco A, Garg NJ, Hernández-Chan GS, Gutiérrez-Blanco E, Jiménez-Coello M",
-      "journal": "Animals (Basel)",
-      "date": "2026 Dec 4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175910/",
-      "abstract": "Canine infection with Trypanosoma cruzi, the causative agent of American trypanosomiasis (AT), has been documented in multiple regions of Mexico. Dogs may contribute to domestic and peridomestic transmission and may serve as indicators of T. cruzi exposure in human communities. The objective of this review was to summarize the published evidence on the epidemiological distribution, diagnostic approaches, and clinical manifestations of canine T. cruzi infection in Mexico, and to identify importan",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43175904",
-      "title": "Ophthalmology Research on Dogs, Cats and Horses, 1996-2025: A Bibliometric Analysis of 6128 Articles.",
-      "authors": "Shim J",
-      "journal": "Animals (Basel)",
-      "date": "2026 Dec 3",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175904/",
-      "abstract": "The specialty of veterinary ophthalmology has one dedicated journal, Veterinary Ophthalmology, and what is known about the field has largely been described from that journal. We mapped where ophthalmic research on dogs, cats and horses was published between 1996 and 2025. PubMed and Scopus were searched, and 54,794 records were screened on title and abstract by large language models applying written criteria, with accuracy checked against an independent author-classified sample. Of 6183 eligible",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43175897",
-      "title": "Acute Physiological Responses to Human-Dog and Human-Horse Interactions: A Narrative Review.",
-      "authors": "Jung Y, Yoon M",
-      "journal": "Animals (Basel)",
-      "date": "2026 Dec 3",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175897/",
-      "abstract": "Stress is a major public health concern, and animal-assisted services (AAS) are increasingly recognized as a strategy for stress reduction. Reported physiological responses vary across studies and may depend on the level and context of stress. This review synthesizes evidence on acute physiological responses to human-dog and human-horse interactions in nonclinical human populations across settings with no designated stressor, naturally occurring stress, or experimentally induced stress. We also ",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
       "id": "43242327",
       "title": "Canine Immune Response Evaluation Criteria in Solid Tumours (ciRECIST): A Consensus Modification of the Veterinary Cooperative Oncology Group (cRECIST v1.0) for Use in Canine Trials Testing Immunotherapeutics.",
       "authors": "Al-Nadaf S, Brady RV, Johnson EG, Thamm DH, Vail DM",
@@ -261,6 +228,50 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43241880/",
       "abstract": "The aim of this study was to evaluate whether the synthetic platelet-mimetic particle SynthoPlate&#x2122; (SP) binds to canine platelets (experiment one) and to assess platelet hemostatic function with and without SP (experiment two). In experiment one, platelet-rich plasma (PRP) was harvested from the blood of five dogs. The PRP was combined with SP, and the area of platelet coverage on a collagen substrate was analyzed using BioFlux&#xae;. In experiment two, blood collected from 23 normal dogs",
       "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43250449",
+      "title": "Parenteral supplementation of potassium chloride in subcutaneous fluids increases serum potassium concentration in cats.",
+      "authors": "Burdsal H, Villarreal E, Ford S, Lynch H",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250449/",
+      "abstract": "To evaluate the changes in serum potassium concentration over time and incidence of adverse effects in hypokalemic cats receiving potassium chloride (KCl) supplementation in SC fluids (SCF). A retrospective records review was conducted evaluating client-owned cats receiving supplementation of KCl in SCF between July 2021 and February 2023. Potassium concentrations before and after supplementation were compared, and records were evaluated for reported adverse effects. Cats were uniformly initiall",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43250440",
+      "title": "Canine cisternal cerebrospinal fluid collection with ultrasound guidance yielded greater sample adequacy and quality than with palpation guidance.",
+      "authors": "Kim H, Kim J, Lee J, Lee I, Lee I",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250440/",
+      "abstract": "To compare real-time ultrasound (US)-guided and palpation-based cisternal CSF collection in dogs for procedural success, sample adequacy, adverse events, and blood contamination. Records of dogs that underwent cisternal CSF collection between April 2025 and March 2026 were retrospectively reviewed. Cerebrospinal fluid collection was US guided or palpation based. Procedural success, sample volume, and recorded adverse events were compared; RBC count and blood contamination (RBC count &gt; 500 cel",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43250438",
+      "title": "Commercial artificial intelligence systems show variable repeatability following minor rotation of canine abdominal radiographs.",
+      "authors": "Urlings P, Faulkner JE, Stander N, McConnell EJ, Joslyn S",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250438/",
+      "abstract": "To evaluate the repeatability of outputs generated by commercially available veterinary AI systems following minor digital rotation of canine abdominal radiographs. 53 canine abdominal radiographic studies were duplicated to create paired image sets, comprising the original images and subtly rotated versions of the same studies. Between September and December 2024, paired image sets were submitted to 6 commercially available veterinary radiology AI systems. Repeatability between original and rot",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43250436",
+      "title": "Hemoperitoneum linked to shorter survival and less tumor histologic diversity in dogs with ruptured versus nonruptured splenic malignancies at a single center.",
+      "authors": "Naghi R, Eppler E, Diaz A, Padgett S",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250436/",
+      "abstract": "To evaluate associations between hemoperitoneum, oncologic stage, and chemotherapy with complications and outcomes in dogs with malignant splenic neoplasia treated by splenectomy. In this retrospective cohort, medical records were reviewed of dogs undergoing splenectomy for histologically confirmed primary malignant splenic neoplasia at a single private referral hospital from January 2018 to January 2024. Dogs were grouped by rupture status, clinical stage (I to III), and chemotherapy status. Co",
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -404,28 +415,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43218039/",
       "abstract": "Although indices of left ventricular function have been reported to vary with body size in dogs, whether body size is also associated with intraventricular flow dynamics remains poorly understood. Vector flow mapping (VFM) enables noninvasive visualization and quantification of intraventricular blood flow dynamics, including energy loss (EL), vorticity, kinetic energy (KE), energetic performance index (EPI), and vortex area-to-left ventricular area ratio (VAR). This study investigated the relati",
       "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43175888",
-      "title": "Owned Dogs and Cats in Ecuador: National Census Enumeration, Spatial Structure, and a Test of the One-Dog-per-Seven-Inhabitants Rule.",
-      "authors": "Rodríguez-Pazmiño ÁS, Salazar-Vaca OF",
-      "journal": "Animals (Basel)",
-      "date": "2026 Dec 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175888/",
-      "abstract": "Reliable figures on companion-animal populations are a prerequisite for humane and effective management, yet in Ecuador, they have been largely unknown. The 2022 Population and Housing Census was the first in the country to ask households whether they keep dogs and cats, and how many, providing complete national coverage. Using the census tabulations, we reconstructed owned dog and cat numbers at the national, provincial, cantonal, and parish levels, computed normalized ownership indicators, rec",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43175878",
-      "title": "Dietary Anemoside B4 Improves Growth and Hepatic-Intestinal Health in Mastacembelus armatus by Modulating Physiological Responses and Intestinal Metabolism.",
-      "authors": "Chen J, Chen Q, Zhang T, Huang Z, Lin L",
-      "journal": "Animals (Basel)",
-      "date": "2026 Dec 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175878/",
-      "abstract": "A total of 360 Mastacembelus armatus (3.5 &#xb1; 0.5 g, 8.0 &#xb1; 2.0 cm) were used in an 8-week feeding trial to evaluate the effects of dietary Anemoside B4 (AB4) at 0, 1, 2, 4, 8, and 16 mg/kg on growth performance, as well as liver and intestinal health. In this study, dietary 4 mg/kg AB4 significantly increased the WGR, SGR, and reduced the FCR of M. armatus (p &lt; 0.05). In addition, dietary AB4 supplementation (4 and 8 mg/kg) significantly alleviated hepatocellular vacuolation, improved",
-      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -723,6 +712,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180010/",
       "abstract": "Feline ureteral obstruction is a prevalent cause of acute and chronic kidney injury. Medical management using &#x3b1;1-adrenergic receptor (ADRA1) antagonists has been proposed for calculus expulsion; however, their localization and sympathetic innervation mechanisms in feline ureters remain poorly understood. Here, we characterized the histopathological changes and the sympathetic nervous system profiles, specifically ADRA1 expression and localization, in obstructed feline ureters. Obstructed f",
       "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43252129",
+      "title": "Correction: Primary hyperparathyroidism in a cat with synchronous bilateral parathyroid carcinomas: a case report.",
+      "authors": "Ock S, Kwon G, Oh SI, Lim JH, Choi U",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252129/",
+      "abstract": "[This corrects the article DOI: 10.3389/fvets.2026.1930590.].",
+      "category": "oncology",
       "summary_ko": ""
     },
     {
