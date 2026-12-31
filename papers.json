@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 02:34 UTC",
+  "updated": "2026-12-31 02:23 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -19,6 +19,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43186352/",
       "abstract": "Conventional heart rate variability (HRV) indices summarize variation in intervals between consecutive R waves (RR intervals) but not temporal order. This study used a symbolic Poincar&#xe9; framework to quantify the geometric and sequential organization of canine sinus rhythm and examine associations with HRV. Sixty-eight retrospectively selected clinical referral 24-h Holter recordings compatible with preserved sinus node function were analysed. Geometric rules assigned seven symbols to consec",
       "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43257719",
+      "title": "Clinical outcomes of holmium laser ablation for diagnostic biopsy and therapeutic management of lower urinary tract tumors in 31 dogs.",
+      "authors": "Go H, Kim J, Ahn S, Jang J, Kim J",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257719/",
+      "abstract": "Holmium laser ablation is widely used in humans for the treatment of bladder tumors, but its application in veterinary medicine, particularly for lower urinary tract tumors in dogs, remains limited. Retrospectively evaluate clinical outcomes in dogs with lower urinary tract masses treated using holmium laser ablation. Thirty-one dogs with lower urinary tract masses treated between July 2020 and March 2025. Medical records were reviewed for signalment, histopathologic diagnosis, clinical response",
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -162,39 +173,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175934/",
       "abstract": "Accurate assessment of lymphatic drainage is important in canine oncology, as drainage may differ from anatomical predictions. This prospective study evaluated the clinical feasibility of low-volume indirect iohexol lymphography (IIL) for preoperative lymphatic mapping in dogs with suspected mast cell tumours (MCTs). Iohexol was administered peritumorally using four-quadrant injection in 42 dogs (including injection around a postoperative scar in one case) and intratumorally in two dogs, followe",
       "category": "orthopedics",
-      "summary_ko": ""
-    },
-    {
-      "id": "43175931",
-      "title": "Dietary Supplementation of Essential Oils, Saccharomyces cerevisiae, and Isomaltooligosaccharides Optimizes Growth and Antioxidant Defense in Weaned Piglets.",
-      "authors": "Guo P, Qiu J, Lv C, Liu K, Zhang C",
-      "journal": "Animals (Basel)",
-      "date": "2026 Dec 6",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175931/",
-      "abstract": "This study aimed to evaluate whether essential oils (EOs), Saccharomyces cerevisiae (SC), and isomaltooligosaccharides (IMOs) improve growth and antioxidant status in weaned piglets. A total of 432 weaned piglets (Duroc &#xd7; (Landrace &#xd7; Yorkshire), 24 d of age) were used in a factorial trial with six dietary treatments at two commercial farms. Piglets within each farm were randomly assigned to one of six groups: CON, basal diet; ANTI, basal diet supplemented with antibiotics; SI, basal di",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43175928",
-      "title": "Nasal Carriage and Antimicrobial Resistance of Methicillin-Resistant Staphylococcus pseudintermedius and Staphylococcus aureus in Healthy Shelter Dogs in Serbia.",
-      "authors": "Todorović D, Đilas M, Andrić L, Pajić K, Marjanović Đ",
-      "journal": "Animals (Basel)",
-      "date": "2026 Dec 5",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175928/",
-      "abstract": "Methicillin-resistant Staphylococcus pseudintermedius (MRSP) and Staphylococcus aureus (MRSA) are important antimicrobial-resistant bacteria in companion animals, with potential public health implications. Data on their carriage in clinically healthy dogs remain limited, particularly in Southeastern Europe. This study investigated nasal carriage and antimicrobial resistance in clinically healthy shelter dogs in Serbia. From November 2020 to November 2022, 312 nasal swabs from 156 dogs were exami",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43175919",
-      "title": "Effects of Fermented Mixture from Three Chinese Herbal Stems and Leaves on Growth Performance, Gastrointestinal Microbiota and Serum Metabolites in Tibetan Lambs.",
-      "authors": "Ren J, Luo Z, Tao S, Jiang J, Wang Y",
-      "journal": "Animals (Basel)",
-      "date": "2026 Dec 4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175919/",
-      "abstract": "To investigate the effects of differently processed stems and leaves of Angelica sinensis, Astragalus membranaceus and Codonopsis pilosula on growth performance, antioxidant capacity, gastrointestinal microbiota and serum metabolites of weaned Tibetan lambs, forty eight weaned Tibetan lambs (half male and half female) with an initial body weight of (16.25 &#xb1; 0.22) kg were randomly assigned to four groups with 12 lambs per group. The control group (CON) was fed a basal diet; the unfermented g",
-      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -711,6 +689,28 @@
       "date": "2026 Dec 12",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180010/",
       "abstract": "Feline ureteral obstruction is a prevalent cause of acute and chronic kidney injury. Medical management using &#x3b1;1-adrenergic receptor (ADRA1) antagonists has been proposed for calculus expulsion; however, their localization and sympathetic innervation mechanisms in feline ureters remain poorly understood. Here, we characterized the histopathological changes and the sympathetic nervous system profiles, specifically ADRA1 expression and localization, in obstructed feline ureters. Obstructed f",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43256221",
+      "title": "Short-term clinical and biochemical response to twice-daily premixed insulin (30% regular and 70% NPH) in newly diagnosed diabetic dogs monitored using flash glucose monitoring: a pilot study.",
+      "authors": "Galdhar CN, Dadheech M, Kawade J, Gaikwad R, Dadke AR",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256221/",
+      "abstract": "Canine diabetes mellitus is a common endocrine disorder requiring lifelong insulin therapy and regular glycemic monitoring. This pilot study evaluated the short-term clinical response to twice-daily premixed insulin (30% regular insulin and 70% NPH) in newly diagnosed diabetic dogs using flash glucose monitoring (FGM). Eight newly diagnosed diabetic dogs received premixed insulin subcutaneously at an initial dose of 0.5 IU/kg twice daily. Flash glucose monitoring was performed over 14 days to as",
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43255674",
+      "title": "KINE-101, a synthetic 9-amino-acid peptide, ameliorates DSS-induced experimental colitis in dogs.",
+      "authors": "Park SB, Rho SS, Kim MS, Gu C, Cho D",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255674/",
+      "abstract": "Canine chronic inflammatory enteropathy (CIE) is characterized by persistent or recurrent gastrointestinal signs and chronic intestinal inflammation. The role of dysregulated immune responses in its pathogenesis is increasingly recognized, yet therapeutic options remain limited, highlighting the need for novel immunomodulatory strategies. In this study, we evaluated the therapeutic potential of KINE-101, a synthetic immunomodulatory peptide consisting of 9 amino acids, in a canine dextran sulfat",
       "category": "internal",
       "summary_ko": ""
     },
