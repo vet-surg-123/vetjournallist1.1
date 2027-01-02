@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 02:35 UTC",
+  "updated": "2027-01-02 02:33 UTC",
   "total": 100,
   "categories": {
     "neurosurgery": "신경외과",
@@ -77,124 +77,14 @@
       "summary_ko": ""
     },
     {
-      "id": "43257719",
-      "title": "Clinical outcomes of holmium laser ablation for diagnostic biopsy and therapeutic management of lower urinary tract tumors in 31 dogs.",
-      "authors": "Go H, Kim J, Ahn S, Jang J, Kim J",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43257719/",
-      "abstract": "Holmium laser ablation is widely used in humans for the treatment of bladder tumors, but its application in veterinary medicine, particularly for lower urinary tract tumors in dogs, remains limited. Retrospectively evaluate clinical outcomes in dogs with lower urinary tract masses treated using holmium laser ablation. Thirty-one dogs with lower urinary tract masses treated between July 2020 and March 2025. Medical records were reviewed for signalment, histopathologic diagnosis, clinical response",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43252996",
-      "title": "Clinical validation of a wireless wearable physiologic monitoring system in hospitalized dogs.",
-      "authors": "Yoon S, Kim M, Chang M, Kim S, Kim BY",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43252996/",
-      "abstract": "Continuous physiologic monitoring is essential in intensive care, but evidence supporting the performance of wireless wearable devices in dogs with naturally occurring cardiac disease remains limited. To validate the accuracy and agreement of a wireless wearable device for continuous monitoring of heart rate (HR), respiratory rate (RR), body temperature, and electrocardiographic (ECG) parameters in dogs admitted to the intensive care unit (ICU). Twenty client-owned dogs admitted to a veterinary ",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43245396",
-      "title": "Independent predictors of short-term mortality in cats with hepatic lipidosis: a multicenter retrospective study of 162 cats.",
-      "authors": "Petibon M, Brignon T, Maurey C, Canonne AM, Giampaolo T",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43245396/",
-      "abstract": "Data to accurately predict short-term risk of death in cats with hepatic lipidosis (HL) are currently limited. Identify, at the time of diagnosis, independent predictors of death within 1&#xa0;month in cats diagnosed with HL. One hundred sixty-two cats diagnosed with HL. Retrospective multicenter observational cohort study from 3 teaching hospitals conducted between 2010 and 2023. Thirty-five potential predictors were selected based on the literature and known complications of HL. Univariable an",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43245393",
-      "title": "Extracellular vesicle-associated tissue factor activity and clinical relevance of coagulation biomarkers in dogs with acute pancreatitis.",
-      "authors": "Noda M, Takabayashi Y, Kawasaki R, Sakata A, Kawahara H",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43245393/",
-      "abstract": "Acute pancreatitis (AP) in dogs can lead to systemic complications including coagulopathy, but the mechanisms linking inflammation and coagulation abnormalities remain incompletely elucidated. Adapt and analytically validate an assay for extracellular vesicle-associated tissue factor (EV-TF) activity in canine plasma and explore its clinical relevance in AP. Thirty dogs with AP and 22 healthy control dogs. Activity of EV-TF was measured using an endpoint factor Xa generation assay adapted from a",
-      "category": "internal",
-      "summary_ko": ""
-    },
-    {
-      "id": "43245392",
-      "title": "Efficacy and tolerability of gelatin tannate (Tasectan) in dogs naturally infected with canine parvovirus.",
-      "authors": "Kuzi S, Adlersberg D, Steiner J, Peer S, Guadiano I I P",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43245392/",
-      "abstract": "Canine parvovirus (CPV) infection causes severe enteritis, mucosal barrier breach, and sepsis. Gelatin tannate (GT), an intestinal mucoprotectant, might restore barrier function in CPV-infected dogs. To assess GT's effects on gut permeability to endotoxin, serum inflammatory markers, and outcome in CPV-infected dogs. Forty-nine dogs with naturally occurring CPV infection. Prospective, randomized, placebo-controlled, double-blind study. Dogs received standardized treatment plus placebo or GT ever",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43245391",
-      "title": "A crossover trial of rivaroxaban in cats: effects on point-of-care coagulation parameters compared with anti-Xa activity and plasma drug concentration.",
-      "authors": "Cha CJ, Tan AWK, Hollis DJ, Wittenburg LA, Seo JB",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43245391/",
-      "abstract": "Many hemostatic assays for monitoring response to rivaroxaban and the risks associated with this treatment have limited accessibility. The point-of-care viscoelastic coagulation monitor (VCM-Vet) and coagulation profiles could help tailor treatment. Explore the diagnostic utility of the VCM-Vet and coagulation profiles as hemostatic monitoring tools in cats receiving rivaroxaban PO and evaluate the effects of rivaroxaban on coagulation. Twelve healthy adult cats. Cats were randomized to receive ",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43237433",
-      "title": "Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype.",
-      "authors": "Goodrich S, Sarcinella F, Dean J, Tursi M",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43237433/",
-      "abstract": "Distinguishing between a left atrial aneurysm and a left atrial appendage aneurysm might be challenging when both structures are extensively dilated. This condition has not been described in cats. This case report describes the clinical, echocardiographic, and necropsy findings in a young cat presenting with pleural effusion and subsequent sudden death, diagnosed with hypertrophic cardiomyopathy, mitral valve apparatus abnormalities, and a giant aneurysm of the left atrium and appendage.",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43237432",
-      "title": "Expanding the genetic and clinical spectrum of mucopolysaccharidosis type I in dogs by identification of three novel pathogenic IDUA variants.",
-      "authors": "Yu Y, Werner P, Berger-Robinson K, Bogle RG, Benetato M",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43237432/",
-      "abstract": "Mucopolysaccharidoses are a group of inherited lysosomal storage diseases. Mucopolysaccharidosis type I (MPS I) has been reported in dogs, but the clinical and genetic spectrum of MPS I in dogs remains unclear, with only a few pathogenic variants reported. Identify disease-associated variants in dogs with MPS I and characterize the associated clinical, biochemical, and genetic findings to expand current understanding of the genetic and phenotypic variability in dogs with MPS I. Five client-owned",
-      "category": "imaging",
-      "summary_ko": ""
-    },
-    {
-      "id": "43210927",
-      "title": "Frequency of the STAT5BN642H mutation in feline indolent T cell neoplasms.",
-      "authors": "Burnett R, Rout E, Contreras C, Bork SB, Schaffer P",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210927/",
-      "abstract": "A mutation in the transcription factor STAT5B (STAT5BN642H) occurs in feline low-grade intestinal T-cell&#xa0;lymphoma (LGITL). This mutation is frequently seen in human T-cell lymphoma/leukemia and is an oncogenic driver mutation. The goal of this study was to develop an assay for detection and determine the prevalence of STAT5BN642H in 2 feline indolent T-cell neoplasms-LGITL and T-cell leukemia. Forty-one cats with LGITL and 34 cats without LGITL were used in this retrospective study. Retrosp",
-      "category": "oncology",
-      "summary_ko": ""
-    },
-    {
-      "id": "43210926",
-      "title": "Association of antithrombotic therapy with survival of cats with acute cytauxzoonosis.",
-      "authors": "Stubbs EL, Wolf J, Colee J, Birkenheuer A",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210926/",
-      "abstract": "Disseminated intravascular coagulation occurs in cats with acute cytauxzoonosis. To determine if antithrombotic therapy in cats with acute cytauxzoonosis is associated with survival. Thirty-eight cats hospitalized for acute cytauxzoonosis treated with atovaquone and azithromycin (A&amp;A). Single-center retrospective cohort study from June 2014 to December 2025. Cytauxzoonosis was diagnosed based on blood smear cytology with a compatible history and clinical signs. Cats were excluded if they wer",
-      "category": "other",
-      "summary_ko": ""
-    },
-    {
-      "id": "43209083",
-      "title": "Correction to: Effect of simethicone on visualization quality and capsule transit time during video capsule endoscopy in healthy dogs.",
-      "authors": "",
-      "journal": "J Vet Intern Med",
-      "date": "2026 Nov 2",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43209083/",
-      "abstract": "",
-      "category": "other",
+      "id": "43187983",
+      "title": "Acute Cervical Vertebral Subperiosteal Hematoma in a Cocker Spaniel.",
+      "authors": "Doherty N, Fentem R",
+      "journal": "Vet Radiol Ultrasound",
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187983/",
+      "abstract": "A 7-year-old, male-entire, Cocker Spaniel dog presented with acute-onset tetraparesis. No prior history of trauma or coagulopathy was present. On MRI, the spinal cord was compressed from the dorsal aspect at the level of C1 by a large mass, confirmed surgically to be a subperiosteal hematoma. Removal of the mass resulted in decompression of the cord and a full neurological recovery after 66 days. To the authors' knowledge, this is the first reported and successfully treated case of a subperioste",
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -232,7 +122,7 @@
     },
     {
       "id": "43241880",
-      "title": "In vitro assessment of the compatibility and function of SynthoPlate(TM) in canine blood.",
+      "title": "In vitro assessment of the compatibility and function of SynthoPlate™ in canine blood.",
       "authors": "Edwards T, Newton A, Peltier G, Shalloup K, Wheeler L",
       "journal": "Vet J",
       "date": "2026 Dec 25",
@@ -561,6 +451,28 @@
       "summary_ko": ""
     },
     {
+      "id": "43192164",
+      "title": "Veterinarians' perceptions of antimicrobial stewardship resources for canine acute diarrhea are influenced by educational format, practice norms, and training.",
+      "authors": "Frey E, Kedrowicz A, Granick J, Hedgpeth MW, Townsend L",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192164/",
+      "abstract": "To explore veterinarians' perceptions of educational resources designed to increase their intention to avoid prescribing antibiotics for canine acute diarrhea (CAD). 8 semistructured focus groups were conducted with 37 US-based veterinarians who participated in a survey about antibiotic use for CAD. Participants viewed an educational handout and video based on antimicrobial stewardship (AMS) guidelines for CAD and discussed the format, content, and potential uses in practice. Transcripts were an",
+      "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43192160",
+      "title": "Diagnostic accuracy, sensitivity, and specificity of preoperative fine-needle aspirate cytology for the characterization of mammary gland neoplasia in cats.",
+      "authors": "Juda CE, Cray M, Mouser PJ, Frydman GH, Ewing P",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192160/",
+      "abstract": "The aim of this study was to determine the utility of fine-needle aspirate (FNA) cytology for the characterization of mammary gland masses and investigate factors impacting the correlation of cytology with histopathology. Retrospective review of medical records from a single institution was completed to identify feline patients undergoing mammary mass biopsy. Patients were included in the final analysis only if FNA cytology of the mass was evaluated by a pathologist prior to biopsy. Seventy-five",
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
       "id": "43200018",
       "title": "Effect of injectate volume on distribution following ultrasound-guided lateral quadratus lumborum injection in canine cadavers.",
       "authors": "Abd Elhafiz Abdallah AM, Abdellah BEA, Elrashidy MH, Fahmy EM, Lillo-Araya FJ",
@@ -613,6 +525,61 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43193464/",
       "abstract": "ObjectivesTo compare pregabalin 5 mg/kg and gabapentin 20 mg/kg for improving tolerance of a standardized clinical examination in difficult-to-handle cats living in rescue facilities, and secondarily to explore the effect and tolerability of dose escalation in partial responders.MethodsThirty-two cats housed and examined at four rescue facilities in France and Romania underwent a baseline nine-step clinical examination without medication, followed by pregabalin 5 mg/kg and gabapentin 20 mg/kg or",
       "category": "other",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189048",
+      "title": "The role of fenestration in acute canine thoracolumbar intervertebral disc extrusion: Part 1-Surgical approaches, clinical evidence and controversies.",
+      "authors": "Crowley JD, Freeman P, Walsh WR",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189048/",
+      "abstract": "Intervertebral disc fenestration is widely performed as an adjunctive surgical procedure in canine acute thoracolumbar intervertebral disc extrusion (IVDE) to mitigate recurrence risk. However, substantial clinical variability persists regarding when, where, and how the procedure should be performed. This review presents an updated perspective on fenestration in acute canine thoracolumbar IVDE, synthesizing current evidence for fenestration of the affected disc space versus adjacent or distant d",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189032",
+      "title": "Prospective evaluation of thoracoscopic placement of ameroid ring constrictors for the attenuation of portoazygos shunts in dogs.",
+      "authors": "Carroll KA, McNamara KL, Fox-Alvarez WA, Nelson N, Scharf VF",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189032/",
+      "abstract": "To evaluate the safety and feasibility of thoracoscopic ameroid ring constrictor (ARC) attenuation of portazygos (PA) shunts in dogs. Prospective clinical trial. Eight client-owned dogs were prospectively enrolled at two university teaching hospitals. Preoperative computed tomography angiography (CTA) and bloodwork were performed. Thoracoscopic PA shunt attenuation was performed in all dogs. Postoperative rechecks were performed at 3-month intervals until no persistent flow was seen on CTA and s",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43188360",
+      "title": "Development and Clinical Validation of a Deep Learning-Based Auto-Segmentation Model for Target and Organ-at-Risk Delineation in Radiotherapy Planning of Canine and Feline Nasal Carcinoma.",
+      "authors": "Aumarm W, Theerapan W, Wattanagul N, Suntiwong S, Dechaworakul K",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188360/",
+      "abstract": "This study aimed to develop and evaluate a two-dimensional (2D) U-Net-based auto-segmentation model for delineating the gross tumour volume (GTV) and organs at risk (OARs) in canine and feline nasal tumours using computed tomography (CT) images. The model was trained using 56 CT datasets with expert-defined contours and fivefold cross-validation, and was evaluated on an independent hold-out test set of 13 datasets. Model performance was assessed using the Dice Similarity Coefficient (DSC), 95th ",
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43264133",
+      "title": "Ex vivo biomechanical evaluation of fascia lata autografts with suspensory fixation for canine cranial cruciate ligament reconstruction.",
+      "authors": "Yang SP, Lin CC, Wang SW, Tsai YS, Wu CH",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264133/",
+      "abstract": "Cranial cruciate ligament deficiency (CCLD) causes multiplanar instability of the canine stifle, whereas commonly used functional stabilization procedures do not consistently restore native joint kinematics. In this study, the anatomic intracapsular reconstruction (ICR) technique was biomechanically evaluated using a folded fascia lata autograft and suspensory cortical fixation. Twelve cadaveric pelvic limbs from nine skeletally mature dogs were sequentially tested with the cranial cruciate liga",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43264019",
+      "title": "Effect of hypercortisolism on bone mineral density and metabolism in dogs assessed by quantitative computed tomography and circulating microribonucleic acids.",
+      "authors": "Da Silva AJ, Hoey S, Browne JA, Mooney CT",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264019/",
+      "abstract": "Naturally occurring hypercortisolism (NOH) is a relatively common endocrine disorder in dogs. Its effects on bone mineral density (BMD) and bone metabolism remain poorly defined but appear to differ from those reported in people. The objectives of this study were to evaluate BMD in dogs with NOH using quantitative computed tomography (QCT) and to investigate the impact of hypercortisolism on circulating microribonucleic acids (miRNAs) involved in bone metabolism. This observational study include",
+      "category": "imaging",
       "summary_ko": ""
     },
     {
@@ -1108,6 +1075,39 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43194857/",
       "abstract": "One dog and one cat underwent external partial hemipelvectomy to remove, respectively, a pelvic and a hindlimb tumor, achieving clean margins. A hit-by-car cat with a comminuted femur fracture and a prepubic hernia underwent limb amputation. All three cases presented a large pelvic defect afterward, which was closed with an intact or pathology-free rectus femoris muscle flap. All cases were discharged after a few days in good general condition and progressively improved gait and walking coordina",
       "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189520",
+      "title": "Case Report: Complete reconstruction of extensive traumatic nuchal ligament rupture in a dog using autologous fascia lata graft with suture tape augmentation.",
+      "authors": "Oh J, Yoon J, Bae S, Jeon Y, Kim DH",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189520/",
+      "abstract": "This case report describes single-stage reconstruction of an extensive traumatic nuchal ligament rupture in an 8-year-old castrated male mixed-breed dog. The dog was referred approximately 2 weeks after a dog-bite injury for persistent cervical ventroflexion unresponsive to wound care and external coaptation. Advanced imaging revealed complete nuchal ligament rupture with tears of the left cervical epaxial muscles. At surgery, approximately 4 weeks after the injury, the retracted stumps left a d",
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189330",
+      "title": "Quantitative assessment of anterior segment structures in dogs with primary angle-closure glaucoma using ultrasound biomicroscopy.",
+      "authors": "Kim D, Kim S, Park KM",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189330/",
+      "abstract": "Primary angle-closure glaucoma (PACG) is the predominant form of primary glaucoma in dogs, yet the structural basis for disease predisposition remains incompletely characterized. This study used ultrasound biomicroscopy (UBM) to compare anterior segment structures across PACG disease stages in dogs and to identify parameters associated with PACG risk. Sixty-two eyes from 41 dogs were prospectively allocated to normal (n&#x202f;=&#x202f;34), PACG-predisposed (n&#x202f;=&#x202f;19), and postconges",
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189152",
+      "title": "Development of an anatomical body coding scheme toward automated full-body pose estimation of domestic cats.",
+      "authors": "Farhat N, Bremhorst A, Zamansky A, van der Linden D, Finka L",
+      "journal": "Front Vet Sci",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189152/",
+      "abstract": "Assessing welfare in domestic cats presents significant challenges due to their tendency to exhibit subtle behavioral cues that are difficult for human observers to reliably identify and interpret. This is particularly difficult in shelter settings, where stress and disease risks are high, many cats must be monitored under time constraints, and individual cats may be adversely affected by the observer effect due to fear of unfamiliar humans. Automated camera-based solutions offer a promising dir",
+      "category": "other",
       "summary_ko": ""
     }
   ]
